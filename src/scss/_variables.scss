@@ -68,8 +68,13 @@ $card-width: 500px;
 $card-right: 2px;
 $narrative-info-height: 205px;
 $narrative-info-desc-height: 153px;
-$timeline-height: 104px;
-$toolbar-dock-width: 180px; // toolbar block docked left of the timeline
+// Bottom bar: a solid band (buttons, line, years) and, above it, a
+// transparent area where the event boxes open over the map
+// (sizes also used in time/YearBoxes.jsx and config.js)
+$timeline-height: 140px;
+$timeline-band-height: 78px;
+$timeline-band-color: #e2d9cc;
+$toolbar-dock-width: 117px; // buttons block docked left of the timeline
 $drawer-tab-width: 28px;
 // Widths of the two drawers (barra sociograma on the left, barra multimídia
 // on the right), the same for both. Opened once: a quarter of the screen.

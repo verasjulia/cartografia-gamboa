@@ -2,7 +2,7 @@ import DOMPurify from "dompurify";
 import { marked } from "marked";
 
 /**
- * Renders the content list of an event bar (multimídia / sociograma).
+ * Renders the content list of the event bar (multimídia).
  * Each item has a `tipo`:
  *   { "tipo": "texto",  "titulo": "...", "conteudo": "markdown" }
  *   { "tipo": "imagem", "src": "midia/e1/foto.jpg", "legenda": "..." }
@@ -90,9 +90,14 @@ function MediaItem({ item }) {
   }
 }
 
-// "Evento: <titulo>" at the top of the bars; the event code if no titulo
-export function EventName({ event }) {
-  return <p className="event-name">Evento: {event.titulo || event.civId}</p>;
+// "Evento: <titulo>" at the top of the bar; the event code if no titulo.
+// `label` is "Evento" / "Event", by interface language.
+export function EventName({ event, label }) {
+  return (
+    <p className="event-name">
+      {label}: {event.titulo || event.civId}
+    </p>
+  );
 }
 
 const MediaItems = ({ items }) => {

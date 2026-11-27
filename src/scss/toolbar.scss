@@ -1,18 +1,15 @@
 @import "burger";
 @import "tabs";
 
-// Docked at the bottom-left, as a block of the same height as the timeline,
-// separated from it by a divider line
+// Docked at the bottom-left, on the timeline's band
 .toolbar-wrapper {
   position: fixed;
   bottom: 0;
   left: 0;
   width: $toolbar-dock-width;
-  height: $timeline-height;
+  height: $timeline-band-height;
   z-index: $header;
-  background: rgba($black, 0.8);
-  border-top: 1px solid black;
-  border-right: 1px solid rgba($offwhite, 0.25);
+  background: $timeline-band-color;
 
   &.narrative-mode {
     left: -0;
@@ -314,6 +311,64 @@
         }
       }
     }
+  }
+
+  // Buttons in the bottom-left corner, 2 per row: Centralizar / Tela cheia
+  // on top, PT / ENG below
+  .toolbar-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .toolbar-row {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+
+    // small squares: dark with a white icon (Centralizar, Tela cheia)
+    .toolbar-tab {
+      width: 27px;
+      border-radius: 3px;
+      background: #2b2b2b;
+      color: #fff;
+
+      .material-icons {
+        font-size: 19px;
+      }
+
+      &:hover,
+      &.active {
+        background: #000;
+      }
+    }
+
+    // languages: grey with white text; the current one is dark
+    .toolbar-tab:has(.tab-text) {
+      background: #a9a9a9;
+
+      &:hover {
+        background: #8a8a8a;
+      }
+
+      &.active {
+        background: #5a5a5a;
+      }
+    }
+  }
+
+  // text instead of an icon (PT, ENG)
+  .toolbar-tab .tab-text {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    user-select: none;
+  }
+
+  // no panel tabs (filters, download...) enabled
+  .toolbar-tabs:has(.react-tabs__tab-list:empty) {
+    display: none;
   }
 }
 

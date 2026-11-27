@@ -170,9 +170,15 @@ class CardStack extends Component {
 
   renderSelectedContent() {
     const [event] = this.props.selected;
+    // events with multimídia content bring their own titles in it
     return (
       <>
-        <EventName event={event} />
+        {!hasItems(event.multimidia) && (
+          <EventName
+            event={event}
+            label={copy[this.props.language].cardstack.event_label}
+          />
+        )}
         <MediaItems items={event.multimidia} />
       </>
     );

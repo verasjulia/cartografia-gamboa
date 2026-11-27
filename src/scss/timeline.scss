@@ -5,12 +5,25 @@
   right: 0;
   bottom: 0;
   height: auto;
-  background: rgba($black, 0.8);
-  box-shadow: 0 -10px 38px rgba(0, 0, 0, 0.3), 0 15px 12px rgba(0, 0, 0, 0.22);
   color: white;
   z-index: $timeline;
-  border-top: 1px solid black;
+  // only the band, the year squares and the boxes take clicks: the map
+  // stays usable around the open boxes
+  pointer-events: none;
 
+  .timeline-band {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: $timeline-band-height;
+    background: $timeline-band-color;
+    pointer-events: auto;
+  }
+
+  .timeline-content {
+    position: relative;
+  }
 
   .timeline-content {
     .timeline-labels {
@@ -108,47 +121,89 @@
 
       // Timeline by years (YearBoxes)
       .year-boxes {
-        .year-line {
-          stroke: $midwhite;
-          stroke-width: 2;
-        }
+        $box-line: #c9c9c9;
+        $box-fill: #f2f2f2;
+        $box-text: #3a3a3a;
+        $marker-open: #4a4a4a;
 
-        .year-dot {
-          fill: $midwhite;
+        .year-line {
+          stroke: #f7f7f7;
+          stroke-width: 1.5;
         }
 
         .fixed-divider {
-          stroke: $midwhite;
+          stroke: rgba($box-text, 0.25);
           stroke-width: 1;
-          stroke-dasharray: 2px 3px;
         }
 
         .year-label {
-          fill: $offwhite;
-          font-size: $normal;
+          fill: $box-text;
+          font-size: 13px;
           font-weight: 700;
+          text-anchor: middle;
+          dominant-baseline: central;
+          pointer-events: none;
+        }
+
+        // line from the year's square up to its boxes
+        .box-stem {
+          stroke: $box-line;
+          stroke-width: 1;
+        }
+
+        // the year's square: opens / closes its boxes
+        .year-marker {
+          cursor: pointer;
+          pointer-events: auto;
+
+          .hit {
+            fill: transparent;
+          }
+
+          .square {
+            fill: $box-fill;
+            stroke: #bdbdbd;
+            stroke-width: 1;
+            transition: fill 0.15s ease;
+          }
+
+          &:hover .square {
+            stroke: $marker-open;
+          }
+        }
+
+        .year.open .year-marker .square {
+          fill: $marker-open;
+          stroke: $marker-open;
+        }
+
+        // closed year with selected events: outline in the selection colour
+        .year:not(.open) .year-marker.has-selected .square {
+          stroke: $yellow;
+          stroke-width: 2;
         }
 
         .event-box {
           cursor: pointer;
+          pointer-events: auto;
 
           rect {
-            fill: rgba($black, 0.4);
-            stroke: $midwhite;
+            fill: $box-fill;
+            stroke: $box-line;
             stroke-width: 1;
           }
 
+          // font size set in YearBoxes.jsx (BOX_FONT_SIZE)
           text {
-            fill: $offwhite;
-            font-size: $small;
+            fill: $box-text;
             text-anchor: middle;
             dominant-baseline: central;
             pointer-events: none;
           }
 
           &:hover rect {
-            stroke: $offwhite;
-            fill: rgba($midwhite, 0.25);
+            stroke: #8a8a8a;
+            fill: #fff;
           }
 
           &.selected rect {

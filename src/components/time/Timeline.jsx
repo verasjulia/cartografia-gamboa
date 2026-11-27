@@ -241,6 +241,8 @@ class Timeline extends Component {
 
     return (
       <div className={classes} onKeyDown={this.props.onKeyDown} tabIndex="1">
+        {/* solid band at the bottom; above it the timeline is transparent */}
+        <div className="timeline-band" />
         <div className="timeline-content">
           <div id={this.props.ui.dom.timeline} className="timeline">
             <div className="timeline-container">
@@ -257,6 +259,7 @@ class Timeline extends Component {
   }
 
   renderYearBoxes() {
+    const texts = copy[this.props.app.language];
     return (
       <YearBoxes
         years={this.props.app.timeline.years}
@@ -264,6 +267,8 @@ class Timeline extends Component {
         selected={this.props.app.selected}
         dims={this.state.dims}
         onToggle={this.props.methods.onToggleEvent}
+        eventWord={texts.cardstack.event_label}
+        fixedLabel={texts.timeline.fixed_label}
       />
     );
   }

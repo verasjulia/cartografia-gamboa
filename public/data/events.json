@@ -1,8 +1,8 @@
 [
   {
-    "id": "P",
+    "id": "Peixes",
     "fixo": true,
-    "titulo": "Mapa da pesca",
+    "titulo": "",
     "vista": {
       "lat": -12.654,
       "lng": -38.275,
@@ -16,28 +16,26 @@
     "longitude": "",
     "associations": [],
     "sources": [],
-    "camadas": [
-      "zeis5",
-      "marinha",
-      "peixe-aquario",
-      "peixe-pequeno-2",
-      "peixe-pequeno",
-      "peixe-grande-2",
-      "peixe-grande",
-      "polvo",
-      "buzio",
-      "estrela",
-      "pinauna",
-      "vermelho",
-      "cavala",
-      "guaricema",
-      "eixo-marinha",
-      "projecao-ponte",
-      "caminhos-pesca",
-      "antigas-areas-de-pesca",
-      "parque-marinho-da-barra",
-      "areas-de-pesca"
-    ]
+    "camadas": []
+  },
+  {
+    "id": "Áreas",
+    "fixo": true,
+    "titulo": "",
+    "vista": {
+      "lat": -12.654,
+      "lng": -38.275,
+      "zoom": 9
+    },
+    "description": "",
+    "date": "1/1/2026",
+    "time": "",
+    "location": "",
+    "latitude": "",
+    "longitude": "",
+    "associations": [],
+    "sources": [],
+    "camadas": []
   },
   {
     "id": "E1",
@@ -49,12 +47,45 @@
     "longitude": "",
     "associations": [],
     "sources": [],
+    "camadas": [
+      "edificacoes-gamboa",
+      "logradouros-gamboa",
+      "forte-gamboa",
+      "parque-marinho-da-barra",
+      "zeis-gamboaunhao",
+      "zeis5-outras",
+      "apcp-2016",
+      "apcp-antigas",
+      "areas-de-borda"
+    ],
     "vista": {
-      "lat": -12.986,
-      "lng": -38.522,
-      "zoom": 15.8
+      "lat": -12.99,
+      "lng": -38.518,
+      "zoom": 12.93
     },
-    "titulo": "PDDU - Gamboa Zeis V + Parque Marinho + Área de Borda Marítima T4"
+    "titulo": "PDDU - Gamboa- Zeis V + Área de Borda + Parque Marinho da Barra",
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2016\n\n### **Evento 1:** PDDU - Gamboa- Zeis V + Área de Borda + Parque Marinho da Barra"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\nEm 30 de junho de 2016 foi sancionada a Lei nº 9.069/2016, que instituiu o Plano Diretor de Desenvolvimento Urbano de Salvador (PDDU 2016). É o instrumento básico da política urbana municipal e orienta a LOUOS e os planos setoriais. Três dispositivos do plano incidem diretamente sobre a Gamboa de Baixo:\n\n1- ZEIS-5. O plano criou essa categoria para assentamentos de comunidades quilombolas e tradicionais, especialmente as vinculadas à pesca e à mariscagem. Seus objetivos são a regularização fundiária, a recuperação ambiental e a manutenção das tradições e da cultura. O próprio PDDU determinou sua implementação no curto prazo, de quatro anos (arts. 68, §2º, V, e 166, V e §4º).\n\n2- Área de Borda Marítima, Trecho 4 (Conceição até a Encosta da Vitória). A comunidade foi inserida nesse trecho. As diretrizes preveem:\n\n- a valorização do eixo Conceição/Gamboa/Aflitos;\n- o incentivo a hotéis, restaurantes, museus e atividades turísticas e culturais;\n- a promoção de acessos públicos às praias;\n- a regularização dos assentamentos urbanizáveis, com reassentamento das áreas consideradas “não urbanizáveis” (arts. 272 e 274, §4º).\n\n3- Parque Marinho da Barra. Foi indicado como área para estudos de criação de Unidade de Conservação municipal e enquadrado como APRN. Sua abrangência territorial e suas formas de manejo foram definidas no Decreto Nº 30.953 de 12 de abril de 2019 (arts. 250, V; 265, parágrafo único, VIII; 266, XV; 267, XV)."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\nO PDDU 2016 tem efeito ambivalente sobre a Gamboa. A demarcação como ZEIS-5 resultou da mobilização da comunidade e de sua organização durante a revisão do plano. Ela representa o reconhecimento normativo da Gamboa como território pesqueiro tradicional e oferece base jurídica para sua permanência.\n\nEssa proteção, porém, depende de regulamentação que permanece inconclusa, apesar de o próprio plano ter fixado o curto prazo para implementá-la. O Plano de Regularização Fundiária é uma das etapas pendentes. Com isso, a insegurança fundiária se mantém.\n\nAo mesmo tempo, as diretrizes do Trecho 4 da Borda Marítima voltam ao mesmo território para a valorização turística e imobiliária da orla. Duas previsões mantêm aberta a ameaça de remoção de uma comunidade assentada na beira-mar: a ressalva de reassentamento das áreas “não urbanizáveis”; o art. 64, III, que admite o reassentamento de ocupações situadas em faixas de praia.\n\nPor fim, o Parque Marinho da Barra proíbe a pesca em sua poligonal e foi previsto sem menção à pesca artesanal ou às comunidades que usam a área. Isso abre a possibilidade de sobreposição às áreas de pesca da Gamboa e de restrições ao uso do maretório."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\nInsegurança fundiária; Valorização/pressão imobiliária; Turistificação e novos usos da orla; Remoção; Redução da área de pesca e mariscagem; Fortalecimento da organização comunitária; Incidência política"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>"
+      }
+    ]
   },
   {
     "id": "E2",

@@ -15,6 +15,8 @@ const config = {
   store: {
     app: {
       debug: true,
+      // interface language: "pt-BR" or "en-US" (buttons PT / ENG)
+      language: "pt-BR",
       map: {
         // Gamboa, Salvador (BA) [lat, lng]
         anchor: [-12.986, -38.522],
@@ -31,8 +33,9 @@ const config = {
       },
       timeline: {
         dimensions: {
-          height: 104,
-          contentHeight: 104,
+          // same as $timeline-height (scss/_variables.scss)
+          height: 140,
+          contentHeight: 140,
         },
         /**
          * Years shown on the timeline, each one taking an equal slice of it.
@@ -122,10 +125,11 @@ const config = {
       CATEGORIES_AS_FILTERS: false,
       COLOR_BY_CATEGORY: false,
       COLOR_BY_ASSOCIATION: true,
-      USE_ASSOCIATIONS: true,
+      // true: shows the filters button
+      USE_ASSOCIATIONS: false,
       USE_CLUSTERS: false,
       USE_FULLSCREEN: true,
-      USE_DOWNLOAD: true,
+      USE_DOWNLOAD: false,
       USE_SOURCES: true,
       USE_SPOTLIGHTS: false,
       USE_SHAPES: false,

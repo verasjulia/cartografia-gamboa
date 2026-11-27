@@ -33,7 +33,9 @@ O build usa caminhos relativos (`base: "./"` no [vite.config.js](vite.config.js)
 * `SERVER_ROOT` - endereço base dos dados
 * `XXXX_EXT` - caminho dos JSONs de eventos, fontes e associações (em `public/data`)
 * `DATE_FMT` e `TIME_FMT` - formato de data/hora dos eventos
+* `store.app.language` - idioma inicial da interface: `"pt-BR"` ou `"en-US"` (botões PT / ENG). Os textos da interface ficam em [src/common/data/copy.json](src/common/data/copy.json); os conteúdos dos eventos e popups não são traduzidos
 * `store.app.map` - vista inicial do mapa e limites de zoom
+* `USE_DOWNLOAD` e `USE_ASSOCIATIONS` - mostram os botões de download e de filtros (hoje desligados)
 * `store.app.timeline` - intervalos da timeline, níveis de zoom e intervalo inicial
 * `store.ui.tiles` - estilos do Mapbox usados como mapa base (padrão e satélite)
 * `store.ui.colors` e `store.ui.maxNumOfColors` - cores aplicadas aos filtros selecionados
@@ -46,10 +48,9 @@ Os eventos ficam em [public/data/events.json](public/data/events.json). Cada um 
 
 * as camadas listadas em `camadas` aparecem no mapa. Camadas de eventos não acionados ficam ocultas; as que nenhum evento lista (mapa base, `bens-tombados`…) não mudam;
 * se `MOVE_MAP_ON_EVENT_SELECT` estiver `true` no `config.js`, o mapa vai para a `vista` (hoje está `true`);
-* a **barra multimídia** ("Informações sobre o evento", à direita) abre se o evento tiver `titulo` ou `multimidia` e for o **único** acionado. Com dois ou mais eventos acionados ela fica recolhida, e a aba dela fica desativada;
-* a **barra sociograma** ("Sociograma do evento", à esquerda) abre se o evento tiver `sociograma`.
+* a **barra multimídia** ("Informações sobre o evento", à direita) abre se o evento tiver `titulo` ou `multimidia` e for o **único** acionado. Com dois ou mais eventos acionados ela fica recolhida, e a aba dela fica desativada.
 
-As duas barras mostram no topo "Evento: " seguido do `titulo` do evento (ou do código, se não houver `titulo`). O X do cabeçalho de cada barra só recolhe a barra.
+Se o evento não tiver `multimidia`, a barra mostra no topo "Evento: " seguido do `titulo` (ou do código, se não houver `titulo`). Com `multimidia`, os títulos vêm do próprio conteúdo: o primeiro bloco de texto começa com `## 2016` e `### **Evento 1:** nome do evento`.
 
 Vários eventos podem ficar acionados ao mesmo tempo: cada clique aciona o evento ou, se ele já estiver acionado, desaciona. As camadas de todos os eventos acionados aparecem juntas, e cada uma só sai quando o seu evento é desacionado. Com `MOVE_MAP_ON_EVENT_SELECT` ligado, o mapa vai para a `vista` do evento que acabou de ser acionado; ao desacionar, fica onde está. Os eventos acionados ficam com a borda vermelha.
 
@@ -73,19 +74,17 @@ O X da barra multimídia só recolhe a barra: os eventos e as camadas continuam 
     { "tipo": "video", "src": "https://www.youtube.com/watch?v=...", "legenda": "Legenda" },
     { "tipo": "audio", "src": "midia/e1/entrevista.mp3", "legenda": "Legenda" },
     { "tipo": "link", "url": "https://...", "texto": "Texto do link" }
-  ],
-  "sociograma": [
-    { "tipo": "imagem", "src": "midia/e1/sociograma.png" }
   ]
 }
 ```
 
 * `date` segue o formato `M/D/AAAA` (mês/dia/ano). Só o ano define a coluna na timeline; a data define a ordem dentro do ano.
 * `camadas` são os nomes (IDs) das camadas no estilo do Mapbox Studio. Deixe essas camadas **ocultas** no Studio. Um nome que não existe no estilo gera um aviso no console do navegador.
-* Os campos `titulo`, `camadas`, `vista`, `multimidia` e `sociograma` são opcionais.
+* Os campos `titulo`, `camadas`, `vista` e `multimidia` são opcionais.
 * `"fixo": true` tira o evento dos anos e mostra o quadradinho à esquerda da timeline, separado por uma linha pontilhada (é o caso do mapa `P`). Ele ainda precisa de uma `date` dentro do intervalo da timeline, mas ela não muda a posição.
 * A `vista` respeita os limites do mapa no `config.js` (`minZoom` e `maxBounds`): um zoom menor que `minZoom` ou um ponto fora de `maxBounds` é ajustado.
-* `video` aceita arquivo (`.mp4`) ou link do YouTube/Vimeo. `sociograma` aceita os mesmos tipos de item que `multimidia`.
+* `video` aceita arquivo (`.mp4`) ou link do YouTube/Vimeo.
+* Textos: `**negrito**`, `<u>sublinhado</u>`, parágrafos separados por `\n\n`, linhas começando com `- ` viram lista.
 * Arquivos de mídia vão em `public/midia/` e são referenciados **sem a barra inicial** (`midia/e1/foto.jpg`), para funcionar também no GitHub Pages.
 
 ## Popups
@@ -97,9 +96,16 @@ Textos que aparecem num quadradinho ao clicar numa feição do mapa ficam em [pu
   "zeis-5[id=5]": "Texto só para a feição da camada zeis-5 com Feature ID 5",
   "savam-apcp[CODIGO=ABC]": "Texto para as feições cujo atributo CODIGO é ABC",
   "savam-apcp[CODIGO=ABC][AREA=10]": "Várias condições: todas precisam valer",
-  "zeis-5": "Texto para qualquer outra feição da camada zeis-5"
+  "zeis-5": "Texto para qualquer outra feição da camada zeis-5",
+  "apcp-2016": {
+    "titulo": "Aparece em negrito",
+    "descricao": "Aparece abaixo do título, em letra normal"
+  }
 }
 ```
+
+* O valor pode ser um texto ou um objeto com `titulo` (em negrito) e `descricao` (abaixo, sem negrito). Os dois são opcionais: com a `descricao` vazia, o balão mostra só o título.
+* Camadas que não aparecem no arquivo não têm balão.
 
 * A chave é o nome da camada no Mapbox, seguido de condições opcionais `[atributo=valor]`.
 * `id` é o **Feature ID** da feição no Mapbox. Ao subir os dados, o Mapbox transforma o atributo `id` do shapefile no Feature ID. Os outros nomes são atributos da tabela da feição.

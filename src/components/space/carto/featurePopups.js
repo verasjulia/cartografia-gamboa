@@ -4,9 +4,12 @@
  *   {
  *     "zeis-5[id=5]": "text for the feature whose Feature ID is 5",
  *     "savam-apcp[CODIGO=ABC][AREA=10]": "every condition must match",
- *     "zeis-5": "text for any other feature of the layer"
+ *     "zeis-5": "text for any other feature of the layer",
+ *     "apcp-2016": { "titulo": "bold title", "descricao": "text below it" }
  *   }
  *
+ * A value is a markdown text, or an object with `titulo` and `descricao`
+ * (see popupMarkdown).
  * The key is a layer id followed by optional [attribute=value] conditions.
  * `id` is the feature's Feature ID (Mapbox turns an `id` attribute into the
  * feature id when the data is uploaded); any other key is an attribute of the
@@ -51,7 +54,23 @@ export function findPopupText(rules, layerId, feature) {
         ([key, value]) => String(featureValue(feature, key)) === value
       )
   );
-  return rule ? rule.text : null;
+  return rule ? popupMarkdown(rule.text) || null : null;
+}
+
+/**
+ * Markdown of a popup. The value is either a text, or an object with a
+ * `titulo` (shown in bold) and a `descricao` (normal text, below it); both
+ * are optional. Returns "" when there is nothing to show.
+ */
+export function popupMarkdown(value) {
+  if (value === null || value === undefined) return "";
+  if (typeof value !== "object") return String(value).trim();
+  const parts = [];
+  const titulo = String(value.titulo || "").trim();
+  const descricao = String(value.descricao || "").trim();
+  if (titulo) parts.push(`**${titulo}**`);
+  if (descricao) parts.push(descricao);
+  return parts.join("\n\n");
 }
 
 export function getPopupLayerIds(rules) {

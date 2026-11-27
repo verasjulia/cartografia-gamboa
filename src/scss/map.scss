@@ -85,22 +85,36 @@
   }
 }
 
-// Keep the map attribution visible right above the timeline, not under it
+// Keep the Mapbox logo visible right above the timeline's band
 .mapboxgl-ctrl-bottom-left,
 .mapboxgl-ctrl-bottom-right {
-  bottom: calc(#{$timeline-height} + 1px);
+  bottom: calc(#{$timeline-band-height} + 1px);
 }
 
-// Map credits: Mapbox attribution (© Mapbox, © OpenStreetMap, Improve this
-// map, required by Mapbox) followed by the TimeMap credit on the same line.
-// Light grey on a dark background so they stay legible. Narrow screens keep
-// Mapbox's default compact attribution (an "i" button).
-$credits-color: #afafaf;
+// Map credits (Map.jsx): Mapbox attribution (© Mapbox, © OpenStreetMap,
+// Improve this map, required by Mapbox) followed by the TimeMap credit on the
+// same line, in the bottom-right corner of the timeline's band. Dark grey on
+// the band's colour. Narrow screens keep Mapbox's default compact attribution
+// (an "i" button).
+$credits-color: #4a4a4a;
 
-.mapboxgl-ctrl-bottom-right {
+.map-credits {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  z-index: $timeline + 1;
+  display: flex;
+  align-items: flex-end;
+  font-size: 10px;
+  line-height: 1.5;
+
+  .mapboxgl-ctrl {
+    margin: 0;
+  }
+
   .mapboxgl-ctrl-attrib:not(.mapboxgl-compact) {
     clear: none; // keep both controls on one line
-    background-color: rgba($black, 0.6);
+    background-color: $timeline-band-color;
     color: $credits-color;
 
     a {

@@ -20,6 +20,7 @@ import {
   getPopupLayerIds,
 } from "./featurePopups";
 import TimemapCreditControl from "./TimemapCreditControl";
+import Portal from "../../Portal";
 
 mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN;
 
@@ -120,7 +121,7 @@ class Map extends Component {
       maxWidth: "280px",
     })
       .setLngLat(e.lngLat)
-      .setHTML(DOMPurify.sanitize(marked.parse(String(text))))
+      .setHTML(DOMPurify.sanitize(marked.parse(text)))
       .addTo(this.map);
   }
 
@@ -156,6 +157,8 @@ class Map extends Component {
   }
 
   componentWillUnmount() {
+    (this.creditControls || []).forEach((control) => control.onRemove());
+    this.creditControls = null;
     if (this.map) {
       this.map.remove();
       this.map = null;
@@ -275,6 +278,8 @@ class Map extends Component {
         maxZoom: mapConfig.maxZoom,
         maxBounds: toMapboxBounds(mapConfig.maxBounds),
         transformRequest: freshStyleInDev,
+        // drawn in .map-credits instead, on the timeline's band
+        attributionControl: false,
       });
     } catch (err) {
       // e.g. browser without WebGL: keep the rest of the app usable
@@ -283,8 +288,17 @@ class Map extends Component {
     }
 
     map.keyboard.disable();
-    // after the Mapbox attribution, on the same line (see map.scss)
-    map.addControl(new TimemapCreditControl(), "bottom-right");
+    // Mapbox attribution (required) followed by the TimeMap credit, on the
+    // same line, in the bottom-right corner of the timeline's band
+    if (this.creditsNode) {
+      this.creditControls = [
+        new mapboxgl.AttributionControl(),
+        new TimemapCreditControl(),
+      ];
+      this.creditControls.forEach((control) =>
+        this.creditsNode.appendChild(control.onAdd(map))
+      );
+    }
 
     map.on("moveend", this.syncMapViewToUrl);
     map.on("click", this.onMapClick);
@@ -320,6 +334,15 @@ class Map extends Component {
     return (
       <div className={classes} onKeyDown={this.props.onKeyDown} tabIndex="0">
         <div id={this.props.ui.dom.map} />
+        {/* outside the map: drawn above the timeline's band */}
+        <Portal node={document.body}>
+          <div
+            className="map-credits"
+            ref={(node) => {
+              this.creditsNode = node;
+            }}
+          />
+        </Portal>
         <LoadingOverlay
           isLoading={this.props.app.loading || isFetchingDomain}
           ui={isFetchingDomain}

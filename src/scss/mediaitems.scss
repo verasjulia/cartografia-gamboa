@@ -1,4 +1,4 @@
-// Event bars (multimídia on the right, sociograma on the left)
+// Event bar (barra multimídia, on the right)
 
 // Black header band with the bar title and the close (X) button (BarHeader)
 .bar-header {
@@ -21,33 +21,14 @@
     color: $offwhite;
     text-transform: none; // as written ("Informações sobre o evento")
   }
-
-  // X on the right of the band (barra sociograma)
-  &.close-right {
-    .side-menu-burg {
-      left: auto;
-      right: 8px;
-    }
-
-    .bar-title {
-      padding: 10px 44px 10px 20px;
-    }
-  }
 }
 
-// "Evento: ..." at the top of the bars, the same size as the bar title
+// "Evento: ..." at the top of the bar, the same size as the bar title
 .event-name {
   margin: 0 0 12px;
   font-size: $large;
   line-height: 1.5;
   color: $black;
-}
-
-// Barra sociograma with several events selected: one block per event
-.event-block + .event-block {
-  margin-top: 24px;
-  padding-top: 16px;
-  border-top: 1px solid $lightwhite;
 }
 
 // Barra multimídia: its content area has no side padding of its own
@@ -70,10 +51,21 @@
     font-size: $large;
   }
 
+  // body text of the bars, lists included
+  p,
+  li {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
   p {
     margin: 0 0 8px;
-    font-size: $normal;
-    line-height: 1.5;
+  }
+
+  // same gap as a paragraph (overrides the card stack's list margins)
+  .media-text ul,
+  .media-text ol {
+    margin: 0 0 8px;
   }
 
   img,
@@ -91,6 +83,25 @@
 
   audio {
     width: 100%;
+  }
+
+  // Titles written in a text's markdown: "## 2016", "### **Evento 1:** nome"
+  .media-text {
+    h2 {
+      margin: 0 0 4px;
+      font-size: $xxlarge;
+      font-weight: 700;
+    }
+
+    h3 {
+      margin: 0 0 8px;
+      font-size: $xlarge;
+      font-weight: 400;
+
+      strong {
+        font-weight: 700;
+      }
+    }
   }
 
   figcaption {

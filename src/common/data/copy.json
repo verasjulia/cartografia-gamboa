@@ -1,4 +1,144 @@
 {
+  "pt-BR": {
+    "tiles": {
+      "default": "Mapa",
+      "satellite": "Satélite"
+    },
+    "loading": "Carregando...",
+    "legend": {
+      "view2d": {
+        "paragraphs": [
+          "Selecting a series of filters, you will be able to explore events on the map of Iguala and on the timeline.",
+          "Each event is colored according the person that gave category of the event."
+        ],
+        "colors": [
+          {
+            "class": "category_group00",
+            "label": "Category Group 00"
+          },
+          {
+            "class": "category_group01",
+            "label": "Category Group 01"
+          },
+          {
+            "class": "category_group02",
+            "label": "Category Group 02"
+          },
+          {
+            "class": "category_group03",
+            "label": "Category Group 03"
+          },
+          {
+            "class": "other",
+            "label": "Other categories"
+          }
+        ]
+      },
+      "default": {
+        "header": "Navigating the Platform",
+        "intro": [
+          "Each small **dot** represents a **datapoint**, or incident. Click on a dot to see details. Hover over a larger ‘**cluster**’ dot to see how many events it represents.",
+          "Zoom in either with a mouse-scroll or by clicking a ‘cluster’ dot.",
+          "Use **filters** and **categories** to segment the data. Selecting certain filters and categories will show only the datapoints that relate to them. If no filters or categories are selected, all the datapoints are displayed.",
+          "Selecting more than one filter will introduce colour-coded datapoints, which allow you to compare types of incident across time and space. This feature works up to a maximum of six filters.",
+          "Once you have clicked on an event, use the left and right arrows to move back and forward day by day. You can also click and drag anywhere on the timeline. Use the handles on the right to select a date range."
+        ],
+        "notation": "Combinations of colours within a circle indicate multiple events in a single location.",
+        "arrows": "Use the left/right arrows on the keboard to move back and forth between events in time."
+      }
+    },
+    "toolbar": {
+      "title": "TITLE",
+      "panels": {
+        "mentions": {
+          "title": "Mentions",
+          "overview": "Selecting the names of people/organisation will show events in which these have been mentioned in their own testimony and by others. The number in the parentheses shows how many events contain a mention of a person or organisation, e.g. (34)"
+        },
+        "categories": {
+          "title": "Testimonies",
+          "overview": "Selecting the name of a person will show the events only according to a person’s category or category. The number in the parentheses show how many events are contained in each category, e.g. (34)."
+        },
+        "search": {
+          "title": "Directory of filters",
+          "placeholder": "Search"
+        }
+      },
+      "narratives": "Narratives",
+      "narratives_label": "Narratives",
+      "explore_by_narrative__title": "Explore events by narrative",
+      "explore_by_narrative__description": "Follow a path through the data, from one key event to the next.",
+      "filters": "Filters",
+      "filters_label": "Filters",
+      "explore_by_filter__title": "Explore by filter",
+      "explore_by_filter__description": "'Filters' refer to the types of incident. Select multiple filters to introduce colour-coding, up to a maximum of four filters.<br><br><span class='hint'>If no filters are selected, all datapoints are displayed.</span>",
+      "categories": "Categories",
+      "categories_label": "Categories",
+      "explore_by_category__title": "Explore events by category",
+      "explore_by_category__description": "",
+      "shapes": "Shapes",
+      "shapes_label": "Shapes",
+      "explore_by_shapes__title": "Explore events by shape breakdown",
+      "explore_by_shape__description": "Shapes map to a given type of event that appears on the timeline.<br><br>Select the shape marker to toggle this type of event on / off",
+      "fullscreen_enter": "Tela cheia",
+      "fullscreen_exit": "Sair da tela cheia",
+      "reset_view": "Centralizar",
+      "download": {
+        "button": "Download",
+        "panel": {
+          "title": "Download events",
+          "description": "Export the most recent available events in different formats.",
+          "formats": {
+            "csv": {
+              "label": "CSV",
+              "description": "CSV file where sources and filters are concatenated into a single column each due to data structure limitations."
+            },
+            "json": {
+              "label": "JSON",
+              "description": "JSON file where each event is a structured object containing nested arrays of sources and filters."
+            }
+          }
+        }
+      },
+      "language_pt": "Português (Brasil)",
+      "language_en": "English"
+    },
+    "timeline": {
+      "labels_title": "Testimonies",
+      "labels": [
+        "Testimony Group 00",
+        "Testimony Group 01",
+        "Testimony Group 02",
+        "Testimony Group 03",
+        "Other"
+      ],
+      "info": "Showing <span>%n events</span> that occurred between",
+      "reset": "reset dates",
+      "default_categories_label": "",
+      "fixed_label": "Áreas de Pesca"
+    },
+    "cardstack": {
+      "header": "selected events",
+      "title": "Informações sobre o evento",
+      "empty": "Selecione um evento na linha do tempo.",
+      "timestamp": "Day and time",
+      "unknown_location": "Unknown location",
+      "estimated": "estimated",
+      "unknown_time": "Unknown time",
+      "location": "Localization",
+      "incident_type": "Type of action",
+      "description": "Summary",
+      "filters": "Filters",
+      "nofilters": "No known filters for this event.",
+      "sources": "Sources",
+      "unknown_source": "The information for this source could not be retrieved.",
+      "category": "Category",
+      "communication": "Communication",
+      "transmitter": "Transmitter",
+      "receiver": "Receiver",
+      "warning": "(!) Highly questioned",
+      "event_label": "Evento"
+    }
+  },
   "es-MX": {
     "tiles": {
       "default": "Mapa",
@@ -103,7 +243,8 @@
         "Otras categorias"
       ],
       "info": "%n eventos ocurridos entre",
-      "default_categories_label": "Eventos"
+      "default_categories_label": "Eventos",
+      "fixed_label": "Áreas de Pesca"
     },
     "cardstack": {
       "date_title": "Fecha incidente",
@@ -208,8 +349,8 @@
       "explore_by_shapes__title": "Explore events by shape breakdown",
       "explore_by_shape__description": "Shapes map to a given type of event that appears on the timeline.<br><br>Select the shape marker to toggle this type of event on / off",
       "fullscreen_enter": "Fullscreen",
-      "fullscreen_exit": "Exit Fullscreen",
-      "reset_view": "Initial view",
+      "fullscreen_exit": "Exit fullscreen",
+      "reset_view": "Center",
       "download": {
         "button": "Download",
         "panel": {
@@ -226,7 +367,9 @@
             }
           }
         }
-      }
+      },
+      "language_pt": "Português (Brasil)",
+      "language_en": "English"
     },
     "timeline": {
       "labels_title": "Testimonies",
@@ -239,16 +382,13 @@
       ],
       "info": "Showing <span>%n events</span> that occurred between",
       "reset": "reset dates",
-      "default_categories_label": ""
-    },
-    "sociograma": {
-      "title": "Sociograma do evento",
-      "empty": "Selecione um evento na linha do tempo."
+      "default_categories_label": "",
+      "fixed_label": "Fishing Areas"
     },
     "cardstack": {
       "header": "selected events",
-      "title": "Informações sobre o evento",
-      "empty": "Selecione um evento na linha do tempo.",
+      "title": "Event information",
+      "empty": "Select an event on the timeline.",
       "timestamp": "Day and time",
       "unknown_location": "Unknown location",
       "estimated": "estimated",
@@ -264,7 +404,8 @@
       "communication": "Communication",
       "transmitter": "Transmitter",
       "receiver": "Receiver",
-      "warning": "(!) Highly questioned"
+      "warning": "(!) Highly questioned",
+      "event_label": "Event"
     }
   }
 }

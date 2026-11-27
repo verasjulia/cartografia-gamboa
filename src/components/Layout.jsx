@@ -19,12 +19,9 @@ import Timeline from "./time/Timeline";
 import Space from "./space/Space";
 import Search from "./controls/Search";
 import CardStack from "./controls/CardStack";
-import SideDrawer from "./controls/SideDrawer";
-import MediaItems, { hasItems, EventName } from "./controls/MediaItems";
 import NarrativeControls from "./controls/NarrativeControls";
 
 import colors from "../common/global";
-import copy from "../common/data/copy.json";
 import { binarySearch, insetSourceFrom } from "../common/utilities";
 
 class Dashboard extends Component {
@@ -41,17 +38,6 @@ class Dashboard extends Component {
     this.findEventIdx = this.findEventIdx.bind(this);
     this.onKeyDown = this.onKeyDown.bind(this);
     this.selectNarrativeStep = this.selectNarrativeStep.bind(this);
-    this.setDrawerExpanded = this.setDrawerExpanded.bind(this);
-    // Which side drawer, if any, fills the whole map ("left" | "right" | null).
-    // While one does, the other drawer's tab is disabled.
-    this.state = { expandedDrawer: null };
-  }
-
-  setDrawerExpanded(side, isExpanded) {
-    this.setState(({ expandedDrawer }) => {
-      if (isExpanded) return { expandedDrawer: side };
-      return expandedDrawer === side ? { expandedDrawer: null } : null;
-    });
   }
 
   componentDidMount() {
@@ -113,34 +99,6 @@ class Dashboard extends Component {
       isSelected
         ? selected.filter((ev) => ev.id !== event.id)
         : [...selected, event]
-    );
-  }
-
-  // Barra sociograma (left): for each selected event, "Evento: ..." and its
-  // `sociograma` items; opens by itself when an event has sociograma items
-  renderSociogramaBar() {
-    const { selected, app } = this.props;
-    const texts = copy[app.language].sociograma;
-
-    return (
-      <SideDrawer
-        title={texts.title}
-        hasContent={selected.some((event) => hasItems(event.sociograma))}
-        contentKey={selected.map((event) => event.id).join(",")}
-        isEmpty={selected.length === 0}
-        emptyMessage={texts.empty}
-        canExpand={this.state.expandedDrawer !== "right"}
-        onExpandedChange={(isExpanded) =>
-          this.setDrawerExpanded("left", isExpanded)
-        }
-      >
-        {selected.map((event) => (
-          <div key={event.id} className="event-block">
-            <EventName event={event} />
-            <MediaItems items={event.sociograma} />
-          </div>
-        ))}
-      </SideDrawer>
     );
   }
 
@@ -356,12 +314,7 @@ class Dashboard extends Component {
           }
           onHighlight={this.handleHighlight}
           getCategoryColor={this.getCategoryColor}
-          canExpand={this.state.expandedDrawer !== "left"}
-          onExpandedChange={(isExpanded) =>
-            this.setDrawerExpanded("right", isExpanded)
-          }
         />
-        {this.renderSociogramaBar()}
         <NarrativeControls
           narrative={
             app.associations.narrative

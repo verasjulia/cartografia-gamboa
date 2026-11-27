@@ -1,14 +1,10 @@
 /**
- * Black header band of the event bars (barra multimídia on the right, barra
- * sociograma on the left), with the bar title and a close (X) button.
- * Clicking anywhere on the band closes the bar. `closeSide` puts the X on the
- * "left" (default) or on the "right" of the band.
+ * Black header band of the event bar (barra multimídia, on the right), with
+ * the bar title and a close (X) button on the left. Clicking anywhere on the
+ * band closes the bar.
  */
-const BarHeader = ({ title, onClose, closeSide = "left" }) => (
-  <div
-    className={`bar-header${closeSide === "right" ? " close-right" : ""}`}
-    onClick={onClose}
-  >
+const BarHeader = ({ title, onClose }) => (
+  <div className="bar-header" onClick={onClose}>
     <button className="side-menu-burg is-active" aria-label="Fechar">
       <span />
     </button>

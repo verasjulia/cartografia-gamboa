@@ -1,3 +1,22 @@
 {
-  "zeis5": "**ZEIS 5**\n\nTexto de exemplo para a camada zeis5 inteira."
+  "parque-marinho-da-barra": {
+    "titulo": "Poligonal do Parque Marinho da Barra",
+    "descricao": ""
+  },
+  "zeis-gamboaunhao": {
+    "titulo": "Zeis 5 - Gamboa/Unhão",
+    "descricao": ""
+  },
+  "apcp-2016": {
+    "titulo": "Áreas de Proteção e Conservação Paisagística implementadas no PDDU de 2016",
+    "descricao": ""
+  },
+  "apcp-antigas": {
+    "titulo": "Áreas de Proteção e Conservação Paisagística implementadas previamente",
+    "descricao": ""
+  },
+  "areas-de-borda": {
+    "titulo": "Trechos de Área de Borda",
+    "descricao": ""
+  }
 }
