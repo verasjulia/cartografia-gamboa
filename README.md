@@ -45,7 +45,7 @@ O build usa caminhos relativos (`base: "./"` no [vite.config.js](vite.config.js)
 Os eventos ficam em [public/data/events.json](public/data/events.json). Cada um aparece na timeline como um quadradinho com o seu código. Ao clicar nele:
 
 * as camadas listadas em `camadas` aparecem no mapa. Camadas de eventos não acionados ficam ocultas; as que nenhum evento lista (mapa base, `bens-tombados`…) não mudam;
-* se `MOVE_MAP_ON_EVENT_SELECT` estiver `true` no `config.js`, o mapa vai para a `vista` (hoje está `false`: a vista fica solta);
+* se `MOVE_MAP_ON_EVENT_SELECT` estiver `true` no `config.js`, o mapa vai para a `vista` (hoje está `true`);
 * a **barra multimídia** ("Informações sobre o evento", à direita) abre se o evento tiver `titulo` ou `multimidia` e for o **único** acionado. Com dois ou mais eventos acionados ela fica recolhida, e a aba dela fica desativada;
 * a **barra sociograma** ("Sociograma do evento", à esquerda) abre se o evento tiver `sociograma`.
 
@@ -83,6 +83,8 @@ O X da barra multimídia só recolhe a barra: os eventos e as camadas continuam 
 * `date` segue o formato `M/D/AAAA` (mês/dia/ano). Só o ano define a coluna na timeline; a data define a ordem dentro do ano.
 * `camadas` são os nomes (IDs) das camadas no estilo do Mapbox Studio. Deixe essas camadas **ocultas** no Studio. Um nome que não existe no estilo gera um aviso no console do navegador.
 * Os campos `titulo`, `camadas`, `vista`, `multimidia` e `sociograma` são opcionais.
+* `"fixo": true` tira o evento dos anos e mostra o quadradinho à esquerda da timeline, separado por uma linha pontilhada (é o caso do mapa `P`). Ele ainda precisa de uma `date` dentro do intervalo da timeline, mas ela não muda a posição.
+* A `vista` respeita os limites do mapa no `config.js` (`minZoom` e `maxBounds`): um zoom menor que `minZoom` ou um ponto fora de `maxBounds` é ajustado.
 * `video` aceita arquivo (`.mp4`) ou link do YouTube/Vimeo. `sociograma` aceita os mesmos tipos de item que `multimidia`.
 * Arquivos de mídia vão em `public/midia/` e são referenciados **sem a barra inicial** (`midia/e1/foto.jpg`), para funcionar também no GitHub Pages.
 

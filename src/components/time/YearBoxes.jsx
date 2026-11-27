@@ -5,6 +5,9 @@
  * `ROWS` boxes; extra boxes open a new column to the right, inside the year's
  * slice. Each click adds the event to the selection or removes it, so
  * several events can be active together; active boxes get a red outline.
+ *
+ * Events with `"fixo": true` (e.g. the "P" map) are not placed under a year:
+ * they are drawn as boxes at the left, before the timeline, behind a divider.
  */
 const ROWS = 2;
 const LABEL_Y = 16;
@@ -16,6 +19,8 @@ const BOX_MAX_WIDTH = 46;
 const GAP = 6;
 // space kept free before the next year's dot
 const SLICE_END_PADDING = 16;
+// space between the fixed boxes and the start of the timeline
+const FIXED_GAP = 28;
 
 const compareCodes = (a, b) =>
   a.datetime - b.datetime ||
@@ -23,7 +28,16 @@ const compareCodes = (a, b) =>
 
 const YearBoxes = ({ years, events, selected, dims, onToggle }) => {
   const sortedYears = [...years].sort((a, b) => a - b);
-  const start = dims.marginLeft;
+  const fixedEvents = events
+    .filter((event) => event && event.fixo)
+    .sort(compareCodes);
+  const timelineEvents = events.filter((event) => event && !event.fixo);
+
+  const fixedX = dims.marginLeft;
+  const start =
+    fixedEvents.length > 0
+      ? fixedX + fixedEvents.length * (BOX_MAX_WIDTH + GAP) - GAP + FIXED_GAP
+      : dims.marginLeft;
   const end = dims.width - dims.marginLeft;
   // width is 0 until the timeline is measured
   if (!(end > start) || sortedYears.length === 0) return null;
@@ -33,8 +47,8 @@ const YearBoxes = ({ years, events, selected, dims, onToggle }) => {
     acc[year] = [];
     return acc;
   }, {});
-  events.forEach((event) => {
-    if (!event || !event.datetime) return;
+  timelineEvents.forEach((event) => {
+    if (!event.datetime) return;
     const year = event.datetime.getFullYear();
     if (year in eventsByYear) eventsByYear[year].push(event);
   });
@@ -51,8 +65,47 @@ const YearBoxes = ({ years, events, selected, dims, onToggle }) => {
 
   const selectedIds = selected.map((ev) => ev.id);
 
+  const renderBox = (event, boxX, boxY, width) => (
+    <g
+      key={event.id}
+      className={`event-box${
+        selectedIds.includes(event.id) ? " selected" : ""
+      }`}
+      transform={`translate(${boxX}, ${boxY})`}
+      onClick={() => onToggle(event)}
+    >
+      <title>{event.titulo || event.civId}</title>
+      <rect width={width} height={BOX_HEIGHT} />
+      <text x={width / 2} y={BOX_HEIGHT / 2}>
+        {event.civId}
+      </text>
+    </g>
+  );
+
+  const fixedY = (dims.contentHeight - BOX_HEIGHT) / 2;
+  const dividerX = start - FIXED_GAP / 2;
+
   return (
     <g className="year-boxes">
+      {fixedEvents.length > 0 && (
+        <g className="fixed-boxes">
+          {fixedEvents.map((event, idx) =>
+            renderBox(
+              event,
+              fixedX + idx * (BOX_MAX_WIDTH + GAP),
+              fixedY,
+              BOX_MAX_WIDTH
+            )
+          )}
+          <line
+            className="fixed-divider"
+            x1={dividerX}
+            x2={dividerX}
+            y1={8}
+            y2={dims.contentHeight - 8}
+          />
+        </g>
+      )}
       <line className="year-line" x1={start} x2={end} y1={LINE_Y} y2={LINE_Y} />
       {sortedYears.map((year, yearIdx) => {
         const x = start + yearIdx * step + DOT_RADIUS;
@@ -69,22 +122,7 @@ const YearBoxes = ({ years, events, selected, dims, onToggle }) => {
               const row = idx % ROWS;
               const boxX = x - DOT_RADIUS + column * (boxWidth + GAP);
               const boxY = BOXES_TOP + row * (BOX_HEIGHT + GAP);
-              const isSelected = selectedIds.includes(event.id);
-
-              return (
-                <g
-                  key={event.id}
-                  className={`event-box${isSelected ? " selected" : ""}`}
-                  transform={`translate(${boxX}, ${boxY})`}
-                  onClick={() => onToggle(event)}
-                >
-                  <title>{event.civId}</title>
-                  <rect width={boxWidth} height={BOX_HEIGHT} />
-                  <text x={boxWidth / 2} y={BOX_HEIGHT / 2}>
-                    {event.civId}
-                  </text>
-                </g>
-              );
+              return renderBox(event, boxX, boxY, boxWidth);
             })}
           </g>
         );

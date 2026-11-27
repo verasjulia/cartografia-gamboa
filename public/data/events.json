@@ -1,5 +1,45 @@
 [
   {
+    "id": "P",
+    "fixo": true,
+    "titulo": "Mapa da pesca",
+    "vista": {
+      "lat": -12.654,
+      "lng": -38.275,
+      "zoom": 9
+    },
+    "description": "",
+    "date": "1/1/2026",
+    "time": "",
+    "location": "",
+    "latitude": "",
+    "longitude": "",
+    "associations": [],
+    "sources": [],
+    "camadas": [
+      "zeis5",
+      "marinha",
+      "peixe-aquario",
+      "peixe-pequeno-2",
+      "peixe-pequeno",
+      "peixe-grande-2",
+      "peixe-grande",
+      "polvo",
+      "buzio",
+      "estrela",
+      "pinauna",
+      "vermelho",
+      "cavala",
+      "guaricema",
+      "eixo-marinha",
+      "projecao-ponte",
+      "caminhos-pesca",
+      "antigas-areas-de-pesca",
+      "parque-marinho-da-barra",
+      "areas-de-pesca"
+    ]
+  },
+  {
     "id": "E1",
     "description": "",
     "date": "1/1/2016",
@@ -9,11 +49,6 @@
     "longitude": "",
     "associations": [],
     "sources": [],
-    "camadas": [
-      "savam-apcp",
-      "parque-marinho-barra",
-      "zeis-5"
-    ],
     "vista": {
       "lat": -12.986,
       "lng": -38.522,
@@ -31,10 +66,6 @@
     "longitude": "",
     "associations": [],
     "sources": [],
-    "camadas": [
-      "reforma-viaduto",
-      "av-7"
-    ],
     "vista": {
       "lat": -12.986,
       "lng": -38.522,

@@ -59,6 +59,8 @@ function createEventSchema(custom) {
       // content of the right bar (multimídia) and the left bar (sociograma)
       multimidia: Joi.array().items(Joi.object()),
       sociograma: Joi.array().items(Joi.object()),
+      // true: drawn as a box at the left of the timeline, not under its year
+      fixo: Joi.boolean(),
       ...joiFromCustom(custom),
     })
     .and("latitude", "longitude")

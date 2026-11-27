@@ -117,6 +117,12 @@
           fill: $midwhite;
         }
 
+        .fixed-divider {
+          stroke: $midwhite;
+          stroke-width: 1;
+          stroke-dasharray: 2px 3px;
+        }
+
         .year-label {
           fill: $offwhite;
           font-size: $normal;

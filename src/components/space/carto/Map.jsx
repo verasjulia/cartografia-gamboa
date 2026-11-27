@@ -39,6 +39,18 @@ function toMapboxBounds(bounds) {
 }
 
 /**
+ * In development (npm run dev), asks Mapbox for the latest published style
+ * instead of a copy cached for up to ~30 min, so changes published in Mapbox
+ * Studio show up on reload. The built site keeps the normal cache.
+ */
+function freshStyleInDev(url, resourceType) {
+  if (!import.meta.env.DEV || resourceType !== "Style") return { url };
+  const fresh = new URL(url);
+  fresh.searchParams.set("fresh", "true");
+  return { url: fresh.toString() };
+}
+
+/**
  * Map drawn with Mapbox GL JS, using the Mapbox style set in config.js.
  * The SVG event layers (events, clusters, narratives, regions, sites) are
  * not rendered. Selecting an event shows its `camadas` and flies to its
@@ -262,6 +274,7 @@ class Map extends Component {
         minZoom: mapConfig.minZoom,
         maxZoom: mapConfig.maxZoom,
         maxBounds: toMapboxBounds(mapConfig.maxBounds),
+        transformRequest: freshStyleInDev,
       });
     } catch (err) {
       // e.g. browser without WebGL: keep the rest of the app usable

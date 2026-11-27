@@ -20,13 +20,13 @@ const config = {
         anchor: [-12.986, -38.522],
         maxZoom: 18,
         // furthest zoom out allowed
-        minZoom: 10,
+        minZoom: 9,
         startZoom: 15.8,
-        // Area the map can show: what zoom 10 centred on lat -12.915,
+        // Area the map can show: what zoom 9 centred on lat -12.915,
         // lng -38.524 shows on a 1920x1080 screen. [[lat, lng] SW, [lat, lng] NE]
         maxBounds: [
-          [-13.2761, -39.1832],
-          [-12.5533, -37.8648],
+          [-13.6375, -39.8432],
+          [-12.1925, -37.2048],
         ],
       },
       timeline: {
@@ -136,7 +136,7 @@ const config = {
       USE_SITES: false,
       ZOOM_TO_TIMEFRAME_ON_TIMELINE_CLICK: false,
       // true: selecting an event moves the map to its "vista" (events.json)
-      MOVE_MAP_ON_EVENT_SELECT: false,
+      MOVE_MAP_ON_EVENT_SELECT: true,
       FETCH_EXTERNAL_MEDIA: false,
       USE_MEDIA_CACHE: false,
       GRAPH_NONLOCATED: false,
