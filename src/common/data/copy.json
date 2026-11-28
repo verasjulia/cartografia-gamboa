@@ -137,6 +137,13 @@
       "receiver": "Receiver",
       "warning": "(!) Highly questioned",
       "event_label": "Evento"
+    },
+    "topbar": {
+      "title": "Cartografia dos Impactos na Gamboa de Baixo",
+      "about": "Sobre o projeto",
+      "sociogram": "Sociograma",
+      "howto": "Como usar a plataforma",
+      "placeholder": "Conteúdo em breve."
     }
   },
   "es-MX": {
@@ -406,6 +413,13 @@
       "receiver": "Receiver",
       "warning": "(!) Highly questioned",
       "event_label": "Event"
+    },
+    "topbar": {
+      "title": "Mapping the Impacts on Gamboa de Baixo",
+      "about": "About the project",
+      "sociogram": "Sociogram",
+      "howto": "How to use the platform",
+      "placeholder": "Content coming soon."
     }
   }
 }

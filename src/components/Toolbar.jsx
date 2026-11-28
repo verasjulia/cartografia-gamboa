@@ -24,18 +24,6 @@ import { ToolbarButton } from "./controls/atoms/ToolbarButton";
 import { FullscreenToggle } from "./controls/FullScreenToggle";
 import { ResetViewButton } from "./controls/ResetViewButton";
 import DownloadPanel from "./controls/DownloadPanel";
-import copy from "../common/data/copy.json";
-
-// interface languages (copy.json); `titleKey` is the button's tooltip
-const LANGUAGES = [
-  { code: "pt-BR", label: "PT", titleKey: "language_pt" },
-  { code: "en-US", label: "ENG", titleKey: "language_en" },
-];
-
-// Wraps ToolbarButton so react-tabs does not count it as a tab
-function LanguageButton(props) {
-  return <ToolbarButton {...props} />;
-}
 
 class Toolbar extends Component {
   constructor(props) {
@@ -291,7 +279,6 @@ class Toolbar extends Component {
     const { features, narratives, toolbarCopy } = this.props;
     const narrativesExist = narratives && narratives.length !== 0;
     const { panels } = toolbarCopy;
-    const toolbarText = copy[this.props.language].toolbar;
 
     const narrativesIdx = 0;
     const categoryIdxs = getCategoryIdxs(
@@ -344,7 +331,7 @@ class Toolbar extends Component {
               : null}
           </TabList>
         </div>
-        {/* bottom-left corner: view buttons on top, language buttons below */}
+        {/* bottom-left corner: Centralizar and Tela cheia, side by side */}
         <div className="toolbar-controls">
           <div className="toolbar-row">
             <ResetViewButton
@@ -354,17 +341,6 @@ class Toolbar extends Component {
             {features.USE_FULLSCREEN && (
               <FullscreenToggle language={this.props.language} />
             )}
-          </div>
-          <div className="toolbar-row">
-            {LANGUAGES.map(({ code, label, titleKey }) => (
-              <LanguageButton
-                key={code}
-                label={toolbarText[titleKey]}
-                text={label}
-                isActive={this.props.language === code}
-                onClick={() => this.props.actions.toggleLanguage(code)}
-              />
-            ))}
           </div>
         </div>
         <BottomActions

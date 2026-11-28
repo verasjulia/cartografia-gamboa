@@ -433,7 +433,16 @@ export function updateMapView(lat, lng, zoom) {
   };
 }
 
+// event whose `vista` (events.json) the Centralizar button goes back to
+const RESET_VIEW_EVENT = "E1";
+
+// Centralizar: the view of event 1 (its `vista`: centre and zoom), or the
+// initial view (config.js) if it has none
 export function resetMapView() {
-  const { lat, lng, zoom } = initialMapView;
-  return updateMapView(lat, lng, zoom);
+  return (dispatch, getState) => {
+    const events = getState().domain.events || [];
+    const event = events.find((ev) => ev.civId === RESET_VIEW_EVENT);
+    const { lat, lng, zoom } = event?.vista || initialMapView;
+    dispatch(updateMapView(lat, lng, zoom));
+  };
 }

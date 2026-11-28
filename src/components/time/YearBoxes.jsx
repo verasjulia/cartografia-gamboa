@@ -1,4 +1,5 @@
 import { useState } from "react";
+import copy from "../../common/data/copy.json";
 
 /**
  * Timeline made of a fixed list of years, each taking an equal slice of the
@@ -17,10 +18,10 @@ import { useState } from "react";
  */
 // Sizes in px. The svg is 140 high ($timeline-height) and the band takes its
 // bottom 78 ($timeline-band-height), so the band starts at y = 62.
-const LINE_Y = 91;
-const MARKER_SIZE = 12;
-const MARKER_HIT = 30; // invisible clickable area around the square
-const LABEL_Y = 117;
+const LINE_Y = 83;
+const MARKER_SIZE = 18;
+const MARKER_HIT = 34; // invisible clickable area around the square
+const LABEL_Y = 112;
 const BOX_HEIGHT = 26;
 const BOX_MAX_WIDTH = 70;
 const BOX_GAP = 6; // between columns
@@ -36,6 +37,12 @@ const SLICE_END_PADDING = 8;
 const FIXED_COLUMN_WIDTH = 78;
 const FIXED_GAP = 39;
 const FIXED_KEY = "fixo";
+// the box labels' word in every language ("Evento", "Event"...): the
+// layout is measured with the longest, so nothing moves when the language
+// changes
+const LONGEST_EVENT_WORD = Object.values(copy)
+  .map((texts) => texts.cardstack?.event_label || "")
+  .reduce((a, b) => (b.length > a.length ? b : a), "");
 
 const compareCodes = (a, b) =>
   a.datetime - b.datetime ||
@@ -102,11 +109,17 @@ const YearBoxes = ({
   });
 
   // Box width: wide enough for the longest label at BOX_FONT_SIZE (a
-  // character is about half the font size wide), the same for every box
+  // character is about half the font size wide), the same for every box.
+  // Measured with the longest word of all the languages, so the boxes and
+  // years keep their place when the language changes
+  const layoutWord =
+    LONGEST_EVENT_WORD.length > String(eventWord).length
+      ? LONGEST_EVENT_WORD
+      : eventWord;
   const longestLabel = Math.max(
     1,
     ...fixedEvents.map((event) => String(event.civId).length),
-    ...timelineEvents.map((event) => eventLabel(event.civId, eventWord).length)
+    ...timelineEvents.map((event) => eventLabel(event.civId, layoutWord).length)
   );
   const columnsOf = (year) =>
     Math.max(1, Math.ceil(eventsByYear[year].length / 2));
@@ -229,24 +242,14 @@ const YearBoxes = ({
 
   return (
     <g className="year-boxes">
-      {hasFixed && (
-        <>
-          {renderGroup(
-            FIXED_KEY,
-            fixedX,
-            fixedEvents,
-            fixedLabelLines,
-            (event) => String(event.civId)
-          )}
-          <line
-            className="fixed-divider"
-            x1={start - FIXED_GAP / 2}
-            x2={start - FIXED_GAP / 2}
-            y1={LINE_Y - 23}
-            y2={LINE_Y + 39}
-          />
-        </>
-      )}
+      {hasFixed &&
+        renderGroup(
+          FIXED_KEY,
+          fixedX,
+          fixedEvents,
+          fixedLabelLines,
+          (event) => String(event.civId)
+        )}
       <line className="year-line" x1={start} x2={end} y1={LINE_Y} y2={LINE_Y} />
       {sortedYears.map((year, yearIdx) =>
         renderGroup(

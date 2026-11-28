@@ -1,0 +1,132 @@
+// Top bar (TopBar.jsx): title, panel buttons (Sobre o Projeto, Sociograma)
+// and language buttons, on the same colour as the timeline's band. Buttons
+// are dark grey; the selected one (open panel, current language) light grey.
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: $topbar-height;
+  z-index: $header + 1;
+  display: flex;
+  align-items: stretch; // title block, divider and rest: full height
+  box-sizing: border-box;
+  color: #2b2b2b;
+  font-size: $large; // the same for the title and all the buttons
+
+  // Title block, from the left edge to the divider: the band's colour, 50%
+  // transparent, so the map shows through. All the titles (one per language)
+  // are stacked in one cell; only the current one is visible, the cell is as
+  // wide as the longest
+  .top-bar-title {
+    display: grid;
+    align-items: center;
+    margin: 0;
+    padding: 0 40px 0 16px;
+    background: rgba($timeline-band-color, 0.5);
+    font-size: inherit;
+    font-weight: 400;
+    white-space: nowrap;
+    flex: none;
+
+    span {
+      grid-area: 1 / 1;
+    }
+
+    .hidden {
+      visibility: hidden;
+    }
+  }
+
+  // Rest of the bar: an empty stretch (same see-through background as the
+  // title) and, in the top-right corner, one continuous strip of buttons, the
+  // bar's full height, with a grey line between them: Sobre o Projeto and
+  // Sociograma, Como usar a plataforma (same width), then PT and EN.
+  .top-bar-main {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    background: rgba($timeline-band-color, 0.5);
+  }
+
+  .top-bar-buttons,
+  .top-bar-languages {
+    display: flex;
+    gap: 1px;
+    padding-left: 1px; // grey line on the left of the strip / between groups
+    background: #9a9a9a; // shows in the 1px gaps as the lines between buttons
+  }
+
+
+  .top-bar-button {
+    height: 100%;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 0;
+    background: #2b2b2b;
+    color: #fff;
+    font-family: inherit;
+    font-size: inherit;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s ease;
+
+    &:hover {
+      background: #444;
+    }
+
+    &.active {
+      background: #a9a9a9;
+      color: #2b2b2b;
+    }
+  }
+
+  .top-bar-buttons .top-bar-button {
+    width: 180px;
+    font-size: 13px; // a bit smaller than the title, PT and EN
+  }
+
+  // PT, EN
+  .top-bar-button.language {
+    width: 44px;
+    padding: 0;
+  }
+}
+
+// Panel opened from the top bar: docked on the left, from the bar down to
+// the timeline, the same width as the barra multimídia
+.top-bar-panel {
+  position: fixed;
+  top: $topbar-height;
+  left: 0;
+  bottom: $timeline-height;
+  width: $drawer-width;
+  z-index: $header;
+  display: flex;
+  flex-direction: column;
+  background: $offwhite;
+  color: $black;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &.open {
+    transform: translateX(0);
+    box-shadow: 10px 0 38px rgba(0, 0, 0, 0.3);
+  }
+
+  .top-bar-panel-content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 20px;
+
+    p {
+      margin: 0 0 8px;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+  }
+
+  @media screen and (max-width: 600px) {
+    width: 100vw;
+  }
+}

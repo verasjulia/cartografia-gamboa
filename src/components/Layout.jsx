@@ -6,6 +6,7 @@ import * as actions from "../actions";
 import * as selectors from "../selectors";
 
 import Toolbar from "./Toolbar";
+import TopBar from "./TopBar";
 import InfoPopup from "./InfoPopup";
 import Notification from "./Notification";
 import TemplateCover from "./TemplateCover";
@@ -268,6 +269,7 @@ class Dashboard extends Component {
 
     return (
       <div>
+        <TopBar />
         {
           <Toolbar
             isNarrative={!!app.associations.narrative}

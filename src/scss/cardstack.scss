@@ -38,11 +38,11 @@
     max-height: calc(100% - 20px);
   }
 
-  // Drawer docked on the right edge, from the top down to the timeline.
+  // Drawer docked on the right edge, from the top bar down to the timeline.
   // Collapsed it is pushed off-screen, leaving only its tab visible.
   &.drawer {
     position: fixed;
-    top: 0;
+    top: $topbar-height;
     right: 0;
     bottom: $timeline-height;
     width: $drawer-width;
