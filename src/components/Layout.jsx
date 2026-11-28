@@ -39,6 +39,9 @@ class Dashboard extends Component {
     this.findEventIdx = this.findEventIdx.bind(this);
     this.onKeyDown = this.onKeyDown.bind(this);
     this.selectNarrativeStep = this.selectNarrativeStep.bind(this);
+    // left drawer (top bar panels) and right drawer (barra multimídia): only
+    // one of them can be expanded at a time
+    this.state = { leftExpanded: false, rightExpanded: false };
   }
 
   componentDidMount() {
@@ -269,7 +272,10 @@ class Dashboard extends Component {
 
     return (
       <div>
-        <TopBar />
+        <TopBar
+          canExpand={!this.state.rightExpanded}
+          onExpandedChange={(leftExpanded) => this.setState({ leftExpanded })}
+        />
         {
           <Toolbar
             isNarrative={!!app.associations.narrative}
@@ -316,6 +322,8 @@ class Dashboard extends Component {
           }
           onHighlight={this.handleHighlight}
           getCategoryColor={this.getCategoryColor}
+          canExpand={!this.state.leftExpanded}
+          onExpandedChange={(rightExpanded) => this.setState({ rightExpanded })}
         />
         <NarrativeControls
           narrative={

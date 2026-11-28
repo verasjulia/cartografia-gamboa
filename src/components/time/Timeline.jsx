@@ -269,6 +269,7 @@ class Timeline extends Component {
         onToggle={this.props.methods.onToggleEvent}
         eventWord={texts.cardstack.event_label}
         fixedLabel={texts.timeline.fixed_label}
+        language={this.props.app.language}
       />
     );
   }

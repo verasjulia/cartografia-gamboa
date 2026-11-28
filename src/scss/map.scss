@@ -203,6 +203,10 @@ $credits-color: #4a4a4a;
 
 // Text shown when clicking a map feature (public/data/popups.json)
 .feature-popup {
+  a {
+    @include text-link;
+  }
+
   .mapboxgl-popup-content {
     padding: 10px 26px 10px 12px;
     background: #fff; // same as the popup tip

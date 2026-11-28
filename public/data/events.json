@@ -16,7 +16,20 @@
     "longitude": "",
     "associations": [],
     "sources": [],
-    "camadas": []
+    "camadas": [
+      "guaricema",
+      "cavala",
+      "vermelho",
+      "pinauna",
+      "estrela",
+      "buzio",
+      "polvo",
+      "peixe-grande",
+      "peixe-grande-2",
+      "peixe-pequeno",
+      "peixe-pequeno-2",
+      "peixe-aquario"
+    ]
   },
   {
     "id": "Áreas",
@@ -35,7 +48,14 @@
     "longitude": "",
     "associations": [],
     "sources": [],
-    "camadas": []
+    "camadas": [
+      "areas-de-pesca",
+      "antigas-areas-de-pesca",
+      "caminhos-pesca",
+      "projecao-ponte",
+      "eixo-marinha",
+      "marinha"
+    ]
   },
   {
     "id": "E1",
@@ -83,7 +103,38 @@
       },
       {
         "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\n"
+      },
+      {
+        "tipo": "texto",
         "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>"
+      }
+    ],
+    "titulo_en": "PDDU – Gamboa ZEIS-5 + Waterfront Area + Barra Marine Park",
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2016\n\n### **Event 1:** PDDU – Gamboa ZEIS-5 + Waterfront Area + Barra Marine Park"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\nOn 30 June 2016, Law No. 9,069/2016 was enacted, establishing Salvador's Urban Development Master Plan (PDDU 2016). It is the basic instrument of municipal urban policy and guides the Land Use and Occupation Law (LOUOS) and sectoral plans. Three provisions of the plan directly affect Gamboa de Baixo:\n\n1- ZEIS-5. The plan created this category of Special Zone of Social Interest for settlements of quilombola and traditional communities, especially those linked to fishing and shellfish gathering. Its goals are land tenure regularisation, environmental recovery and the preservation of traditions and culture. The PDDU itself required it to be implemented in the short term, within four years (arts. 68, §2, V, and 166, V and §4).\n\n2- Waterfront Area (Área de Borda Marítima), Stretch 4 (from Conceição to the Vitória slope). The community was placed in this stretch. The guidelines provide for:\n\n- enhancing the Conceição/Gamboa/Aflitos axis;\n- encouraging hotels, restaurants, museums and tourist and cultural activities;\n- creating public access to the beaches;\n- regularising settlements that can be urbanised, with resettlement of areas deemed \"non-urbanisable\" (arts. 272 and 274, §4).\n\n3- Barra Marine Park. It was designated as an area for studies on creating a municipal Conservation Unit and classified as an Area of Natural Resource Protection (APRN). Its territorial scope and forms of management were defined in Decree No. 30,953 of 12 April 2019 (arts. 250, V; 265, sole paragraph, VIII; 266, XV; 267, XV)."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\nPDDU 2016 has an ambivalent effect on Gamboa. Its designation as ZEIS-5 resulted from the community's mobilisation and organisation during the review of the plan. It represents the legal recognition of Gamboa as a traditional fishing territory and provides a legal basis for its permanence.\n\nThis protection, however, depends on regulations that remain unfinished, even though the plan itself set a short deadline for implementing them. The Land Tenure Regularisation Plan is one of the pending steps. As a result, tenure insecurity persists.\n\nAt the same time, the guidelines for Stretch 4 of the Waterfront Area target the same territory for tourism and real estate development of the shoreline. Two provisions keep open the threat of removing a community settled on the seafront: the exception allowing resettlement of \"non-urbanisable\" areas; and art. 64, III, which allows the resettlement of occupations located on beach strips.\n\nFinally, Barra Marine Park bans fishing within its boundaries and was planned without any mention of artisanal fishing or of the communities that use the area. This opens the possibility of overlapping with Gamboa's fishing grounds and of restrictions on the use of its \"maretório\" (sea territory)."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\nTenure insecurity; Real estate valorisation/pressure; Touristification and new uses of the waterfront; Eviction; Reduced fishing and shellfish gathering areas; Strengthening of community organisation; Political advocacy"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
       }
     ]
   },
@@ -102,7 +153,60 @@
       "lng": -38.522,
       "zoom": 15.8
     },
-    "titulo": "Obra de manutenção no viaduto + Morte de pescador"
+    "titulo": "Obra de manutenção no viaduto",
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2016\n\n### **Evento 2:** Obra de manutenção no viaduto"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\nO pescador Cláudio de Oliveira Santos, de 54 anos, morador da Gamboa de Baixo, morreu ao ser atingido na cabeça por uma pedra, ao passar por debaixo do viaduto em obras. O viaduto liga o Campo Grande à Avenida Contorno e estava interditado e passando por obras de manutenção, que são de responsabilidade da Secretaria Municipal de Manutenção (Seman). Por meio de nota, o órgão disse que a área estava isolada para obras de recuperação das estruturas metálica e de concreto do viaduto. O órgão acrescentou que a intervenção já estava em fase final quando a pedra soltou do viaduto e atingiu o homem na cabeça."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n- [G1 - Pedra cai de viaduto em obras e mata pedestre no centro de Salvador - notícias em Bahia](https://g1.globo.com/bahia/noticia/2016/12/pedra-cai-de-viaduto-e-mata-pedestre-na-avenida-contorno-diz-transalvador.html)\n- [Jornal da Manhã | Pescador morre após ser atingido por concreto de obra na região da Gamboa, em Salvador | Globoplay](https://globoplay.globo.com/v/5540439/)"
+      }
+    ],
+    "titulo_en": "Maintenance works on the overpass",
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2016\n\n### **Event 2:** Maintenance works on the overpass"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\nFisherman Cláudio de Oliveira Santos, 54, a resident of Gamboa de Baixo, died after being struck on the head by a stone as he walked under the overpass that was undergoing works. The overpass links Campo Grande to Contorno Avenue and was closed for maintenance works, which are the responsibility of the Municipal Maintenance Department (Seman). In a statement, the department said that the area had been cordoned off for the restoration of the overpass's metal and concrete structures. It added that the works were already in their final phase when the stone came loose from the overpass and hit the man on the head."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n- [G1 - Pedra cai de viaduto em obras e mata pedestre no centro de Salvador - notícias em Bahia](https://g1.globo.com/bahia/noticia/2016/12/pedra-cai-de-viaduto-e-mata-pedestre-na-avenida-contorno-diz-transalvador.html)\n- [Jornal da Manhã | Pescador morre após ser atingido por concreto de obra na região da Gamboa, em Salvador | Globoplay](https://globoplay.globo.com/v/5540439/)"
+      }
+    ]
   },
   {
     "id": "E3",
@@ -113,7 +217,59 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2019\n\n### **Evento 3:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2019\n\n### **Event 3:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E4.1",
@@ -124,7 +280,59 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2020\n\n### **Evento 4.1:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2020\n\n### **Event 4.1:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E4.2",
@@ -135,7 +343,59 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2020\n\n### **Evento 4.2:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2020\n\n### **Event 4.2:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E5",
@@ -146,7 +406,61 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2021\n\n### **Evento 5:** Início da Regularização da ZEIS + Plano de Massas"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\nO PDDU 2016 estabelece que a regularização de cada ZEIS deve seguir um Plano de Regularização Fundiária, aprovado por ato do Executivo, composto de três peças (arts. 79 e 80):\n\n- Plano de Massas da Urbanização: diagnóstico, parâmetros urbanísticos, áreas para reassentamento e equipamentos, solução para risco e infraestrutura, estimativa de custos e indicação de obras e remoções necessárias;\n- Plano de Regularização Jurídico-Legal: levantamento da situação documental e registral e indicação dos instrumentos de titulação;\n- Plano de Ação Social e Reassentamento: justificativa e mapeamento das remoções, condições do reassentamento, canais de participação e alternativas de emprego e renda.\n\nTodas as etapas devem passar pela Comissão de Regularização de ZEIS (art. 81). A Gamboa de Baixo/Unhão (ZEIS nº 12) foi a primeira ZEIS-5 de Salvador a iniciar sua regulamentação.\n\nO Decreto nº 33.421/2020, que regulamenta a REURB no Município, atribuiu à Fundação Mário Leal Ferreira (FMLF) duas tarefas: elaborar o Plano de Massas e instituir a Comissão de Regularização de ZEIS. A FMLF conduziu o diagnóstico da área, o levantamento das inconformidades com a legislação e a indicação das intervenções urbanísticas necessárias, que serviram de base a uma minuta de lei de regulamentação edilícia. O Resumo Executivo desses estudos é de setembro de 2020.\n\nA Comissão de Regularização da ZEIS Gamboa de Baixo/Unhão, porém, só foi instituída pelo Decreto Municipal nº 33.680, de 22 de março de 2021. Ela reúne representantes da Prefeitura, da Câmara Municipal e das associações de moradores da Gamboa e do Solar da União, comunidade vizinha. A regularização jurídico-legal ficou sob responsabilidade da SEINFRA e ainda não foi concluída."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\nA instalação da Comissão e a entrega do Plano de Massas são uma conquista da mobilização comunitária e o primeiro passo concreto para efetivar a ZEIS-5 prevista no PDDU 2016. Foi também a única Comissão de Regularização de ZEIS criada no município após o fim, em 2020, do prazo de quatro anos fixado para as ZEIS-5.\n\nO processo, no entanto, nasceu incompleto e com falhas de participação: dos três planos exigidos, apenas o Plano de Massas foi elaborado; os Planos de Regularização Jurídico-Legal e de Ação Social e Reassentamento não foram produzidos; a minuta de regulamentação edilícia não foi convertida em lei; o Plano de Massas foi concluído antes de existir a instância participativa que deveria deliberar sobre ele; com a pandemia, as reuniões com a comunidade ocorreram em sua maioria de forma remota, com dificuldades de acesso dos moradores e insatisfação expressa quanto à transparência do processo.\n\nSomam-se a isso os entraves federativos. A área é terreno de marinha da União, e o início da regularização dependeu da cessão do imóvel ao Município por Concessão de Direito Real de Uso. Mais de cinco anos depois de firmado, esse contrato ainda não havia sido registrado em cartório, e não há notícias de apresentação dos planos relacionados à Regularização Fundiária.\n\nO resultado é uma regularização inconclusa. Ela mantém a insegurança fundiária e deixa a definição de eventuais remoções e reassentamentos sem o plano social e as salvaguardas que o PDDU exige."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\nInsegurança fundiária; Moradia; Negligência estatal; Fortalecimento da organização comunitária; Incidência política"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\nE1 (2016 – PDDU): o E5 é o desdobramento direto da demarcação como ZEIS-5. O PDDU fixou prazo de quatro anos para a implementação (art. 166, §4º), que se esgotou em 2020 sem regulamentação concluída."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "titulo": "Início da Regularização da ZEIS + Plano de Massas",
+    "titulo_en": "Start of the ZEIS Regularisation + Massing Plan",
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2021\n\n### **Event 5:** Start of the ZEIS Regularisation + Massing Plan"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\nPDDU 2016 establishes that the regularisation of each ZEIS (Special Zone of Social Interest) must follow a Land Tenure Regularisation Plan, approved by executive act and made up of three parts (arts. 79 and 80):\n\n- Urbanisation Massing Plan (Plano de Massas): diagnosis, urban planning parameters, areas for resettlement and public facilities, solutions for risk and infrastructure, cost estimates and identification of the works and removals required;\n- Legal Regularisation Plan: survey of the documentary and registry situation and identification of the titling instruments;\n- Social Action and Resettlement Plan: justification and mapping of removals, resettlement conditions, channels for participation and alternatives for employment and income.\n\nAll stages must go through the ZEIS Regularisation Commission (art. 81). Gamboa de Baixo/Unhão (ZEIS No. 12) was the first ZEIS-5 in Salvador to begin its regulation.\n\nDecree No. 33,421/2020, which regulates Urban Land Regularisation (REURB) in the municipality, assigned two tasks to the Mário Leal Ferreira Foundation (FMLF): drawing up the Massing Plan and setting up the ZEIS Regularisation Commission. FMLF carried out the diagnosis of the area, the survey of non-compliance with legislation and the identification of the urban interventions needed, which formed the basis of a draft building regulation bill. The Executive Summary of these studies dates from September 2020.\n\nThe Regularisation Commission for the Gamboa de Baixo/Unhão ZEIS, however, was only set up by Municipal Decree No. 33,680 of 22 March 2021. It brings together representatives of the City Government, the City Council and the residents' associations of Gamboa and Solar da União, a neighbouring community. The legal regularisation was placed under the responsibility of SEINFRA and has not yet been completed."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\nSetting up the Commission and delivering the Massing Plan are an achievement of community mobilisation and the first concrete step towards implementing the ZEIS-5 provided for in PDDU 2016. It was also the only ZEIS Regularisation Commission created in the municipality after the four-year deadline set for ZEIS-5 expired in 2020.\n\nThe process, however, was incomplete from the start and had participation flaws: of the three plans required, only the Massing Plan was drawn up; the Legal Regularisation Plan and the Social Action and Resettlement Plan were not produced; the draft building regulation was not turned into law; the Massing Plan was completed before the participatory body that was supposed to deliberate on it existed; and due to the pandemic, meetings with the community were mostly held online, with residents facing difficulties in accessing them and expressing dissatisfaction with the transparency of the process.\n\nOn top of this come federal obstacles. The area is marine land (terreno de marinha) owned by the Federal Government, and starting the regularisation depended on the property being transferred to the municipality through a Concession of Real Right of Use (CDRU). More than five years after it was signed, this contract had still not been registered at the land registry, and there is no news of the plans related to Land Tenure Regularisation being presented.\n\nThe result is an unfinished regularisation. It perpetuates tenure insecurity and leaves decisions on any removals and resettlements without the social plan and safeguards required by the PDDU."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\nTenure insecurity; Housing; State neglect; Strengthening of community organisation; Political advocacy"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\nE1 (2016 – PDDU): E5 is the direct follow-up to the designation as ZEIS-5. The PDDU set a four-year deadline for implementation (art. 166, §4), which expired in 2020 without the regulation being completed."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E6",
@@ -157,7 +471,61 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2022\n\n### **Evento 6:** Chacina da Gamboa"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\nNa madrugada de 1º de março de 2022, durante uma ação da Polícia Militar na Gamboa de Baixo, três jovens negros da comunidade foram mortos a tiros: Alexandre Santos dos Reis, de 20 anos, Cléverson Guimarães Cruz, de 22, e Patrick Sousa Sapucaia, de 16. Segundo a denúncia do Ministério Público da Bahia, apresentada pelo GEOSP e pela 2ª Promotoria de Justiça do Júri, não houve confronto armado: os jovens foram abordados pelos policiais quando participavam de uma festa na comunidade.\n\nO processo tem os seguintes marcos:\n\n- novembro de 2023: o MP-BA denunciou três policiais militares por homicídio qualificado;\n- 2023: os denunciados foram afastados das ruas por 180 dias e proibidos de ir à Gamboa e de manter contato com testemunhas e familiares das vítimas durante o processo;\n- fevereiro de 2024: quatro policiais foram denunciados por alterar a cena do crime, lavando com vassoura, baldes e água das casas da comunidade o sangue deixado na escadaria onde dois dos jovens foram atingidos;\n- julho de 2026: o juiz da 1ª Vara do Tribunal do Júri de Salvador pronunciou os três policiais, que serão julgados por júri popular por três homicídios qualificados (motivo torpe, perigo comum e recurso que impossibilitou a defesa das vítimas)."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\nA chacina é a expressão mais extrema da violência institucional sobre a Gamboa de Baixo. Atingiu a juventude negra de uma comunidade pesqueira tradicional, em sua própria casa e num momento de festa, e foi seguida de adulteração da cena do crime por agentes do Estado, com uso de recursos dos próprios moradores.\n\nO impacto ultrapassa a perda irreparável das três vidas. O episódio aprofunda o luto coletivo e o medo, reforça a estigmatização do território como espaço de criminalidade e se soma às pressões que a comunidade identifica como parte de um projeto de expulsão de uma população negra e pobre de uma área central e valorizada da cidade.\n\nA resposta comunitária foi imediata e persistente: protestos, denúncia pública e acompanhamento do processo pelas famílias e pela assessoria popular IDEAS. Essa mobilização contribuiu para que o MP-BA rejeitasse a versão de confronto e levasse o caso ao júri."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\nViolência institucional; Visibilidade e midiatização do território; Fortalecimento da organização comunitária; Incidência política"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\nE1 (2016 – PDDU): o reconhecimento da Gamboa como ZEIS-5 deveria garantir a permanência e a proteção do modo de vida da comunidade tradicional. A chacina mostra o descompasso entre esse reconhecimento urbanístico e o tratamento do território pela política de segurança pública.\n\nE5 (2021 – Regularização da ZEIS + Plano de Massas): a chacina ocorre menos de um ano após a instalação da Comissão de Regularização da ZEIS, num momento em que a comunidade se mobilizava pela regulamentação. A insegurança fundiária e a insegurança diante do Estado se sobrepõem no mesmo período.\n\nE10 (2025 – Demolição de casa de pescador): os dois eventos repetem o mesmo padrão de uso da força policial contra a comunidade, com PM e Guarda Municipal sitiando o território, uso de gás e disparos. A comunidade e a DPU relacionaram explicitamente a violência policial ao projeto de expulsão.\n\nDesdobramentos posteriores (2026): em setembro de 2026, moradores e o IDEAS levaram ao MP-BA, em reunião de escuta no CAODH, novas denúncias de ações policiais que atingiriam a comunidade de forma indiscriminada. Pode virar um evento próprio de continuidade."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "titulo": "Chacina da Gamboa",
+    "titulo_en": "Gamboa Massacre",
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2022\n\n### **Event 6:** Gamboa Massacre"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\nIn the early hours of 1 March 2022, during a Military Police operation in Gamboa de Baixo, three young Black men from the community were shot dead: Alexandre Santos dos Reis, 20, Cléverson Guimarães Cruz, 22, and Patrick Sousa Sapucaia, 16. According to the indictment by the Bahia Public Prosecutor's Office (MP-BA), filed by GEOSP and the 2nd Jury Prosecutor's Office, there was no armed confrontation: the young men were approached by the police while attending a party in the community.\n\nThe case has the following milestones:\n\n- November 2023: MP-BA charged three military police officers with aggravated homicide;\n- 2023: the accused were taken off the streets for 180 days and barred from going to Gamboa and from contacting witnesses and the victims' families during the proceedings;\n- February 2024: four police officers were charged with tampering with the crime scene, using brooms, buckets and water from the community's homes to wash away the blood left on the stairway where two of the young men were shot;\n- July 2026: the judge of the 1st Jury Court of Salvador committed the three police officers to trial by jury for three counts of aggravated homicide (base motive, common danger and use of means that prevented the victims from defending themselves)."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\nThe massacre is the most extreme expression of institutional violence against Gamboa de Baixo. It struck the Black youth of a traditional fishing community, in their own home and during a celebration, and was followed by the tampering of the crime scene by state agents, using the residents' own belongings.\n\nThe impact goes beyond the irreparable loss of three lives. The episode deepens collective grief and fear, reinforces the stigmatisation of the territory as a place of crime, and adds to the pressures that the community sees as part of a project to expel a Black and poor population from a central and valuable area of the city.\n\nThe community's response was immediate and persistent: protests, public denunciation and monitoring of the case by the families and by the popular legal advisory group IDEAS. This mobilisation helped lead MP-BA to reject the confrontation version and take the case to a jury trial."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\nInstitutional violence; Visibility and media coverage of the territory; Strengthening of community organisation; Political advocacy"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\nE1 (2016 – PDDU): the recognition of Gamboa as ZEIS-5 was supposed to guarantee the permanence and protection of the traditional community's way of life. The massacre shows the gap between this urban planning recognition and the way public security policy treats the territory.\n\nE5 (2021 – ZEIS Regularisation + Massing Plan): the massacre took place less than a year after the ZEIS Regularisation Commission was set up, at a time when the community was mobilising for the regulation. Tenure insecurity and insecurity in the face of the State overlap in the same period.\n\nE10 (2025 – Demolition of a fisherman's house): both events repeat the same pattern of police force being used against the community, with the Military Police and the Municipal Guard besieging the territory, using gas and firing shots. The community and the Federal Public Defender's Office (DPU) explicitly linked police violence to the expulsion project.\n\nLater developments (2026): in September 2026, residents and IDEAS brought new complaints to MP-BA, at a hearing held by CAODH, about police operations that allegedly affect the community indiscriminately. This could become a follow-up event of its own."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E7",
@@ -168,7 +536,61 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2024\n\n### **Evento 7:** TAC Restauração e Uso Misto no Forte São Paulo da Gamboa"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\nO Forte de São Paulo da Gamboa é tombado pelo IPHAN desde 1938 e é bem da União. Abandonado pelo poder público, passou a abrigar famílias da comunidade pesqueira da Gamboa de Baixo. Em 2009, o MPF ajuizou ação civil pública na Justiça Federal (Processo nº 0011442-74.2009.4.01.3300, 3ª Vara Federal Cível da SJBA) contra a União, o IPHAN, a CONDER e o Município de Salvador. A ação pedia medidas para conter a degradação do Forte, sua restauração, destinação compatível com o tombamento e indenização de R$ 2 milhões por danos morais coletivos.\n\nAo longo de cerca de quinze anos de tramitação, com audiências e tentativas de conciliação, ganhou força a preocupação de que os projetos de novo uso excluíssem a comunidade. O processo evoluiu para um Termo de Ajustamento de Conduta firmado pelo MPF e pela DPU, com execução a cargo da SPU/BA, do IPHAN e da FMLF. O TAC foi homologado por sentença de 2 de setembro de 2024, que extinguiu o processo com resolução do mérito.\n\nO TAC prevê: uso compartilhado do Forte, combinando uso coletivo e moradia para parte das famílias que já vivem nele, definidas pelo IPHAN por meio do Canteiro Modelo de Conservação; transferência das demais famílias para um residencial a ser construído em área próxima, na própria Gamboa; nota técnica do IPHAN com diretrizes de intervenção; repasse de recursos do IPHAN à UFBA para contenção da muralha; consultas públicas com a comunidade para aprovar o projeto de adequação do Forte (IPHAN) e o projeto das novas moradias (FMLF); minuta de portaria da SPU/BA declarando de interesse social a área ocupada pelo Forte; reuniões semestrais de acompanhamento."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\nO TAC desloca o eixo da ação de uma lógica estritamente patrimonial, voltada a restaurar o monumento, para uma solução que reconhece a função social do bem e o vínculo da comunidade com ele. Os órgãos envolvidos admitiram que a restauração deve respeitar e valorizar a ancestralidade das comunidades da ZEIS e garantir não só a moradia, mas a preservação do modo de vida pesqueiro. É uma conquista frente ao risco histórico de que a patrimonialização servisse de justificativa para a expulsão.\n\nO acordo, porém, mantém a remoção como componente central. Parte das famílias permanecerá no Forte, mas as demais serão relocadas. O residencial ainda depende de projeto, consulta e captação de recursos. Além disso, a relocação foi pactuada em sede judicial, fora da Comissão de Regularização da ZEIS e sem o Plano de Ação Social e Reassentamento exigido pelo PDDU, que nunca foi elaborado.\n\nO episódio evidencia a disputa fundiária sobreposta ao território.\n\nO impacto, portanto, é ambivalente: avança na conciliação entre patrimônio e permanência, mas a efetividade depende do cumprimento de prazos e da participação real da comunidade nas consultas."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\nPatrimonialização; Moradia; Remoção; Memória, identidade e cultura; Negligência estatal; Fortalecimento da organização comunitária"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\nE1 (2016 – PDDU): o reconhecimento da Gamboa como ZEIS-5 é o fundamento invocado no TAC para condicionar a restauração ao direito de permanência. O Trecho 4 da Borda Marítima previa valorização do eixo Conceição/Gamboa/Aflitos e reassentamento de áreas “não urbanizáveis”, e o TAC materializa essa tensão no Forte.\n\nE5 (2021 – Regularização da ZEIS + Plano de Massas): a FMLF, responsável pelo Plano de Massas, é a mesma instituição encarregada do projeto das novas moradias. Como os planos jurídico-legal e de ação social e reassentamento não foram elaborados, a relocação passou a ser definida no TAC, em paralelo à regularização inconclusa da ZEIS.\n\nCessão da área pela União (2020): a SPU já havia declarado o imóvel de interesse para regularização fundiária e cedido a área ao Município por CDRU. O TAC repete a lógica, com nova portaria de interesse social específica para o Forte."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "titulo": "TAC Restauração e Uso Misto no Forte São Paulo da Gamboa",
+    "titulo_en": "Settlement (TAC) for the Restoration and Mixed Use of the São Paulo da Gamboa Fort",
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2024\n\n### **Event 7:** Settlement (TAC) for the Restoration and Mixed Use of the São Paulo da Gamboa Fort"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\nThe São Paulo da Gamboa Fort has been listed as heritage by the National Historic and Artistic Heritage Institute (IPHAN) since 1938 and is federal property. Abandoned by the authorities, it came to house families from the Gamboa de Baixo fishing community. In 2009, the Federal Public Prosecutor's Office (MPF) filed a public civil action in the Federal Courts (Case No. 0011442-74.2009.4.01.3300, 3rd Federal Civil Court of the Bahia Judicial Section) against the Federal Government, IPHAN, CONDER and the Municipality of Salvador. The action sought measures to stop the deterioration of the Fort, its restoration, a use compatible with its listed status and R$ 2 million in compensation for collective moral damages.\n\nOver some fifteen years of proceedings, with hearings and attempts at conciliation, concern grew that the projects for new uses would exclude the community. The case evolved into a Conduct Adjustment Agreement (TAC) signed by the MPF and the Federal Public Defender's Office (DPU), to be carried out by SPU/BA, IPHAN and FMLF. The TAC was approved by a ruling of 2 September 2024, which closed the case with a decision on the merits.\n\nThe TAC provides for: shared use of the Fort, combining collective use and housing for some of the families who already live there, selected by IPHAN through its Conservation Model Worksite; transfer of the other families to a housing complex to be built in a nearby area, within Gamboa itself; a technical note from IPHAN with guidelines for the intervention; transfer of IPHAN funds to UFBA to shore up the wall; public consultations with the community to approve the Fort's adaptation project (IPHAN) and the new housing project (FMLF); a draft ordinance by SPU/BA declaring the area occupied by the Fort to be of social interest; and follow-up meetings every six months."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\nThe TAC shifts the focus of the action from a strictly heritage-based logic, aimed at restoring the monument, to a solution that recognises the social function of the property and the community's bond with it. The bodies involved acknowledged that the restoration must respect and value the ancestry of the ZEIS communities and guarantee not only housing but also the preservation of the fishing way of life. It is an achievement in the face of the historical risk that heritage protection would serve as a justification for expulsion.\n\nThe agreement, however, keeps removal as a central component. Some families will remain in the Fort, but the others will be relocated. The housing complex still depends on a project, consultation and fundraising. In addition, the relocation was agreed in court, outside the ZEIS Regularisation Commission and without the Social Action and Resettlement Plan required by the PDDU, which was never drawn up.\n\nThe episode highlights the land disputes overlapping in the territory.\n\nThe impact is therefore ambivalent: it makes progress in reconciling heritage and permanence, but its effectiveness depends on deadlines being met and on real community participation in the consultations."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\nHeritage-making; Housing; Eviction; Memory, identity and culture; State neglect; Strengthening of community organisation"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\nE1 (2016 – PDDU): the recognition of Gamboa as ZEIS-5 is the basis invoked in the TAC to make the restoration conditional on the right to remain. Stretch 4 of the Waterfront Area provided for enhancing the Conceição/Gamboa/Aflitos axis and resettling \"non-urbanisable\" areas, and the TAC brings this tension to life in the Fort.\n\nE5 (2021 – ZEIS Regularisation + Massing Plan): FMLF, responsible for the Massing Plan, is the same institution in charge of the new housing project. As the legal and the social action and resettlement plans were not drawn up, the relocation came to be defined in the TAC, in parallel with the unfinished regularisation of the ZEIS.\n\nTransfer of the area by the Federal Government (2020): the Federal Property Secretariat (SPU) had already declared the property of interest for land tenure regularisation and transferred the area to the municipality through a CDRU. The TAC follows the same logic, with a new social interest ordinance specific to the Fort."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E8",
@@ -179,7 +601,59 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2024\n\n### **Evento 8:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2024\n\n### **Event 8:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E9",
@@ -190,7 +664,61 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2024\n\n### **Evento 9:** Píeres da Vitória"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\nOs edifícios de alto padrão do Corredor da Vitória ocupam a encosta logo acima da Gamboa de Baixo. Ao longo dos anos, vários deles instalaram píeres, atracadouros, piscinas, bares e áreas de lazer sobre a faixa de praia e o espelho d’água da Baía de Todos os Santos, que são bens da União.\n\nOs processos de regularização desses equipamentos junto à SPU começaram em 2008 e mais de uma década depois ainda não estavam concluídos. Um levantamento da imprensa identificou 14 prédios com estruturas irregulares. Em maio de 2010, a SPU chegou a elaborar nota técnica propondo a remoção dos equipamentos de lazer do píer do Condomínio Mansão Arthur Moreira Lima, por ocupação irregular de área marítima da União, mas as instalações permaneceram.\n\nEm março de 2020, o MPF, por meio da Procuradora da República Bartira de Araújo Góes, do Ofício de Meio Ambiente e Patrimônio Cultural, passou a apurar os danos ligados aos píeres. A investigação abrange diversos edifícios.\n\nTambém estão incluídos o Yacht Club da Bahia e o Trapiche Residence, no Comércio. A SPU sustenta que a regularização caso a caso, por cessão de uso com cobrança pelo espelho d’água, é o caminho. É o que vem ocorrendo."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\nOs píeres representam a apropriação privada da orla e do mar por condomínios de luxo, na mesma faixa costeira em que a comunidade pesqueira da Gamboa pesca, marisca e circula de barco. As estruturas avançam sobre o espelho d’água e a encosta, restringem o uso público da faixa de praia e reduzem a área disponível para a pesca artesanal no entorno imediato da comunidade.\n\nA trajetória do caso expõe um tratamento desigual do mesmo patrimônio da União. Para os condomínios, a ocupação irregular tende a ser convertida em regularização onerosa por cessão de uso, mesmo após anos de descumprimento de notas técnicas e da atuação do MPF. Para a comunidade, a informalidade."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\nPrivatização da orla e cerceamento do uso público; Redução da área de pesca e mariscagem; Perda de acesso; Valorização/pressão imobiliária; Negligência estatal"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\nE1 (2016 – PDDU): o PDDU garante o livre acesso às praias e o controle dos usos na faixa de preamar (art. 33). As diretrizes da Borda Marítima preveem a promoção de acessos públicos às praias no Trecho 4 e a preservação da paisagem no Trecho 5. Os píeres privados contrariam essas diretrizes justamente no trecho em que a Gamboa foi demarcada como ZEIS-5 pesqueira.\n\nE5 (2021 – Regularização da ZEIS): o contraste é direto. Enquanto a SPU regulariza píeres de condomínios por cessão onerosa de longo prazo, a regularização da comunidade tradicional, também sobre área da União, não abrange o mar e segue inconclusa e sem titulação\n\nE7 (2024 – TAC do Forte): os dois eventos envolvem o MPF e a SPU disputando o destino de bens da União na mesma orla. No Forte, a função social e a permanência da comunidade orientaram o acordo; nos píeres, o que está em jogo é a função social do mar frente ao uso privado."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "titulo": "Píeres da Vitória",
+    "titulo_en": "Vitória Piers",
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2024\n\n### **Event 9:** Vitória Piers"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\nThe high-end buildings of the Corredor da Vitória occupy the slope just above Gamboa de Baixo. Over the years, several of them have installed piers, moorings, swimming pools, bars and leisure areas on the beach strip and on the waters of All Saints Bay, which are federal property.\n\nThe processes to regularise these structures with the Federal Property Secretariat (SPU) began in 2008 and, more than a decade later, had still not been completed. A press survey identified 14 buildings with irregular structures. In May 2010, the SPU even drafted a technical note proposing the removal of the leisure facilities on the pier of the Mansão Arthur Moreira Lima condominium, for irregular occupation of federal maritime area, but the facilities remained.\n\nIn March 2020, the Federal Public Prosecutor's Office (MPF), through Federal Prosecutor Bartira de Araújo Góes, of the Environment and Cultural Heritage Office, began investigating the damage related to the piers. The investigation covers several buildings.\n\nThe Yacht Club da Bahia and the Trapiche Residence, in Comércio, are also included. The SPU maintains that case-by-case regularisation, through use permits with a charge for the water surface, is the way forward. That is what has been happening."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\nThe piers represent the private appropriation of the waterfront and the sea by luxury condominiums, along the same stretch of coast where the Gamboa fishing community fishes, gathers shellfish and travels by boat. The structures advance over the water and the slope, restrict public use of the beach strip and reduce the area available for artisanal fishing right around the community.\n\nThe history of the case reveals unequal treatment of the same federal property. For the condominiums, irregular occupation tends to be converted into paid regularisation through use permits, even after years of disregarding technical notes and the MPF's actions. For the community, informality."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\nPrivatisation of the waterfront and restriction of public use; Reduced fishing and shellfish gathering areas; Loss of access; Real estate valorisation/pressure; State neglect"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\nE1 (2016 – PDDU): the PDDU guarantees free access to the beaches and control of uses on the high-tide strip (art. 33). The Waterfront Area guidelines provide for creating public access to the beaches in Stretch 4 and preserving the landscape in Stretch 5. The private piers go against these guidelines precisely in the stretch where Gamboa was designated as a fishing ZEIS-5.\n\nE5 (2021 – ZEIS Regularisation): the contrast is direct. While the SPU regularises condominium piers through long-term paid permits, the regularisation of the traditional community, also on federal land, does not cover the sea and remains unfinished and without titling.\n\nE7 (2024 – Fort TAC): both events involve the MPF and the SPU disputing the fate of federal property on the same waterfront. In the Fort, the social function and the community's permanence guided the agreement; with the piers, what is at stake is the social function of the sea versus private use."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E10",
@@ -201,7 +729,61 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2025\n\n### **Evento 10:** Demolição de casa de pescador"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\nEm 17 de abril de 2025, a Secretaria Municipal de Desenvolvimento Urbano (SEDUR) demoliu a casa de uma família de pescadores da Gamboa de Baixo, com apoio da Guarda Civil Municipal e da Polícia Militar. A casa ficava próxima ao píer do Edifício Morada dos Cardeais, condomínio de alto padrão do Corredor da Vitória.\n\nSegundo a SEDUR, a construção era irregular, estava em área de risco e não tinha alvará. A secretaria fundamentou a medida no Código de Obras do Município (Lei nº 9.281/2017), que exige autorização prévia para qualquer intervenção e autoriza a demolição de obras sem licença em área pública ou com risco iminente de desabamento.\n\nO morador relatou ter sido notificado, mas disse que não tinha como apresentar o que lhe seria exigido, como engenheiro responsável e documentação do terreno, que ninguém na comunidade possui. Durante a ação, formou-se um protesto espontâneo. Moradores denunciaram: uso de spray de pimenta contra crianças e moradores; ameaças de policiais; disparo da Guarda Municipal que teria atingido o morador no pé; bloqueio do acesso à Gamboa, casas tomadas por gás e disparos de bala de borracha, com idosos, mulheres e crianças passando mal.\n\nA Guarda Municipal afirmou ter sido acionada para garantir a segurança diante da resistência do proprietário.\n\nEm 29 de abril de 2025, a comunidade recebeu a visita do defensor regional de Direitos Humanos da Defensoria Pública da União, que ouviu as lideranças e as famílias no local da demolição. A visita foi articulada pela Associação Amigos de Gegê dos Moradores da Gamboa de Baixo, pelo Grupo de Mulheres da Gamboa, pelo CEAS, pelo IBDU e pela FAUFBA."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\nA demolição materializa a remoção forçada e a violência institucional dentro de um território demarcado como ZEIS-5. Ela ocorreu por via administrativa e sem qualquer das salvaguardas previstas no PDDU.\n\nPara as ZEIS, o plano determina a regularização das edificações existentes até sua publicação, desde que não estejam em área imprópria (art. 70, parágrafo único, combinado com o art. 59). Determina também o menor número possível de remoções (art. 65, II). As remoções, por sua vez, deveriam estar justificadas e mapeadas no Plano de Ação Social e Reassentamento, que nunca foi elaborado.\n\nAo exigir alvará, projeto de engenheiro e título do terreno de uma família em área cuja regularização fundiária o próprio poder público não concluiu, a SEDUR converte a insegurança fundiária produzida pelo Estado em fundamento para a demolição.\n\nO episódio também evidencia uma fiscalização seletiva. A comunidade denunciou que a casa de uma família negra e pescadora foi demolida com aparato policial, enquanto os píeres privados dos condomínios de luxo, construídos em área de marinha, seguem avançando sobre o mar sem a mesma fiscalização. A violência atingiu a comunidade como um todo, mas a resposta organizada, com protesto, nota pública e acionamento da DPU, reafirma a capacidade de mobilização da Gamboa."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\nRemoção; Violência institucional; Moradia; Insegurança fundiária; Valorização/pressão imobiliária; Privatização da orla e cerceamento do uso público; Fortalecimento da organização comunitária; Incidência política"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\nE1 (2016 – PDDU): a demolição ocorreu dentro da ZEIS-5. Ela contraria a diretriz de regularizar as edificações existentes e de minimizar remoções, e expõe o risco embutido na previsão de reassentamento de áreas “não urbanizáveis” do Trecho 4 da Borda Marítima.\n\nE5 (2021 – Regularização da ZEIS + Plano de Massas): a ausência do Plano de Regularização Jurídico-Legal e do Plano de Ação Social e Reassentamento deixa as famílias sem título e sem um procedimento de remoção com salvaguardas. Isso abre espaço para demolições por via do Código de Obras. A alegação de “área de risco” deveria ter sido tratada nesse plano, com participação da Comissão da ZEIS.\n\nE7 (2024 – TAC do Forte): os dois eventos mostram dois modelos de remoção. No Forte, a relocação foi negociada, com consulta pública prevista e moradia garantida na própria Gamboa. Aqui, a remoção foi sumária, sem reassentamento e com uso de força.\n\nE9 (Inquérito MPF Píeres): a casa ficava junto ao píer do Edifício Morada dos Cardeais, um dos condomínios do Corredor da Vitória cujos píeres são objeto de apuração do MPF e de regularização pela SPU. O E10 é a contraface do E9: o mesmo poder público que regulariza os píeres de luxo demole a moradia pescadora vizinha."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "titulo": "Demolição de casa de pescador",
+    "titulo_en": "Demolition of a fisherman's house",
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2025\n\n### **Event 10:** Demolition of a fisherman's house"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\nOn 17 April 2025, the Municipal Department of Urban Development (SEDUR) demolished the house of a fishing family in Gamboa de Baixo, with the support of the Municipal Civil Guard and the Military Police. The house was close to the pier of the Morada dos Cardeais building, a high-end condominium in the Corredor da Vitória.\n\nAccording to SEDUR, the building was irregular, located in a risk area and had no permit. The department based the measure on the Municipal Building Code (Law No. 9,281/2017), which requires prior authorisation for any intervention and authorises the demolition of unlicensed works on public land or at imminent risk of collapse.\n\nThe resident said he had been notified, but that he had no way of providing what was required of him, such as a responsible engineer and documentation for the land, which no one in the community has. During the operation, a spontaneous protest broke out. Residents denounced: pepper spray used against children and residents; threats by police officers; a shot fired by the Municipal Guard that reportedly hit the resident in the foot; access to Gamboa blocked, homes filled with gas and rubber bullets fired, with elderly people, women and children feeling unwell.\n\nThe Municipal Guard stated that it had been called in to ensure security in the face of the owner's resistance.\n\nOn 29 April 2025, the community was visited by the regional human rights defender of the Federal Public Defender's Office (DPU), who listened to the leaders and families at the site of the demolition. The visit was organised by the Associação Amigos de Gegê dos Moradores da Gamboa de Baixo, the Gamboa Women's Group, CEAS, IBDU and FAUFBA."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\nThe demolition embodies forced removal and institutional violence within a territory designated as ZEIS-5. It was carried out through administrative channels and without any of the safeguards provided for in the PDDU.\n\nFor ZEIS, the plan requires the regularisation of buildings existing at the time of its publication, provided they are not in an unsuitable area (art. 70, sole paragraph, combined with art. 59). It also requires the smallest possible number of removals (art. 65, II). Removals, in turn, should be justified and mapped in the Social Action and Resettlement Plan, which was never drawn up.\n\nBy demanding a permit, an engineer's project and a land title from a family in an area whose land tenure regularisation the authorities themselves have not completed, SEDUR turns the tenure insecurity produced by the State into grounds for demolition.\n\nThe episode also reveals selective enforcement. The community denounced that the house of a Black fishing family was demolished with a police operation, while the private piers of luxury condominiums, built on marine land, keep advancing over the sea without the same oversight. The violence affected the community as a whole, but its organised response, with a protest, a public statement and an appeal to the DPU, reaffirms Gamboa's capacity for mobilisation."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\nEviction; Institutional violence; Housing; Tenure insecurity; Real estate valorisation/pressure; Privatisation of the waterfront and restriction of public use; Strengthening of community organisation; Political advocacy"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\nE1 (2016 – PDDU): the demolition took place within the ZEIS-5. It goes against the guideline of regularising existing buildings and minimising removals, and exposes the risk built into the provision for resettling \"non-urbanisable\" areas in Stretch 4 of the Waterfront Area.\n\nE5 (2021 – ZEIS Regularisation + Massing Plan): the absence of the Legal Regularisation Plan and of the Social Action and Resettlement Plan leaves families without titles and without a removal procedure with safeguards. This opens the door to demolitions under the Building Code. The \"risk area\" claim should have been dealt with in that plan, with the participation of the ZEIS Commission.\n\nE7 (2024 – Fort TAC): the two events show two models of removal. In the Fort, relocation was negotiated, with public consultation planned and housing guaranteed within Gamboa itself. Here, the removal was summary, without resettlement and with the use of force.\n\nE9 (MPF investigation into the piers): the house was next to the pier of the Morada dos Cardeais building, one of the Corredor da Vitória condominiums whose piers are being investigated by the MPF and regularised by the SPU. E10 is the flip side of E9: the same authorities that regularise the luxury piers demolish the fishing family's home next door."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E11",
@@ -212,7 +794,59 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2025\n\n### **Evento 11:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2025\n\n### **Event 11:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E12",
@@ -223,7 +857,59 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2026\n\n### **Evento 12:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2026\n\n### **Event 12:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E13",
@@ -234,7 +920,61 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2026\n\n### **Evento 13:** A ordem de serviço obras da expansão do metrô Campo Grande"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\nEm 2 de abril de 2026, o governador da Bahia e o presidente da República assinaram a ordem de serviço do Tramo IV da Linha 1 do Metrô de Salvador. O trecho tem cerca de 1,1 km, todo em túnel, e liga a Estação da Lapa à futura Estação Campo Grande, que ficará nas imediações do Teatro Castro Alves, da Concha Acústica, do Palácio da Aclamação e do campus da UFBA no Canela.\n\nO investimento é de cerca de R$ 1,5 bilhão, com recursos federais e estaduais. A execução cabe à Sedur estadual e à CTB, em parceria com o Ministério das Cidades. A previsão é de cerca de 12 mil passageiros por dia e mil empregos diretos durante as obras.\n\nA nova estação aciona um instrumento do PDDU 2016: a Transformação Urbana Localizada (TUL), prevista nos arts. 333 a 335 e regulamentada pelo Decreto Municipal nº 30.799/2019. A TUL permite que projetos urbanísticos em áreas de até 50.000 m², públicas ou privadas, situadas num raio de 800 m das estações de transporte de alta e média capacidade, obtenham exceções aos parâmetros urbanísticos gerais em troca de contrapartida ao Município. As exceções podem incluir:\n\n- potencial construtivo adicional;\n- número de pavimentos acima do gabarito;\n- aumento de densidade;\n- alteração de uso.\n\nA Gamboa de Baixo está dentro do raio de 800 m da futura Estação Campo Grande."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\nO metrô amplia o acesso da região central ao transporte de alta capacidade, mas, para a Gamboa, o principal efeito é o risco de transformação do entorno. Ao entrar no raio de 800 m da nova estação, a comunidade e as áreas vizinhas passam a ser elegíveis para projetos de TUL. São projetos de iniciativa privada ou do próprio Município que podem flexibilizar gabaritos, coeficientes e usos justamente na Área de Borda Marítima, onde o PDDU controla a altura das edificações para proteger a paisagem e o sombreamento da orla.\n\nSomada ao Renova Centro, à requalificação da Av. Contorno e ao novo píer, a TUL cria um ambiente de forte atração de investimentos imobiliários sobre um território pesqueiro cuja ZEIS-5 não foi regulamentada e cujas famílias não têm título. Isso tende a intensificar a valorização da terra, a pressão para remembramento e verticalização no entorno e a substituição de usos populares.\n\nSem a regulamentação da ZEIS e sem salvaguardas explícitas, porém, esses dispositivos podem servir mais para viabilizar projetos privados no território do que para garantir a permanência da comunidade."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\nValorização/pressão imobiliária; Insegurança fundiária; Remoção; Turistificação e novos usos da orla; Melhorias urbanas"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\nE1 (2016 – PDDU): o mesmo plano que demarcou a Gamboa como ZEIS-5 criou a TUL (arts. 333 a 335) e definiu o raio de 800 m. Também estabeleceu o controle de gabarito na Área de Borda Marítima (art. 273), que a TUL pode excepcionar. O E13 ativa, sobre a Gamboa, o lado do PDDU voltado ao adensamento.\n\nE5 (2021 – Regularização da ZEIS + Plano de Massas): sem a regulamentação da ZEIS concluída, os parâmetros urbanísticos próprios da comunidade, previstos na minuta de regulamentação edilícia que não virou lei, não existem formalmente. Isso deixa o território mais exposto a projetos de TUL com parâmetros excepcionais no entorno.\n\nE15 (2026 – Requalificação da Av. Contorno): no anúncio da obra, o prefeito citou o Renova Centro e os mais de 30 projetos privados interessados no Centro Histórico. Calçadão, píer e metrô formam um pacote de investimentos públicos que valoriza o entorno da Gamboa e cria as condições para a TUL.\n\nE10 (2025 – Demolição de casa de pescador) e E9 (Inquérito MPF Píeres): o adensamento e a valorização do entorno tendem a intensificar o padrão de pressão já visto sobre a comunidade: fiscalização seletiva e demolições de um lado, e expansão de usos de alto padrão sobre a orla do outro."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "titulo": "A ordem de serviço obras da expansão do metrô Campo Grande",
+    "titulo_en": "Work order for the metro extension to Campo Grande",
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2026\n\n### **Event 13:** Work order for the metro extension to Campo Grande"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\nOn 2 April 2026, the Governor of Bahia and the President of Brazil signed the work order for Section IV of Line 1 of the Salvador Metro. The section is about 1.1 km long, entirely in a tunnel, and links Lapa Station to the future Campo Grande Station, which will be located near the Castro Alves Theatre, the Concha Acústica, the Aclamação Palace and the UFBA campus in Canela.\n\nThe investment is around R$ 1.5 billion, with federal and state funds. The works are being carried out by the state Urban Development Department (Sedur) and CTB, in partnership with the Ministry of Cities. Around 12,000 passengers a day and a thousand direct jobs during the works are expected.\n\nThe new station triggers an instrument of PDDU 2016: Localised Urban Transformation (TUL), provided for in arts. 333 to 335 and regulated by Municipal Decree No. 30,799/2019. TUL allows urban projects in areas of up to 50,000 m², public or private, located within an 800 m radius of high- and medium-capacity transport stations, to obtain exceptions to the general urban planning parameters in exchange for a counterpart to the municipality. The exceptions may include:\n\n- additional building rights;\n- more floors than the height limit;\n- increased density;\n- change of use.\n\nGamboa de Baixo lies within the 800 m radius of the future Campo Grande Station."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\nThe metro expands access to high-capacity transport in the central area, but for Gamboa the main effect is the risk of its surroundings being transformed. By falling within the 800 m radius of the new station, the community and neighbouring areas become eligible for TUL projects. These are projects by private developers or by the municipality itself that can relax height limits, building ratios and uses precisely in the Waterfront Area, where the PDDU controls building heights to protect the landscape and avoid shading of the shoreline.\n\nCombined with the Renova Centro programme, the redevelopment of Contorno Avenue and the new pier, TUL creates a strong pull for real estate investment over a fishing territory whose ZEIS-5 has not been regulated and whose families have no titles. This tends to intensify land valorisation, pressure for plot amalgamation and high-rise construction in the surroundings, and the replacement of working-class uses.\n\nWithout the regulation of the ZEIS and without explicit safeguards, however, these mechanisms may serve more to enable private projects in the territory than to guarantee the community's permanence."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\nReal estate valorisation/pressure; Tenure insecurity; Eviction; Touristification and new uses of the waterfront; Urban improvements"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\nE1 (2016 – PDDU): the same plan that designated Gamboa as ZEIS-5 created TUL (arts. 333 to 335) and defined the 800 m radius. It also established height controls in the Waterfront Area (art. 273), which TUL can override. E13 activates, over Gamboa, the side of the PDDU geared towards densification.\n\nE5 (2021 – ZEIS Regularisation + Massing Plan): with the regulation of the ZEIS unfinished, the community's own urban planning parameters, set out in the draft building regulation that never became law, do not formally exist. This leaves the territory more exposed to TUL projects with exceptional parameters in its surroundings.\n\nE15 (2026 – Redevelopment of Contorno Avenue): when announcing the works, the mayor cited Renova Centro and the more than 30 private projects interested in the Historic Centre. Promenade, pier and metro form a package of public investments that adds value to Gamboa's surroundings and creates the conditions for TUL.\n\nE10 (2025 – Demolition of a fisherman's house) and E9 (MPF investigation into the piers): densification and valorisation of the surroundings tend to intensify the pattern of pressure already seen on the community: selective enforcement and demolitions on one side, and the expansion of high-end uses over the waterfront on the other."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E14",
@@ -245,7 +985,61 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2026\n\n### **Evento 14:** Requalificação da Orla da Gamboa de Baixo e Píer da Gamboa"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\nA Prefeitura de Salvador executa um projeto de requalificação urbana da orla da Gamboa de Baixo, elaborado pela Fundação Mário Leal Ferreira (FMLF) e contratado pela Sucop junto à Construtora Bahiana de Saneamento (CBS), por pouco mais de R$ 17,6 milhões. Segundo a apresentação da FMLF, o plano reúne nova orla, com cerca de 3.640 m² de intervenção, com praças, parques infantis e estruturas de apoio a restaurantes e a pescadores e construção do chamado Píer Centro-Salvador.\n\nEm julho de 2026, a Prefeitura firmou um termo aditivo de cerca de R$ 4,2 milhões, aumento de aproximadamente 23,86%, para ampliar as obras no Cais da Gamboa, com foco no píer de 26 m sobre a baía. O objetivo declarado é melhorar o acesso de embarcações e fomentar atividades turísticas e econômicas.\n\nEm 15 de julho de 2026, ao lançar a requalificação da Av. Contorno, o prefeito apresentou o “novo píer da Gamboa” como parte de um conjunto de obras do Centro Histórico. A FMLF descreve o projeto do cais como participativo e construído a partir das demandas da comunidade."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\nO projeto responde a priori a demandas históricas da comunidade, como melhoria do cais, apoio à pesca, e é o maior investimento público já feito no território. Por isso, tem potencial real de melhoria das condições de trabalho na orla e da atividade pesqueira.\n\nA forma como é apresentado, porém, revela uma disputa de sentido sobre a orla. Batizado de “Píer Centro-Salvador”, com estruturas para restaurantes e a finalidade declarada de fomentar o turismo, o equipamento insere a Gamboa no circuito náutico e turístico do Centro Histórico, em conjunto com a Av. Contorno e o Bahia Marina.\n\nPara uma comunidade sem ZEIS regulamentada e sem titulação, a valorização produzida pela própria obra pode se converter em pressão imobiliária e em novos usos da orla que disputem espaço com a pesca artesanal. O mesmo vale para a gestão futura do píer, que ainda não está definida e pode restringir o uso pelos pescadores."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\nMelhorias urbanas; Turistificação e novos usos da orla; Valorização/pressão imobiliária; Insegurança fundiária; Fortalecimento da organização comunitária"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\nE1 (2016 – PDDU): a obra concretiza as diretrizes do Trecho 4 da Borda Marítima: valorização do eixo Conceição/Gamboa/Aflitos, incentivo a atividades turísticas e promoção de acessos públicos às praias. Também se apoia no estímulo do PDDU a marinas, atracadouros e atividades náuticas na Baía de Todos os Santos (arts. 14, II, e 274, I).\n\nE5 (2021 – Regularização da ZEIS + Plano de Massas): a FMLF, autora do Plano de Massas, é também autora do projeto da orla, que de certo modo executa parte das intervenções urbanísticas ali previstas. A regularização fundiária, porém, que deveria vir junto pelo Plano de Regularização Fundiária da ZEIS, segue sem conclusão.\n\nE7 (2024 – TAC do Forte): o projeto da orla e o projeto habitacional para relocação das famílias do Forte foram elaborados em paralelo pela FMLF. Os dois redesenham o mesmo trecho da beira-mar da comunidade.\n\nE9 (Inquérito MPF Píeres) e E10 (2025 – Demolição de casa de pescador): o píer público surge na mesma orla dos píeres privados irregulares dos condomínios da Vitória. Em 2025, uma casa de pescador foi demolida na Gamboa sob alegação de construção irregular em área de risco. O contraste entre os investimentos na orla e a insegurança das moradias é central para ler o E14.\n\nE13 (2026 – Metrô Campo Grande / TUL) e E15 (2026 – Av. Contorno): píer, calçadão e metrô formam um pacote de investimentos públicos simultâneos no entorno da Gamboa. Esse pacote valoriza a área e a torna atrativa para projetos privados, inclusive pela via da TUL no raio de 800 m da nova estação."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "titulo": "Requalificação da Orla da Gamboa de Baixo e Píer da Gamboa",
+    "titulo_en": "Redevelopment of the Gamboa de Baixo Waterfront and Gamboa Pier",
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2026\n\n### **Event 14:** Redevelopment of the Gamboa de Baixo Waterfront and Gamboa Pier"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\nThe Salvador City Government is carrying out an urban redevelopment project for the Gamboa de Baixo waterfront, designed by the Mário Leal Ferreira Foundation (FMLF) and contracted by Sucop with Construtora Bahiana de Saneamento (CBS) for just over R$ 17.6 million. According to FMLF's presentation, the plan comprises a new waterfront, with an intervention area of about 3,640 m², with squares, playgrounds and support structures for restaurants and fishers, and the construction of the so-called Centro-Salvador Pier.\n\nIn July 2026, the City Government signed an addendum of about R$ 4.2 million, an increase of approximately 23.86%, to expand the works at the Gamboa Quay, focusing on the 26 m pier over the bay. The stated aim is to improve access for boats and to boost tourism and economic activities.\n\nOn 15 July 2026, when launching the redevelopment of Contorno Avenue, the mayor presented the \"new Gamboa pier\" as part of a set of works in the Historic Centre. FMLF describes the quay project as participatory and built on the community's demands."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\nOn the face of it, the project responds to long-standing demands of the community, such as improving the quay and supporting fishing, and it is the largest public investment ever made in the territory. It therefore has real potential to improve working conditions on the waterfront and the fishing activity.\n\nThe way it is presented, however, reveals a dispute over the meaning of the waterfront. Named the \"Centro-Salvador Pier\", with facilities for restaurants and the stated purpose of boosting tourism, the structure places Gamboa in the nautical and tourist circuit of the Historic Centre, together with Contorno Avenue and Bahia Marina.\n\nFor a community without a regulated ZEIS and without titles, the valorisation produced by the works themselves may turn into real estate pressure and new uses of the waterfront competing for space with artisanal fishing. The same applies to the future management of the pier, which has not yet been defined and could restrict its use by fishers."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\nUrban improvements; Touristification and new uses of the waterfront; Real estate valorisation/pressure; Tenure insecurity; Strengthening of community organisation"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\nE1 (2016 – PDDU): the works put into practice the guidelines for Stretch 4 of the Waterfront Area: enhancing the Conceição/Gamboa/Aflitos axis, encouraging tourist activities and creating public access to the beaches. They also draw on the PDDU's encouragement of marinas, moorings and nautical activities in All Saints Bay (arts. 14, II, and 274, I).\n\nE5 (2021 – ZEIS Regularisation + Massing Plan): FMLF, author of the Massing Plan, is also the author of the waterfront project, which in a way carries out part of the urban interventions planned there. Land tenure regularisation, however, which should have come with it through the ZEIS Land Tenure Regularisation Plan, remains unfinished.\n\nE7 (2024 – Fort TAC): the waterfront project and the housing project for relocating the Fort's families were drawn up in parallel by FMLF. Both redesign the same stretch of the community's seafront.\n\nE9 (MPF investigation into the piers) and E10 (2025 – Demolition of a fisherman's house): the public pier appears on the same waterfront as the irregular private piers of the Vitória condominiums. In 2025, a fisherman's house was demolished in Gamboa on the grounds of irregular construction in a risk area. The contrast between investment in the waterfront and the insecurity of housing is central to understanding E14.\n\nE13 (2026 – Campo Grande Metro / TUL) and E15 (2026 – Contorno Avenue): pier, promenade and metro form a package of simultaneous public investments around Gamboa. This package adds value to the area and makes it attractive to private projects, including through TUL within the 800 m radius of the new station."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E15",
@@ -256,7 +1050,61 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2026\n\n### **Evento 15:** Requalificação da Av. Contorno"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\nEm 15 de julho de 2026, a Prefeitura de Salvador assinou a ordem de serviço e iniciou a primeira etapa das obras de urbanização do promenade (calçadão) da Avenida Lafayette Coutinho, a Avenida Contorno. Essa etapa vai do Comando do 2º Distrito Naval à entrada do Solar do Unhão e inclui a Rua Luiz Murat e a entrada da Ladeira da Preguiça. O projeto urbanístico é da Fundação Mário Leal Ferreira (FMLF), a execução é da Sucop e o investimento previsto para as duas etapas é de R$ 20,5 milhões, com recursos próprios do município. O projeto prevê: 3,6 km de passeios ampliados; ciclovia exclusiva de 2 km até o Campo Grande; três praças e decks de contemplação; guarda-corpo de vidro de cerca de 93 m; ampliação do entorno das praias, como a da Preguiça.\n\nNa cerimônia, o prefeito apresentou a obra como o último trecho a requalificar na área, ao lado da encosta sustentável e do novo píer da Gamboa, e a vinculou ao programa Renova Centro, que, segundo ele, atraiu mais de 30 projetos privados para o Centro Histórico, entre hotéis, empreendimentos habitacionais e restaurantes. O Bahia Marina, complexo náutico vizinho, celebrou a obra como impulso ao setor náutico ([Prefeitura de Salvador inicia obras de requalificação do calçadão da Avenida Contorno – Mobilidade](https://mobilidade.salvador.ba.gov.br/prefeitura-de-salvador-inicia-obras-de-requalificacao-do-calcadao-da-avenida-contorno/))\n\nA requalificação se soma à Lei nº 9.879/2025, que alterou a LOUOS e criou o art. 172-A, com duas determinações para as áreas lindeiras à Av. Lafayette Coutinho: proibição de borracharias, ferros-velhos, depósitos de bebidas, postos de combustível e pontos de estocagem de material para reciclagem; remoção das instalações existentes em seis meses, com autorização para o Município fazer o desmonte ou a demolição."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\nA obra traz ganhos concretos de acessibilidade e mobilidade para quem chega à Gamboa, ao Unhão e à Ladeira da Preguiça a pé, num percurso historicamente hostil ao pedestre. Mas sua lógica declarada é a da valorização turística e imobiliária. O objetivo anunciado é transformar a avenida num grande mirante, “descortinar o mar” e atrair investimentos privados no âmbito do Renova Centro. A presença do setor náutico de alto padrão na cerimônia reforça essa leitura.\n\nPara a Gamboa, o risco é que a requalificação acelere a pressão imobiliária e a turistificação sobre um território pesqueiro que ainda não tem a ZEIS regulamentada nem titulação, e que já sofreu demolição recente. A própria Av. Contorno, construída a partir da década de 1950, dividiu o território e isolou a parte mais baixa da comunidade; agora ela volta a ser objeto de intervenção, desta vez para requalificar a vista e o uso turístico da orla.\n\nO art. 172-A da LOUOS acrescenta outro vetor de exclusão. Ao proibir e mandar remover, em curto prazo e com possibilidade de demolição, atividades populares como ferros-velhos, borracharias, depósitos e pontos de reciclagem, atinge formas de trabalho e renda de baixa renda no entorno, em favor de um padrão de ocupação compatível com o novo calçadão."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\nMelhorias urbanas; Turistificação e novos usos da orla; Valorização/pressão imobiliária; Remoção"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\nE1 (2016 – PDDU): a obra implementa diretrizes da Borda Marítima, Trecho 4: valorização do eixo Conceição/Gamboa/Aflitos, incentivo a atividades turísticas e prioridade a ciclovias na borda marítima e em áreas de atração turística (art. 210, IX). É a concretização do lado “valorização” do PDDU, enquanto o lado “ZEIS-5” segue sem regulamentação.\n\nE5 (2021 – Regularização da ZEIS + Plano de Massas): a FMLF, autora do Plano de Massas da ZEIS, é também autora do projeto da Contorno. O município executa com recursos próprios uma requalificação de R$ 20,5 milhões no entorno, mas não concluiu os planos jurídico-legal e de ação social que garantiriam a permanência da comunidade.\n\nE9 (Inquérito MPF Píeres) e E10 (2025 – Demolição de casa de pescador): o mesmo trecho da orla concentra a expansão dos usos náuticos e de luxo, como os píeres e o Bahia Marina, e a repressão a moradias e atividades populares. O art. 172-A repete essa lógica ao autorizar a remoção e demolição de atividades populares na avenida.\n\nRequalificação do Cais e Píer da Gamboa: o prefeito apresentou a Contorno em conjunto com a encosta sustentável e o novo píer da Gamboa, obra da FMLF/Sucop de cerca de R$ 17,6 milhões, com píer de 26 m e aditivo de R$ 4,2 milhões em 2026."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "titulo": "Requalificação da Av. Contorno",
+    "titulo_en": "Redevelopment of Contorno Avenue",
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2026\n\n### **Event 15:** Redevelopment of Contorno Avenue"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\nOn 15 July 2026, the Salvador City Government signed the work order and began the first stage of the works to develop the promenade along Lafayette Coutinho Avenue, known as Contorno Avenue. This stage runs from the 2nd Naval District Command to the entrance of Solar do Unhão and includes Rua Luiz Murat and the entrance to Ladeira da Preguiça. The urban design is by the Mário Leal Ferreira Foundation (FMLF), the works are carried out by Sucop and the planned investment for both stages is R$ 20.5 million, from the municipality's own funds. The project provides for: 3.6 km of widened pavements; a 2 km dedicated cycle lane up to Campo Grande; three squares and viewing decks; a glass railing of about 93 m; and the enlargement of the surroundings of beaches such as Preguiça.\n\nAt the ceremony, the mayor presented the works as the last stretch to be redeveloped in the area, alongside the sustainable slope and the new Gamboa pier, and linked them to the Renova Centro programme, which, according to him, has attracted more than 30 private projects to the Historic Centre, including hotels, housing developments and restaurants. Bahia Marina, the neighbouring nautical complex, celebrated the works as a boost to the nautical sector ([Prefeitura de Salvador inicia obras de requalificação do calçadão da Avenida Contorno – Mobilidade](https://mobilidade.salvador.ba.gov.br/prefeitura-de-salvador-inicia-obras-de-requalificacao-do-calcadao-da-avenida-contorno/)).\n\nThe redevelopment adds to Law No. 9,879/2025, which amended the Land Use and Occupation Law (LOUOS) and created art. 172-A, with two provisions for the areas bordering Lafayette Coutinho Avenue: a ban on tyre repair shops, scrapyards, drinks warehouses, petrol stations and storage points for recycling materials; and the removal of existing facilities within six months, authorising the municipality to dismantle or demolish them."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\nThe works bring concrete gains in accessibility and mobility for those reaching Gamboa, Unhão and Ladeira da Preguiça on foot, along a route that has historically been hostile to pedestrians. But their stated logic is that of tourism and real estate valorisation. The announced goal is to turn the avenue into a large viewpoint, \"unveil the sea\" and attract private investment under Renova Centro. The presence of the high-end nautical sector at the ceremony reinforces this reading.\n\nFor Gamboa, the risk is that the redevelopment will accelerate real estate pressure and touristification over a fishing territory that still has neither a regulated ZEIS nor titles, and that has recently suffered a demolition. Contorno Avenue itself, built from the 1950s onwards, divided the territory and isolated the lower part of the community; now it is once again the subject of intervention, this time to redevelop the view and the tourist use of the waterfront.\n\nArt. 172-A of the LOUOS adds another driver of exclusion. By banning and ordering the removal, at short notice and with the possibility of demolition, of working-class activities such as scrapyards, tyre repair shops, warehouses and recycling points, it hits low-income forms of work and livelihood in the surrounding area, in favour of a pattern of occupation in line with the new promenade."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\nUrban improvements; Touristification and new uses of the waterfront; Real estate valorisation/pressure; Eviction"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\nE1 (2016 – PDDU): the works implement guidelines for Stretch 4 of the Waterfront Area: enhancing the Conceição/Gamboa/Aflitos axis, encouraging tourist activities and prioritising cycle lanes along the waterfront and in tourist areas (art. 210, IX). They put into practice the \"valorisation\" side of the PDDU, while the \"ZEIS-5\" side remains unregulated.\n\nE5 (2021 – ZEIS Regularisation + Massing Plan): FMLF, author of the ZEIS Massing Plan, is also the author of the Contorno project. The municipality is carrying out, with its own funds, a R$ 20.5 million redevelopment of the surroundings, but has not completed the legal and social action plans that would guarantee the community's permanence.\n\nE9 (MPF investigation into the piers) and E10 (2025 – Demolition of a fisherman's house): the same stretch of waterfront concentrates the expansion of nautical and luxury uses, such as the piers and Bahia Marina, and the repression of homes and working-class activities. Art. 172-A repeats this logic by authorising the removal and demolition of working-class activities on the avenue.\n\nRedevelopment of the Gamboa Quay and Pier: the mayor presented the Contorno works together with the sustainable slope and the new Gamboa pier, an FMLF/Sucop project of about R$ 17.6 million, with a 26 m pier and an addendum of R$ 4.2 million in 2026."
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   },
   {
     "id": "E16",
@@ -267,6 +1115,58 @@
     "latitude": "",
     "longitude": "",
     "associations": [],
-    "sources": []
+    "sources": [],
+    "multimidia": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2026\n\n### **Evento 16:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Contextualização do evento</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Natureza do impacto e impacto na Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Tags do Impacto</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relação com outros eventos</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links de documentos, Mapas, Fotos e Vídeos</u>\n\n"
+      }
+    ],
+    "multimidia_en": [
+      {
+        "tipo": "texto",
+        "conteudo": "## 2026\n\n### **Event 16:**"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Event background</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Nature of the impact and impact on Gamboa</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Impact tags</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Relationship with other events</u>\n\n"
+      },
+      {
+        "tipo": "texto",
+        "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ]
   }
 ]

@@ -1,10 +1,10 @@
 // Event bar (barra multimídia, on the right)
 
-// Black header band with the bar title and the close (X) button (BarHeader)
+// Dark grey header band with the bar title and the close (X) button (BarHeader)
 .bar-header {
   position: relative;
   flex: none;
-  background: $black;
+  background: $ui-dark;
   cursor: pointer;
 
   .side-menu-burg {
@@ -16,9 +16,11 @@
   .bar-title {
     margin: 0;
     padding: 10px 10px 10px 44px; // room for the close (X) button
-    font-size: $large;
+    // same font as the top bar's buttons (Sociograma, Como usar a plataforma)
+    font-family: $mainfont;
+    font-size: 13px;
     font-weight: 400;
-    color: $offwhite;
+    color: #fff;
     text-transform: none; // as written ("Informações sobre o evento")
   }
 }
@@ -34,6 +36,47 @@
 // Barra multimídia: its content area has no side padding of its own
 .card-stack.drawer .card-stack-content {
   padding: 16px 10px 16px 20px;
+}
+
+// Expanded: the same reading layout as the expanded left drawer
+// (topbar.scss): the text in a centred column, about 80 to 90 characters a
+// line, with more room around it
+.card-stack.drawer.expanded {
+  .card-stack-content {
+    padding: 40px 48px 48px;
+  }
+
+  .event-name,
+  .media-items {
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .media-items {
+    gap: 22px;
+
+    p,
+    li {
+      font-size: $large;
+      line-height: 1.65;
+    }
+
+    p {
+      margin-bottom: 14px;
+    }
+
+    .media-text {
+      h2 {
+        font-size: 24px;
+      }
+
+      h3 {
+        margin-bottom: 12px;
+        font-size: $xxlarge;
+      }
+    }
+  }
 }
 
 .media-items {
@@ -110,9 +153,12 @@
     color: $midgrey;
   }
 
-  .media-link a {
-    color: $black;
-    font-size: $normal;
+  a {
+    @include text-link;
     word-break: break-word;
+  }
+
+  .media-link a {
+    font-size: $normal;
   }
 }

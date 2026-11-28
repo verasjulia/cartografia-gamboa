@@ -8,7 +8,6 @@ import {
 import { ASSOCIATION_MODES } from "../../../common/constants";
 import { createFilterPathString } from "../../../common/utilities";
 import {
-  getSelected,
   getTimeRange,
   selectActiveColorSets,
   selectActiveFilterIds,
@@ -44,31 +43,19 @@ export function isSchemaArray(schema) {
  *    !for performance reasons, this function works with a mutable ref to `state`!
  */
 export const SCHEMA = Object.freeze({
+  // Selected events are not kept in the URL: a selection restored on reload
+  // stayed hidden in a closed year of the timeline, so a click on another
+  // event made two selected events (the event bar stays closed with several).
+  // The page always starts with no event selected; an old ?id= is cleared
+  // on the next selection.
   id: {
     key: "id",
     trigger: UPDATE_SELECTED,
     type: SCHEMA_TYPES.STRING_ARRAY,
-    dehydrate(state) {
-      return getSelected(state).map(({ civId }) => civId);
+    dehydrate() {
+      return [];
     },
-    // TODO: determine time range if `range` not set.
-    rehydrate(nextState, { id }) {
-      if (id?.length) {
-        nextState.app.selected = id.reduce((acc, curr) => {
-          const event = nextState.domain.events.find((e) => e.civId === curr);
-
-          if (event) {
-            acc.push(event);
-          } else {
-            console.warn(
-              `event ${curr} could not be rehydrated. reason: not present.`
-            );
-          }
-
-          return acc;
-        }, []);
-      }
-    },
+    rehydrate() {},
   },
   hid: {
     key: "hid",

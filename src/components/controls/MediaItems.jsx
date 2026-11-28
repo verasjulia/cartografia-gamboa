@@ -11,6 +11,26 @@ import { marked } from "marked";
  *   { "tipo": "link",   "url": "https://...", "texto": "..." }
  */
 
+// links written in the texts ([text](https://...)) open in a new tab, so the
+// platform stays open
+DOMPurify.addHook("afterSanitizeAttributes", (node) => {
+  if (node.tagName === "A" && node.getAttribute("href")) {
+    node.setAttribute("target", "_blank");
+    node.setAttribute("rel", "noopener noreferrer");
+  }
+});
+
+// An event field in the interface language: `<field>_en` (titulo_en,
+// multimidia_en in events.json) in English when written, the Portuguese one
+// otherwise
+export function localized(event, field, language) {
+  const english = event[`${field}_en`];
+  const hasEnglish = Array.isArray(english) ? english.length > 0 : !!english;
+  return String(language).startsWith("en") && hasEnglish
+    ? english
+    : event[field];
+}
+
 export function hasItems(items) {
   return Array.isArray(items) && items.length > 0;
 }
@@ -92,10 +112,10 @@ function MediaItem({ item }) {
 
 // "Evento: <titulo>" at the top of the bar; the event code if no titulo.
 // `label` is "Evento" / "Event", by interface language.
-export function EventName({ event, label }) {
+export function EventName({ event, label, language }) {
   return (
     <p className="event-name">
-      {label}: {event.titulo || event.civId}
+      {label}: {localized(event, "titulo", language) || event.civId}
     </p>
   );
 }

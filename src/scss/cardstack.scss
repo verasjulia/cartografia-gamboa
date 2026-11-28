@@ -44,7 +44,7 @@
     position: fixed;
     top: $topbar-height;
     right: 0;
-    bottom: $timeline-height;
+    bottom: $timeline-band-height; // down to the timeline's band
     width: $drawer-width;
     max-height: none;
     border-radius: 0;
@@ -71,14 +71,20 @@
     @media screen and (max-width: 600px) {
       left: auto;
       width: calc(100vw - #{$drawer-tab-width});
-      bottom: $timeline-height;
+      bottom: $timeline-band-height;
       max-height: none;
     }
   }
 
+  // the tab only shows while the drawer is open
+  &.drawer:not(.open) .card-stack-tab {
+    display: none;
+  }
+
   .card-stack-tab {
     position: absolute;
-    top: 35%; // above the left drawer's tab (65%) so they never overlap
+    // the middle of the page (the drawer starts below the top bar)
+    top: calc(50vh - #{$topbar-height});
     left: -$drawer-tab-width;
     width: $drawer-tab-width;
     height: 64px;
@@ -86,7 +92,7 @@
     padding: 0;
     border: 0;
     border-radius: 6px 0 0 6px;
-    background: $black;
+    background: $ui-dark;
     color: $offwhite;
     cursor: pointer;
     display: flex;
@@ -95,7 +101,7 @@
     box-shadow: -4px 0 12px rgba(0, 0, 0, 0.3);
 
     &:hover {
-      background: $darkgrey;
+      background: $ui-dark-hover;
     }
 
     // Disabled while several events are selected (the bar only opens for one)
@@ -117,9 +123,9 @@
     max-width: $card-width;
     box-sizing: border-box;
     padding: 0 5px;
-    background: $black;
+    background: $ui-dark;
     border-radius: 2px;
-    border: 1px solid $black;
+    border: 1px solid $ui-dark;
     font-size: $large;
     transition: 0.2s ease;
     text-align: left;

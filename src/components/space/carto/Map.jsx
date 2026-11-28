@@ -22,6 +22,17 @@ import {
 import TimemapCreditControl from "./TimemapCreditControl";
 import Portal from "../../Portal";
 
+// Cursor over a feature with a popup text: an arrow filled in black, with a
+// thin white outline so it still shows over dark areas of the map. The tip
+// is the hotspot (1 1); "default" if the browser cannot use the image.
+const ARROW_SVG =
+  '<svg xmlns="http://www.w3.org/2000/svg" width="20" height="24" viewBox="0 0 20 24">' +
+  '<path d="M1 1 L1 19 L5.5 14.8 L8.6 22 L11.6 20.7 L8.6 13.6 L15 13.6 Z" ' +
+  'fill="#000" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg>';
+const FEATURE_CURSOR = `url("data:image/svg+xml,${encodeURIComponent(
+  ARROW_SVG
+)}") 1 1, default`;
+
 mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN;
 
 /**
@@ -127,7 +138,8 @@ class Map extends Component {
 
   onMapMouseMove(e) {
     const hasText = !!this.findFeatureText(this.getPopupFeatures(e.point));
-    this.map.getCanvas().style.cursor = hasText ? "pointer" : "";
+    // over a feature with a popup text: the black arrow (not the hand)
+    this.map.getCanvas().style.cursor = hasText ? FEATURE_CURSOR : "";
   }
 
   closePopup() {

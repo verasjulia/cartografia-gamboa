@@ -145,10 +145,17 @@ Scrollbar
   background: $offwhite;
 }
 
+// scrollbars of the bars (event bar, top bar panels): the interface's dark
+// grey, a lighter grey on hover
 .scrollbar-black {
   *::-webkit-scrollbar-thumb,
   &::-webkit-scrollbar-thumb {
-    background: $black;
+    background: $ui-dark;
+  }
+
+  *::-webkit-scrollbar-thumb:hover,
+  &::-webkit-scrollbar-thumb:hover {
+    background: $ui-dark-hover;
   }
 }
 

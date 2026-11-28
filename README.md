@@ -52,6 +52,19 @@ Os eventos ficam em [public/data/events.json](public/data/events.json). Cada um 
 
 Se o evento não tiver `multimidia`, a barra mostra no topo "Evento: " seguido do `titulo` (ou do código, se não houver `titulo`). Com `multimidia`, os títulos vêm do próprio conteúdo: o primeiro bloco de texto começa com `## 2016` e `### **Evento 1:** nome do evento`.
 
+### Template das informações do evento
+
+O **Evento 1** é o modelo para o conteúdo da barra multimídia. Todos os eventos (menos os `fixo`) já têm em `multimidia` estes 6 blocos de texto, na mesma ordem, com as seções vazias para preencher:
+
+1. `## ano` e `### **Evento N:** título do evento`
+2. `<u>Contextualização do evento</u>`
+3. `<u>Natureza do impacto e impacto na Gamboa</u>`
+4. `<u>Tags do Impacto</u>` (tags separadas por `; `)
+5. `<u>Relação com outros eventos</u>` (um parágrafo por evento relacionado: `E1 (2016 – PDDU): ...`)
+6. `<u>Links de documentos, Mapas, Fotos e Vídeos</u>` (lista de links: `- [texto](https://...)`)
+
+O texto de cada seção vai no mesmo bloco, depois do título sublinhado e de `\n\n`. Imagens, vídeos, áudios e links entram como blocos próprios (`imagem`, `video`, `audio`, `link`) logo depois do bloco 6. Ao dar um `titulo` a um evento, escreva-o também no bloco 1.
+
 Vários eventos podem ficar acionados ao mesmo tempo: cada clique aciona o evento ou, se ele já estiver acionado, desaciona. As camadas de todos os eventos acionados aparecem juntas, e cada uma só sai quando o seu evento é desacionado. Com `MOVE_MAP_ON_EVENT_SELECT` ligado, o mapa vai para a `vista` do evento que acabou de ser acionado; ao desacionar, fica onde está. Os eventos acionados ficam com a borda vermelha.
 
 O X da barra multimídia só recolhe a barra: os eventos e as camadas continuam acionados. Ela fica recolhida até a seleção mudar ou até você clicar na aba dela.
@@ -81,6 +94,7 @@ O X da barra multimídia só recolhe a barra: os eventos e as camadas continuam 
 * `date` segue o formato `M/D/AAAA` (mês/dia/ano). Só o ano define a coluna na timeline; a data define a ordem dentro do ano.
 * `camadas` são os nomes (IDs) das camadas no estilo do Mapbox Studio. Deixe essas camadas **ocultas** no Studio. Um nome que não existe no estilo gera um aviso no console do navegador.
 * Os campos `titulo`, `camadas`, `vista` e `multimidia` são opcionais.
+* Versão em inglês: `titulo_en` e `multimidia_en` têm a mesma estrutura de `titulo` e `multimidia` e aparecem quando a interface está em EN. Na multimídia em inglês, as seções são *Event background*, *Nature of the impact and impact on Gamboa*, *Impact tags*, *Relationship with other events* e *Links to documents, maps, photos and videos*, e o bloco 1 é `### **Event N:** title`. Sem a versão em inglês, o evento aparece em português nos dois idiomas. Ao mudar um texto em português, lembre de atualizar o `_en`.
 * `"fixo": true` tira o evento dos anos e mostra o quadradinho à esquerda da timeline, separado por uma linha pontilhada (é o caso do mapa `P`). Ele ainda precisa de uma `date` dentro do intervalo da timeline, mas ela não muda a posição.
 * A `vista` respeita os limites do mapa no `config.js` (`minZoom` e `maxBounds`): um zoom menor que `minZoom` ou um ponto fora de `maxBounds` é ajustado.
 * `video` aceita arquivo (`.mp4`) ou link do YouTube/Vimeo.
@@ -98,13 +112,13 @@ Textos que aparecem num quadradinho ao clicar numa feição do mapa ficam em [pu
   "savam-apcp[CODIGO=ABC][AREA=10]": "Várias condições: todas precisam valer",
   "zeis-5": "Texto para qualquer outra feição da camada zeis-5",
   "apcp-2016": {
-    "titulo": "Aparece em negrito",
+    "titulo": "Primeira linha do balão",
     "descricao": "Aparece abaixo do título, em letra normal"
   }
 }
 ```
 
-* O valor pode ser um texto ou um objeto com `titulo` (em negrito) e `descricao` (abaixo, sem negrito). Os dois são opcionais: com a `descricao` vazia, o balão mostra só o título.
+* O valor pode ser um texto ou um objeto com `titulo` e `descricao` (abaixo, em outro parágrafo), os dois sem negrito. Os dois são opcionais: com a `descricao` vazia, o balão mostra só o título.
 * Camadas que não aparecem no arquivo não têm balão.
 
 * A chave é o nome da camada no Mapbox, seguido de condições opcionais `[atributo=valor]`.

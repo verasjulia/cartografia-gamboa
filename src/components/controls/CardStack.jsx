@@ -1,7 +1,7 @@
 import { createRef, Component } from "react";
 import { connect } from "react-redux";
 import { generateCardLayout, Card } from "./Card";
-import MediaItems, { hasItems, EventName } from "./MediaItems";
+import MediaItems, { hasItems, EventName, localized } from "./MediaItems";
 import BarHeader from "./BarHeader";
 
 import * as selectors from "../../selectors";
@@ -170,16 +170,20 @@ class CardStack extends Component {
 
   renderSelectedContent() {
     const [event] = this.props.selected;
+    const { language } = this.props;
+    // in the interface language: multimidia_en in English, when written
+    const items = localized(event, "multimidia", language);
     // events with multimídia content bring their own titles in it
     return (
       <>
-        {!hasItems(event.multimidia) && (
+        {!hasItems(items) && (
           <EventName
             event={event}
-            label={copy[this.props.language].cardstack.event_label}
+            label={copy[language].cardstack.event_label}
+            language={language}
           />
         )}
-        <MediaItems items={event.multimidia} />
+        <MediaItems items={items} />
       </>
     );
   }

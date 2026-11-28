@@ -5,7 +5,7 @@
  *     "zeis-5[id=5]": "text for the feature whose Feature ID is 5",
  *     "savam-apcp[CODIGO=ABC][AREA=10]": "every condition must match",
  *     "zeis-5": "text for any other feature of the layer",
- *     "apcp-2016": { "titulo": "bold title", "descricao": "text below it" }
+ *     "apcp-2016": { "titulo": "title", "descricao": "text below it" }
  *   }
  *
  * A value is a markdown text, or an object with `titulo` and `descricao`
@@ -59,7 +59,8 @@ export function findPopupText(rules, layerId, feature) {
 
 /**
  * Markdown of a popup. The value is either a text, or an object with a
- * `titulo` (shown in bold) and a `descricao` (normal text, below it); both
+ * `titulo` and a `descricao` (below it, in its own paragraph), both in
+ * normal weight; both
  * are optional. Returns "" when there is nothing to show.
  */
 export function popupMarkdown(value) {
@@ -68,7 +69,7 @@ export function popupMarkdown(value) {
   const parts = [];
   const titulo = String(value.titulo || "").trim();
   const descricao = String(value.descricao || "").trim();
-  if (titulo) parts.push(`**${titulo}**`);
+  if (titulo) parts.push(titulo);
   if (descricao) parts.push(descricao);
   return parts.join("\n\n");
 }

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import copy from "../../common/data/copy.json";
+import { localized } from "../controls/MediaItems";
 
 /**
  * Timeline made of a fixed list of years, each taking an equal slice of the
@@ -77,6 +78,7 @@ const YearBoxes = ({
   onToggle,
   eventWord,
   fixedLabel,
+  language,
 }) => {
   const [openGroups, setOpenGroups] = useState([]);
   const toggleGroup = (key) =>
@@ -166,7 +168,7 @@ const YearBoxes = ({
       transform={`translate(${x}, ${y})`}
       onClick={() => onToggle(event)}
     >
-      <title>{event.titulo || label}</title>
+      <title>{localized(event, "titulo", language) || label}</title>
       <rect width={boxWidth} height={BOX_HEIGHT} />
       <text x={boxWidth / 2} y={BOX_HEIGHT / 2} fontSize={boxFontSize}>
         {label}

@@ -48,6 +48,8 @@ function createEventSchema(custom) {
       /* Gamboa Ocean */
       // event name, shown as "Evento: ..." in both bars
       titulo: Joi.string().allow(""),
+      // English version of titulo, shown with the interface in English
+      titulo_en: Joi.string().allow(""),
       // Mapbox style layer ids shown while the event is selected
       camadas: Joi.array().items(Joi.string()),
       // map view applied when the event is selected
@@ -58,6 +60,8 @@ function createEventSchema(custom) {
       }),
       // content of the event bar (multimídia, on the right)
       multimidia: Joi.array().items(Joi.object()),
+      // English version of multimidia, shown with the interface in English
+      multimidia_en: Joi.array().items(Joi.object()),
       // true: drawn as a box at the left of the timeline, not under its year
       fixo: Joi.boolean(),
       ...joiFromCustom(custom),

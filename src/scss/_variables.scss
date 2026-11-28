@@ -58,7 +58,7 @@ $map-overlay: 2;
 $map: 1;
 $scene: 1;
 $hidden: -1;
-$timeline: 13;
+$timeline: 22; // above the drawers ($header) and the top bar: the event boxes stay clickable over an open drawer
 
 // platform-specific sizes
 $infopopup-width: 400px;
@@ -74,6 +74,25 @@ $narrative-info-desc-height: 153px;
 $timeline-height: 140px;
 $timeline-band-height: 78px;
 $timeline-band-color: #e2d9cc;
+// dark grey of the interface (buttons, bar headers, drawer tab) and its hover
+$ui-dark: #2b2b2b;
+$ui-dark-hover: #444;
+
+// Links in the texts (event bar, map popups): dark grey, always underlined;
+// a lighter grey on hover. Overrides the global `a { color: $yellow !important }`
+// (overlay.scss)
+@mixin text-link {
+  color: $ui-dark !important;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+
+  &:hover {
+    color: $ui-dark-hover !important;
+  }
+}
+// top bar buttons: Sobre o projeto, Sociograma, Como usar a plataforma; PT, EN
+$topbar-button-width: 180px;
+$topbar-language-width: 44px;
 $topbar-height: 38px; // top bar: title, Sobre o Projeto, Sociograma, PT/EN
 $toolbar-dock-width: 117px; // buttons block docked left of the timeline
 $drawer-tab-width: 28px;

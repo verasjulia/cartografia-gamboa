@@ -1,6 +1,8 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { connect } from "react-redux";
 import { bindActionCreators } from "redux";
+import DOMPurify from "dompurify";
+import { marked } from "marked";
 import * as actions from "../actions";
 import BarHeader from "./controls/BarHeader";
 import copy from "../common/data/copy.json";
@@ -11,22 +13,64 @@ const LANGUAGES = [
   { code: "en-US", label: "EN", titleKey: "language_en" },
 ];
 
-// panels opened from the bar; `key` is their title in copy.json's `topbar`
+// panels opened from the bar; `key` is their title in copy.json's `topbar`,
+// and `<key>_content` their text (markdown, by language), if written
 const PANELS = ["about", "sociogram", "howto"];
 
 /**
  * Top bar: the site's title on the left, then the buttons that open the
- * "Sobre o Projeto", "Sociograma" and "Como usar a plataforma" panels, then the language buttons.
+ * "Sobre o projeto", "Sociograma" and "Como usar a plataforma" panels, then
+ * the language buttons.
  *
- * Each panel opens docked on the left, below the bar; only one is open at a
- * time. Clicking its button again, or its header, closes it.
+ * Each panel opens in the left drawer, below the bar; only one is open at a
+ * time. Clicking its button again, or the drawer's header, closes it.
+ *
+ * Like the barra multimídia on the right, the drawer has a tab in the middle
+ * of the page that cycles: closed -> a quarter of the screen (the last panel
+ * opened, "Sobre o projeto" at first) -> about three quarters -> closed.
+ * While the other drawer is expanded (`canExpand` false), it only toggles:
+ * closed <-> a quarter.
  */
-function TopBar({ language, actions }) {
+function TopBar({ language, actions, canExpand = true, onExpandedChange }) {
   const [openPanel, setOpenPanel] = useState(null);
+  const [lastPanel, setLastPanel] = useState(PANELS[0]);
+  const [isExpanded, setExpanded] = useState(false);
   const text = copy[language].topbar;
   const toolbarText = copy[language].toolbar;
 
-  const togglePanel = (key) => setOpenPanel(openPanel === key ? null : key);
+  const expanded = !!openPanel && isExpanded;
+  useEffect(() => {
+    onExpandedChange?.(expanded);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [expanded]);
+
+  // closing always resets the width: the drawer reopens at a quarter
+  const openTo = (key) => {
+    setOpenPanel(key);
+    if (key) setLastPanel(key);
+    else setExpanded(false);
+  };
+  const togglePanel = (key) => openTo(openPanel === key ? null : key);
+
+  const willClose = !!openPanel && (expanded || !canExpand);
+  const onTab = () => {
+    if (!openPanel) openTo(lastPanel);
+    else if (willClose) openTo(null);
+    else setExpanded(true);
+  };
+  const tabLabel = !openPanel
+    ? "Open panel"
+    : willClose
+    ? "Close panel"
+    : "Expand panel";
+  // panel shown in the drawer (kept while it slides closed)
+  const shownPanel = openPanel || lastPanel;
+  const shownContent = text[`${shownPanel}_content`];
+  // list of sources shown after the text, smaller (`<key>_sources`)
+  const shownSources = text[`${shownPanel}_sources`];
+  const toHtml = (markdown) => ({
+    __html: DOMPurify.sanitize(marked.parse(markdown)),
+  });
 
   return (
     <>
@@ -75,18 +119,37 @@ function TopBar({ language, actions }) {
           </div>
         </div>
       </header>
-      <aside className={`top-bar-panel${openPanel ? " open" : ""}`}>
-        {openPanel && (
-          <>
-            <BarHeader
-              title={text[openPanel]}
-              onClose={() => setOpenPanel(null)}
+      <aside
+        className={`top-bar-panel${openPanel ? " open" : ""}${
+          expanded ? " expanded" : ""
+        }`}
+      >
+        <button
+          className="top-bar-panel-tab"
+          onClick={onTab}
+          aria-label={tabLabel}
+        >
+          <i className="material-icons">
+            {willClose ? "chevron_left" : "chevron_right"}
+          </i>
+        </button>
+        <BarHeader title={text[shownPanel]} onClose={() => openTo(null)} />
+        <div className="top-bar-panel-content scrollbar-black">
+          {shownContent ? (
+            <div
+              className="top-bar-panel-text"
+              dangerouslySetInnerHTML={toHtml(shownContent)}
             />
-            <div className="top-bar-panel-content scrollbar-black">
-              <p>{text.placeholder}</p>
-            </div>
-          </>
-        )}
+          ) : (
+            <p>{text.placeholder}</p>
+          )}
+          {shownSources && (
+            <div
+              className="top-bar-panel-text top-bar-panel-sources"
+              dangerouslySetInnerHTML={toHtml(shownSources)}
+            />
+          )}
+        </div>
       </aside>
     </>
   );
