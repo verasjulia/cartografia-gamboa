@@ -250,3 +250,56 @@
     line-height: 1.5;
   }
 }
+
+// Team section ("Sobre o projeto", TopBar.jsx Team): below a thin line,
+// groups with uppercase titles (like the sources) and a list, one line per
+// member
+.top-bar-panel .top-bar-panel-team {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #c8c8c8;
+
+  h4 {
+    margin: 0 0 10px;
+    font-size: $normal;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+
+  .team-group + .team-group {
+    margin-top: 22px;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0 0 7px;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  strong {
+    font-weight: 700;
+    color: $ui-dark;
+  }
+
+  .team-role {
+    color: #6b6b6b;
+  }
+}
+
+// expanded: the same centred column as the text
+.top-bar-panel.expanded .top-bar-panel-team {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+
+  li {
+    font-size: $large;
+  }
+}

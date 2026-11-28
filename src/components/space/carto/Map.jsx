@@ -202,7 +202,8 @@ class Map extends Component {
     const missing = applyEventLayers(
       this.map,
       this.props.domain.events,
-      this.props.app.selected
+      this.props.app.selected,
+      this.props.app.map.camadasBase
     );
     missing
       .filter((id) => !this.warnedMissingLayers.has(id))

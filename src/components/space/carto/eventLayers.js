@@ -3,6 +3,9 @@
  * events. Any layer listed by at least one event is hidden, except the ones
  * listed by the selected events. Layers not listed by any event (base map,
  * bens-tombados...) are left as they are in the Mapbox style.
+ *
+ * Base layers (config.js `camadasBase`) are always visible, even when an
+ * event also lists them.
  */
 
 function collectLayerIds(events) {
@@ -27,10 +30,11 @@ export function getActiveLayerIds(selected) {
  * Sets the visibility of every event layer on a Mapbox map, and returns the
  * ids not found in the style (e.g. typos in events.json).
  */
-export function applyEventLayers(map, events, selected) {
-  const active = getActiveLayerIds(selected);
+export function applyEventLayers(map, events, selected, baseIds = []) {
+  const active = new Set([...getActiveLayerIds(selected), ...baseIds]);
+  const ids = new Set([...getEventLayerIds(events), ...baseIds]);
   const missing = [];
-  getEventLayerIds(events).forEach((id) => {
+  ids.forEach((id) => {
     if (!map.getLayer(id)) {
       missing.push(id);
       return;

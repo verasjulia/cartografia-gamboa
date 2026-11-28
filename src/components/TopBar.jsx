@@ -18,6 +18,34 @@ const LANGUAGES = [
 const PANELS = ["about", "sociogram", "howto"];
 
 /**
+ * Team section of a panel (copy.json `about_team`): groups (Realizadores,
+ * Colaboração, Equipe), each a list with one line per member: the name in
+ * bold, its description, and the role after a dash, in grey.
+ */
+function Team({ team }) {
+  return (
+    <div className="top-bar-panel-team">
+      {team.groups.map((group) => (
+        <section key={group.title} className="team-group">
+          <h4>{group.title}</h4>
+          <ul>
+            {group.members.map((member, idx) => (
+              <li key={idx}>
+                <strong>{member.name}</strong>
+                {member.desc?.length > 0 && <>, {member.desc.join(", ")}</>}
+                {member.role && (
+                  <span className="team-role"> — {member.role}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  );
+}
+
+/**
  * Top bar: the site's title on the left, then the buttons that open the
  * "Sobre o projeto", "Sociograma" and "Como usar a plataforma" panels, then
  * the language buttons.
@@ -66,7 +94,9 @@ function TopBar({ language, actions, canExpand = true, onExpandedChange }) {
   // panel shown in the drawer (kept while it slides closed)
   const shownPanel = openPanel || lastPanel;
   const shownContent = text[`${shownPanel}_content`];
-  // list of sources shown after the text, smaller (`<key>_sources`)
+  // after the text, each below a thin line: the team (`<key>_team`, cards)
+  // and the list of sources (`<key>_sources`, markdown, smaller)
+  const shownTeam = text[`${shownPanel}_team`];
   const shownSources = text[`${shownPanel}_sources`];
   const toHtml = (markdown) => ({
     __html: DOMPurify.sanitize(marked.parse(markdown)),
@@ -143,6 +173,7 @@ function TopBar({ language, actions, canExpand = true, onExpandedChange }) {
           ) : (
             <p>{text.placeholder}</p>
           )}
+          {shownTeam && <Team team={shownTeam} />}
           {shownSources && (
             <div
               className="top-bar-panel-text top-bar-panel-sources"

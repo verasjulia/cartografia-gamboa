@@ -139,14 +139,8 @@ export const SCHEMA = Object.freeze({
     dehydrate(state) {
       return getMapLat(state);
     },
-    rehydrate(state, { lat }) {
-      if (lat != null && state.app.map) {
-        state.app.map = {
-          ...state.app.map,
-          anchor: [lat, state.app.map.anchor[1]],
-        };
-      }
-    },
+    // not restored on reload: the site opens on the default view
+    rehydrate() {},
   },
   lng: {
     key: "lng",
@@ -155,14 +149,8 @@ export const SCHEMA = Object.freeze({
     dehydrate(state) {
       return getMapLng(state);
     },
-    rehydrate(state, { lng }) {
-      if (lng != null && state.app.map) {
-        state.app.map = {
-          ...state.app.map,
-          anchor: [state.app.map.anchor[0], lng],
-        };
-      }
-    },
+    // not restored on reload: the site opens on the default view
+    rehydrate() {},
   },
   zoom: {
     key: "zoom",
@@ -171,14 +159,8 @@ export const SCHEMA = Object.freeze({
     dehydrate(state) {
       return getMapZoom(state);
     },
-    rehydrate(state, { zoom }) {
-      if (zoom != null && state.app.map) {
-        state.app.map = {
-          ...state.app.map,
-          startZoom: zoom,
-        };
-      }
-    },
+    // not restored on reload: the site opens on the default view
+    rehydrate() {},
   },
 });
 

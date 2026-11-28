@@ -18,12 +18,23 @@ const config = {
       // interface language: "pt-BR" or "en-US" (buttons PT / ENG)
       language: "pt-BR",
       map: {
-        // Gamboa, Salvador (BA) [lat, lng]
-        anchor: [-12.986, -38.522],
+        // Default view (on load and with Centralizar): Gamboa, Salvador (BA)
+        // [lat, lng]
+        anchor: [-12.986, -38.523],
         maxZoom: 18,
         // furthest zoom out allowed
         minZoom: 9,
-        startZoom: 15.8,
+        startZoom: 16.2,
+        // Mapbox style layers always on, even when an event also lists them
+        // (events.json `camadas`): base map of Gamboa
+        camadasBase: [
+          "edificacoes-gamboa",
+          "vegetacao",
+          "forte-gamboa",
+          "linha-gamboa",
+          "mar-gamboa",
+          "logradouros-gamboa",
+        ],
         // Area the map can show: what zoom 9 centred on lat -12.915,
         // lng -38.524 shows on a 1920x1080 screen. [[lat, lng] SW, [lat, lng] NE]
         maxBounds: [
