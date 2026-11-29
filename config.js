@@ -25,6 +25,11 @@ const config = {
         // furthest zoom out allowed
         minZoom: 9,
         startZoom: 16.2,
+        // Screen covered by the bars, in px: the map centres its views (on load,
+        // Centralizar, the events' vista) on the free area between them.
+        // top: top bar ($topbar-height), bottom: timeline's band
+        // ($timeline-band-height), in src/scss/_variables.scss
+        padding: { top: 38, bottom: 78, left: 0, right: 0 },
         // Mapbox style layers always on, even when an event also lists them
         // (events.json `camadas`): base map of Gamboa
         camadasBase: [

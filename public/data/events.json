@@ -525,6 +525,25 @@
         "tipo": "texto",
         "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
       }
+    ],
+    "vista": {
+      "lat": -12.986,
+      "lng": -38.523,
+      "zoom": 16.61
+    },
+    "camadas": [
+      "e6-icone2",
+      "e6-icone1",
+      "associacao-moradores",
+      "ponto-focal-1",
+      "ponto-focal-2",
+      "contra-gamboa",
+      "linha-gamboa",
+      "mar-gamboa",
+      "edificacoes-gamboa",
+      "logradouros-gamboa",
+      "vegetacao",
+      "forte-gamboa"
     ]
   },
   {
@@ -590,6 +609,22 @@
         "tipo": "texto",
         "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
       }
+    ],
+    "vista": {
+      "lat": -12.986,
+      "lng": -38.523,
+      "zoom": 16.61
+    },
+    "camadas": [
+      "e8-uso-misto",
+      "forte-gamboa-tac",
+      "bens-tombados",
+      "linha-gamboa",
+      "mar-gamboa",
+      "edificacoes-gamboa",
+      "logradouros-gamboa",
+      "vegetacao",
+      "forte-gamboa"
     ]
   },
   {
@@ -653,6 +688,23 @@
         "tipo": "texto",
         "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
       }
+    ],
+    "vista": {
+      "lat": -12.985,
+      "lng": -38.523,
+      "zoom": 18
+    },
+    "camadas": [
+      "e8-uso-misto",
+      "forte-gamboa-tac",
+      "e8-canteiro-modelo",
+      "bens-tombados",
+      "linha-gamboa",
+      "mar-gamboa",
+      "edificacoes-gamboa",
+      "logradouros-gamboa",
+      "vegetacao",
+      "forte-gamboa"
     ]
   },
   {

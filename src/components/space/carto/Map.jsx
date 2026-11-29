@@ -322,6 +322,10 @@ class Map extends Component {
       this.updateEventLayers();
     });
 
+    // views are centred on the area left free by the top bar and the
+    // timeline's band (config.js map.padding)
+    if (mapConfig.padding) map.setPadding(mapConfig.padding);
+
     this.map = map;
   }
 

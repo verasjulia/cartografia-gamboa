@@ -1,22 +1,54 @@
 {
   "parque-marinho-da-barra": {
-    "titulo": "Poligonal do Parque Marinho da Barra",
-    "descricao": ""
+    "titulo": "",
+    "descricao": "Poligonal do Parque Marinho da Barra"
   },
   "zeis-gamboaunhao": {
-    "titulo": "Zeis 5 - Gamboa/Unhão",
-    "descricao": ""
+    "titulo": "",
+    "descricao": "Zeis 5 - Gamboa/Unhão"
   },
   "apcp-2016": {
-    "titulo": "Áreas de Proteção e Conservação Paisagística implementadas no PDDU de 2016",
-    "descricao": ""
+    "titulo": "",
+    "descricao": "Áreas de Proteção e Conservação Paisagística implementadas no PDDU de 2016"
   },
   "apcp-antigas": {
-    "titulo": "Áreas de Proteção e Conservação Paisagística implementadas previamente",
-    "descricao": ""
+    "titulo": "",
+    "descricao": "Áreas de Proteção e Conservação Paisagística implementadas previamente"
   },
   "areas-de-borda": {
-    "titulo": "Trechos de Área de Borda",
-    "descricao": ""
+    "titulo": "",
+    "descricao": "Trechos de Área de Borda"
+  },
+  "associacao-moradores": {
+    "titulo": "",
+    "descricao": "Associação Amigos de Gegê dos Moradores da Gamboa de Baixo\n\nPrincipal ponto de organização comunitária da Gamboa de Baixo. Espaço articulador da resistência do território e formativo, com cursos e oficinas."
+  },
+  "ponto-focal-2": {
+    "titulo": "",
+    "descricao": "Um dos principais pontos de protestos da comunidade da Gamboa de Baixo"
+  },
+  "e8-uso-misto": {
+    "titulo": "",
+    "descricao": "Residências localizadas na área interna do Forte"
+  },
+  "forte-gamboa-tac": {
+    "titulo": "",
+    "descricao": "Forte São Paulo da Gamboa"
+  },
+  "e8-canteiro-modelo": {
+    "titulo": "",
+    "descricao": "Atuação do Canteiro Modelo de Conservação"
+  },
+  "linha-gamboa": {
+    "titulo": "",
+    "descricao": "Comunidade pesqueira da Gamboa de Baixo"
+  },
+  "mar-gamboa": {
+    "titulo": "",
+    "descricao": "Comunidade pesqueira da Gamboa de Baixo"
+  },
+  "bens-tombados": {
+    "titulo": "",
+    "descricao": "Bens tombados pelo IPHAN"
   }
 }

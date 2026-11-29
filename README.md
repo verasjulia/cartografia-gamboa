@@ -112,13 +112,13 @@ Textos que aparecem num quadradinho ao clicar numa feição do mapa ficam em [pu
   "savam-apcp[CODIGO=ABC][AREA=10]": "Várias condições: todas precisam valer",
   "zeis-5": "Texto para qualquer outra feição da camada zeis-5",
   "apcp-2016": {
-    "titulo": "Primeira linha do balão",
+    "titulo": "Aparece em negrito",
     "descricao": "Aparece abaixo do título, em letra normal"
   }
 }
 ```
 
-* O valor pode ser um texto ou um objeto com `titulo` e `descricao` (abaixo, em outro parágrafo), os dois sem negrito. Os dois são opcionais: com a `descricao` vazia, o balão mostra só o título.
+* O valor pode ser um texto ou um objeto com `titulo` (em negrito) e `descricao` (abaixo, sem negrito). Os dois são opcionais: com a `descricao` vazia, o balão mostra só o título.
 * Camadas que não aparecem no arquivo não têm balão.
 
 * A chave é o nome da camada no Mapbox, seguido de condições opcionais `[atributo=valor]`.
