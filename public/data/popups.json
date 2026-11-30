@@ -50,5 +50,89 @@
   "bens-tombados": {
     "titulo": "",
     "descricao": "Bens tombados pelo IPHAN"
+  },
+  "area-uniao-preamar": {
+    "titulo": "Faixa de preamar - Área da União",
+    "descricao": "Faixa de terrenos de marinha, de domínio da União, fundamental para a preservação e conservação dos ecossistemas costeiros."
+  },
+  "e9-predios": {
+    "titulo": "Edifícios do Corredor da Vitória",
+    "descricao": "Edifícios residenciais de alto padrão com píeres e estruturas de lazer privadas."
+  },
+  "e9-manchas": {
+    "titulo": "",
+    "descricao": "Manchas representativas das áreas do espelho d'água da Baía de Todos os Santos ocupadas pelos píeres, atracadouros e áreas de lazer dos edifícios do Corredor da Vitória."
+  },
+  "e10-icone-praia": {
+    "titulo": "",
+    "descricao": "Área de praia da comunidade da Gamboa de Baixo"
+  },
+  "e10-casadopescador": {
+    "titulo": "",
+    "descricao": "Casa de pescador da comunidade pesqueira da Gamboa de Baixo, demolida no processo de ampliação do píer do Condomínio Morada dos Cardeais"
+  },
+  "e10-pier": {
+    "titulo": "",
+    "descricao": "Píer e estrutura de lazer do Condomínio Morada dos Cardeais"
+  },
+  "e10-zeis": {
+    "titulo": "",
+    "descricao": "Zeis 5 - Gamboa/Unhão"
+  },
+  "e10-edificio": {
+    "titulo": "",
+    "descricao": "Condomínio Morada dos Cardeais"
+  },
+  "e12-highcontorno": {
+    "titulo": "Empreendimento High Contorno",
+    "descricao": "Empreendimento imobiliário em construção, de alto padrão, voltado para o aluguel de airbnbs."
+  },
+  "e12-turistico": {
+    "titulo": "",
+    "descricao": "Edificações turísticas e hoteleiras situadas no entorno da Gamboa de Baixo"
+  },
+  "e12-predios-entorno": {
+    "titulo": "",
+    "descricao": "Condomínios de alto padrão situados no entorno da Gamboa de Baixo"
+  },
+  "unhao": {
+    "titulo": "",
+    "descricao": "Comunidade do Solar do Unhão"
+  },
+  "e13-zeis": {
+    "titulo": "",
+    "descricao": "Zeis 5 - Gamboa/Unhão"
+  },
+  "e13-metrocg": {
+    "titulo": "",
+    "descricao": "Futura instalação do metrô Campo Grande"
+  },
+  "e13-metroelevador": {
+    "titulo": "",
+    "descricao": "Elevador previsto na obra do metrô Campo Grande, ligando o Largo dos Aflitos à Avenida Contorno e aos Arcos da Gamboa, passando pela Comunidade do Solar do Unhão."
+  },
+  "e13-metropassarela": {
+    "titulo": "",
+    "descricao": "Passarela prevista na obra de implementação do metrô Campo Grande"
+  },
+  "e13-aclamacao": {
+    "titulo": "",
+    "descricao": "Obra de reforma da Praça da Aclamação"
+  },
+  "e13-av7": {
+    "titulo": "",
+    "descricao": "Obra de reforma de trecho da Avenida Sete de Setembro"
+  },
+  "e13-tulmetro": {
+    "titulo": "",
+    "descricao": "Área de alcance da TUL (Transformação Urbana Localizada) a partir da instalação da estação de metrô Campo Grande"
+  },
+  "e13-tulmam": {
+    "titulo": "",
+    "descricao": "Área de alcance da TUL (Transformação Urbana Localizada) a partir da instalação do atracadouro de barcos do Museu de Arte Moderna da Bahia (MAM-BA)"
+  },
+  "e13-atracadouro": {
+    "titulo": "",
+    "descricao": "Atracadouro de barcos do Museu de Arte Moderna da Bahia (MAM-BA)"
   }
 }

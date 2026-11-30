@@ -423,6 +423,15 @@ export function rehydrateState() {
   };
 }
 
+// Layers box: turns an optional event layer off, or back on
+export const TOGGLE_HIDDEN_LAYER = "TOGGLE_HIDDEN_LAYER";
+export function toggleHiddenLayer(layerId) {
+  return {
+    type: TOGGLE_HIDDEN_LAYER,
+    layerId,
+  };
+}
+
 export const UPDATE_MAP_VIEW = "UPDATE_MAP_VIEW";
 export function updateMapView(lat, lng, zoom) {
   return {

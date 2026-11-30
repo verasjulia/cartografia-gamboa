@@ -236,6 +236,9 @@
           }
         ]
       }
+    },
+    "layers_box": {
+      "title": "Camadas"
     }
   },
   "es-MX": {
@@ -365,6 +368,9 @@
       "transmitter": "Transmisor",
       "receiver": "Receptor",
       "warning": "(!) HECHOS CUESTIONADOS"
+    },
+    "layers_box": {
+      "title": "Capas"
     }
   },
   "en-US": {
@@ -607,6 +613,9 @@
           }
         ]
       }
+    },
+    "layers_box": {
+      "title": "Layers"
     }
   }
 }

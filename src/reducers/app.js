@@ -32,6 +32,7 @@ import {
   SET_INITIAL_SHAPES,
   UPDATE_SEARCH_QUERY,
   UPDATE_MAP_VIEW,
+  TOGGLE_HIDDEN_LAYER,
 } from "../actions";
 
 function updateHighlighted(appState, action) {
@@ -322,6 +323,16 @@ function updateMapView(appState, action) {
   };
 }
 
+function toggleHiddenLayer(appState, action) {
+  const hidden = appState.hiddenLayers || [];
+  return {
+    ...appState,
+    hiddenLayers: hidden.includes(action.layerId)
+      ? hidden.filter((id) => id !== action.layerId)
+      : [...hidden, action.layerId],
+  };
+}
+
 function app(appState = initial.app, action) {
   switch (action.type) {
     case UPDATE_HIGHLIGHTED:
@@ -382,6 +393,8 @@ function app(appState = initial.app, action) {
       return updateSearchQuery(appState, action);
     case UPDATE_MAP_VIEW:
       return updateMapView(appState, action);
+    case TOGGLE_HIDDEN_LAYER:
+      return toggleHiddenLayer(appState, action);
     default:
       return appState;
   }

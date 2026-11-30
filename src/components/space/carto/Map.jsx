@@ -185,6 +185,7 @@ class Map extends Component {
 
     if (
       prevProps.app.selected !== this.props.app.selected ||
+      prevProps.app.hiddenLayers !== this.props.app.hiddenLayers ||
       prevProps.domain.events !== this.props.domain.events
     ) {
       this.updateEventLayers();
@@ -203,7 +204,8 @@ class Map extends Component {
       this.map,
       this.props.domain.events,
       this.props.app.selected,
-      this.props.app.map.camadasBase
+      this.props.app.map.camadasBase,
+      this.props.app.hiddenLayers
     );
     missing
       .filter((id) => !this.warnedMissingLayers.has(id))
@@ -385,6 +387,8 @@ function mapStateToProps(state) {
     app: {
       debug: state.app.debug,
       selected: selectors.selectSelected(state),
+      // optional layers turned off in the layers box (LayersBox.jsx)
+      hiddenLayers: state.app.hiddenLayers,
       map: state.app.map,
       language: state.app.language,
       loading: state.app.loading,

@@ -21,7 +21,8 @@ const config = {
         // Default view (on load and with Centralizar): Gamboa, Salvador (BA)
         // [lat, lng]
         anchor: [-12.986, -38.523],
-        maxZoom: 18,
+        // closest zoom allowed (the events' vista must not go beyond it)
+        maxZoom: 20,
         // furthest zoom out allowed
         minZoom: 9,
         startZoom: 16.2,

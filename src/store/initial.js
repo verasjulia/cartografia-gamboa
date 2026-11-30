@@ -54,6 +54,9 @@ const initial = {
     },
     highlighted: [],
     selected: [],
+    // optional event layers (events.json `camadas_opcionais`) turned off in
+    // the layers box
+    hiddenLayers: [],
     source: null,
     associations: {
       coloringSet: [],

@@ -7,6 +7,7 @@ import * as selectors from "../selectors";
 
 import Toolbar from "./Toolbar";
 import TopBar from "./TopBar";
+import LayersBox from "./controls/LayersBox";
 import InfoPopup from "./InfoPopup";
 import Notification from "./Notification";
 import TemplateCover from "./TemplateCover";
@@ -314,6 +315,7 @@ class Dashboard extends Component {
             }}
           />
         }
+        <LayersBox />
         <CardStack
           timelineDims={timeline.dimensions}
           onViewSource={this.handleViewSource}

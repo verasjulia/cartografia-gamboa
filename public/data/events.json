@@ -770,6 +770,23 @@
         "tipo": "texto",
         "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
       }
+    ],
+    "vista": {
+      "lat": -12.99,
+      "lng": -38.524,
+      "zoom": 15.2
+    },
+    "camadas": [
+      "area-uniao-preamar",
+      "e9-pontos-empreendimentos",
+      "e9-predios",
+      "e9-manchas",
+      "mar-gamboa",
+      "linha-gamboa",
+      "logradouros-gamboa",
+      "vegetacao",
+      "edificacoes-gamboa",
+      "forte-gamboa"
     ]
   },
   {
@@ -835,6 +852,28 @@
         "tipo": "texto",
         "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
       }
+    ],
+    "vista": {
+      "lat": -12.988,
+      "lng": -38.524,
+      "zoom": 18.4
+    },
+    "camadas": [
+      "e10-icone-edf",
+      "e10-icone-pescador",
+      "e10-icone-pier",
+      "e10-icone-praia",
+      "e10-casadopescador",
+      "e10-pier",
+      "e10-zeis",
+      "e10-edificio",
+      "e10-mancha",
+      "mar-gamboa",
+      "linha-gamboa",
+      "logradouros-gamboa",
+      "vegetacao",
+      "edificacoes-gamboa",
+      "forte-gamboa"
     ]
   },
   {
@@ -961,6 +1000,23 @@
         "tipo": "texto",
         "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
       }
+    ],
+    "vista": {
+      "lat": -12.985,
+      "lng": -38.522,
+      "zoom": 14.5
+    },
+    "camadas": [
+      "e12-highcontorno",
+      "e12-turistico",
+      "e12-predios-entorno",
+      "edificacoes-gamboa",
+      "vegetacao",
+      "forte-gamboa",
+      "logradouros-gamboa",
+      "mar-gamboa",
+      "linha-gamboa",
+      "unhao"
     ]
   },
   {
@@ -1025,6 +1081,41 @@
       {
         "tipo": "texto",
         "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
+      }
+    ],
+    "vista": {
+      "lat": -12.988,
+      "lng": -38.52,
+      "zoom": 14.25
+    },
+    "camadas": [
+      "e13-zeis",
+      "e13-metrocg",
+      "e13-metroelevador",
+      "e13-metropassarela",
+      "e13-aclamacao",
+      "e13-av7",
+      "e13-tulmetro",
+      "e13-tulmam",
+      "e13-atracadouro",
+      "edificacoes-gamboa",
+      "vegetacao",
+      "forte-gamboa",
+      "logradouros-gamboa",
+      "mar-gamboa",
+      "linha-gamboa",
+      "unhao"
+    ],
+    "camadas_opcionais": [
+      {
+        "id": "e13-tulmam",
+        "nome": "Raio da TUL - Atracadouro do MAM-BA",
+        "nome_en": "TUL radius - MAM-BA boat pier"
+      },
+      {
+        "id": "e13-tulmetro",
+        "nome": "Raio da TUL - Metrô Campo Grande",
+        "nome_en": "TUL radius - Campo Grande metro"
       }
     ]
   },
