@@ -2,6 +2,10 @@ const one_day = 1440;
 
 const config = {
   title: "Gamboa Ocean",
+  // Password screen before the platform: the SHA-256 of the password (not
+  // the password itself). Empty: the site opens directly. It only keeps
+  // casual visitors out; the site files stay public.
+  SENHA_HASH: "87c19d8c92075b21e7763db88db09ffa2730629823da1839f6057160d38c05a3",
   // Data served from public/data
   SERVER_ROOT: ".",
   EVENTS_EXT: "/data/events.json",
@@ -24,8 +28,8 @@ const config = {
         // closest zoom allowed (the events' vista must not go beyond it)
         maxZoom: 20,
         // furthest zoom out allowed (Visão do Litoral Norte, in Áreas de Pesca,
-        // is at 8.99)
-        minZoom: 8.5,
+        // is at 8.5)
+        minZoom: 8.2,
         startZoom: 16.2,
         // Screen covered by the bars, in px: the map centres its views (on load,
         // Centralizar, the events' vista) on the free area between them.
@@ -42,12 +46,12 @@ const config = {
           "mar-gamboa",
           "logradouros-gamboa",
         ],
-        // Area the map can show: room for the Visão do Litoral Norte (zoom 8.99,
-        // centred on lat -12.612, lng -38.184) on a 1920x1080 screen.
+        // Area the map can show: room for the Visão do Litoral Norte (zoom 8.5,
+        // centred on lat -12.626, lng -38.184) on a 1920x1080 screen.
         // [[lat, lng] SW, [lat, lng] NE]
         maxBounds: [
-          [-13.8, -40.0],
-          [-11.6, -36.6],
+          [-14.2, -40.6],
+          [-11.1, -35.8],
         ],
       },
       timeline: {

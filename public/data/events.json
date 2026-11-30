@@ -53,14 +53,14 @@
         "nome_en": "All Saints Bay view",
         "lat": -12.877,
         "lng": -38.533,
-        "zoom": 10.6
+        "zoom": 10.37
       },
       {
         "nome": "Visão do Litoral Norte",
         "nome_en": "North Coast view",
-        "lat": -12.612,
+        "lat": -12.626,
         "lng": -38.184,
-        "zoom": 8.99
+        "zoom": 8.5
       }
     ],
     "camadas_opcionais": [
@@ -119,7 +119,7 @@
     ],
     "vista": {
       "lat": -12.99,
-      "lng": -38.518,
+      "lng": -38.5,
       "zoom": 12.93
     },
     "titulo": "PDDU - Gamboa- Zeis V + Área de Borda + Parque Marinho da Barra",
@@ -651,7 +651,7 @@
     ],
     "vista": {
       "lat": -12.986,
-      "lng": -38.523,
+      "lng": -38.521,
       "zoom": 16.61
     },
     "camadas": [
@@ -730,8 +730,8 @@
     ],
     "vista": {
       "lat": -12.985,
-      "lng": -38.523,
-      "zoom": 18
+      "lng": -38.522,
+      "zoom": 17.4
     },
     "camadas": [
       "e8-uso-misto",
@@ -1126,7 +1126,7 @@
       }
     ],
     "vista": {
-      "lat": -12.988,
+      "lat": -12.986,
       "lng": -38.52,
       "zoom": 14.25
     },

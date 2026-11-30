@@ -48,7 +48,7 @@ Os eventos ficam em [public/data/events.json](public/data/events.json). Cada um 
 
 * as camadas listadas em `camadas` aparecem no mapa. Camadas de eventos não acionados ficam ocultas; as que nenhum evento lista (mapa base, `bens-tombados`…) não mudam;
 * se `MOVE_MAP_ON_EVENT_SELECT` estiver `true` no `config.js`, o mapa vai para a `vista` (hoje está `true`);
-* a **barra multimídia** ("Informações sobre o evento", à direita) abre se o evento tiver `titulo` ou `multimidia` e for o **único** acionado. Com dois ou mais eventos acionados ela fica recolhida, e a aba dela fica desativada.
+* a **barra multimídia** ("Informações sobre o evento", à direita) abre se o evento tiver `titulo` ou `multimidia`. Com vários eventos acionados, ela mostra o último acionado que tenha conteúdo; ao desacioná-lo, volta ao anterior.
 
 Se o evento não tiver `multimidia`, a barra mostra no topo "Evento: " seguido do `titulo` (ou do código, se não houver `titulo`). Com `multimidia`, os títulos vêm do próprio conteúdo: o primeiro bloco de texto começa com `## 2016` e `### **Evento 1:** nome do evento`.
 

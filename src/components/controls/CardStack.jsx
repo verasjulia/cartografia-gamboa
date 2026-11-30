@@ -8,6 +8,9 @@ import * as selectors from "../../selectors";
 import { getFilterIdxFromColorSet } from "../../common/utilities";
 import copy from "../../common/data/copy.json";
 
+const eventHasContent = (event) =>
+  !!event.titulo || hasItems(event.multimidia);
+
 const selectionKey = (selected) => selected.map((event) => event.id).join(",");
 
 class CardStack extends Component {
@@ -29,27 +32,25 @@ class CardStack extends Component {
     this.onToggleTab = this.onToggleTab.bind(this);
   }
 
-  // The bar only opens with a single event selected: with several, it stays
-  // collapsed and its tab is disabled
-  hasSeveralSelected() {
-    return this.props.selected.length > 1;
+  // The event shown in the bar: the last one selected that has content
+  // (titulo or multimídia), so that selecting Áreas de Pesca, with no text,
+  // keeps the previous event in the bar. With several events selected, it
+  // shows the most recent; deselecting it brings back the previous one.
+  shownEvent() {
+    const { selected } = this.props;
+    const withContent = [...selected].reverse().find(eventHasContent);
+    return withContent || selected[selected.length - 1] || null;
   }
 
-  // Opens by itself only when the selected event has a titulo or multimídia
-  // content
+  // Opens by itself when the event shown has content
   hasContent() {
-    const { selected } = this.props;
-    if (selected.length !== 1) return false;
-    const [event] = selected;
-    return !!event.titulo || hasItems(event.multimidia);
+    const event = this.shownEvent();
+    return !!event && eventHasContent(event);
   }
 
   isOpen() {
     if (this.state.isDismissed) return false;
-    return (
-      this.hasContent() ||
-      (this.state.isManuallyOpen && !this.hasSeveralSelected())
-    );
+    return this.hasContent() || this.state.isManuallyOpen;
   }
 
   // Only collapses the bar: the selected events (and their map layers) stay
@@ -169,7 +170,7 @@ class CardStack extends Component {
   }
 
   renderSelectedContent() {
-    const [event] = this.props.selected;
+    const event = this.shownEvent();
     const { language } = this.props;
     // in the interface language: multimidia_en in English, when written
     const items = localized(event, "multimidia", language);
@@ -207,16 +208,19 @@ class CardStack extends Component {
   }
 
   renderCardStackContent() {
-    // the bar only shows content for a single selected event
-    if (this.props.selected.length !== 1) {
+    // the bar shows the last event selected (none: a message)
+    const event = this.shownEvent();
+    if (!event) {
       return (
         <div className="card-stack-content card-stack-empty">
           <p>{copy[this.props.language].cardstack.empty}</p>
         </div>
       );
     }
+    // keyed by the event: another event starts at the top of the bar
     return (
       <div
+        key={event.id}
         id="card-stack-content"
         className="card-stack-content scrollbar-black"
       >
@@ -237,7 +241,6 @@ class CardStack extends Component {
         className="card-stack-tab"
         onClick={this.onToggleTab}
         aria-label={label}
-        disabled={this.hasSeveralSelected()}
       >
         <i className="material-icons">
           {willClose ? "chevron_right" : "chevron_left"}
