@@ -11,9 +11,6 @@ import {
   getTimeRange,
   selectActiveColorSets,
   selectActiveFilterIds,
-  getMapLat,
-  getMapLng,
-  getMapZoom,
 } from "../../../selectors";
 
 export const SCHEMA_TYPES = {
@@ -46,14 +43,17 @@ export const SCHEMA = Object.freeze({
   // Selected events are not kept in the URL: a selection restored on reload
   // stayed hidden in a closed year of the timeline, so a click on another
   // event made two selected events (the event bar stays closed with several).
-  // The page always starts with no event selected; an old ?id= is cleared
-  // on the next selection.
+  // The page always starts with no event selected; an old ?id= is removed
+  // from the URL on load.
   id: {
     key: "id",
     trigger: UPDATE_SELECTED,
     type: SCHEMA_TYPES.STRING_ARRAY,
+    // kept out of the URL (the site always opens with no event selected,
+    // on the default view): removed from it
+    notInUrl: true,
     dehydrate() {
-      return [];
+      return null;
     },
     rehydrate() {},
   },
@@ -136,8 +136,11 @@ export const SCHEMA = Object.freeze({
     key: "lat",
     trigger: UPDATE_MAP_VIEW,
     type: SCHEMA_TYPES.NUMBER,
-    dehydrate(state) {
-      return getMapLat(state);
+    // kept out of the URL (the site always opens with no event selected,
+    // on the default view): removed from it
+    notInUrl: true,
+    dehydrate() {
+      return null;
     },
     // not restored on reload: the site opens on the default view
     rehydrate() {},
@@ -146,8 +149,11 @@ export const SCHEMA = Object.freeze({
     key: "lng",
     trigger: UPDATE_MAP_VIEW,
     type: SCHEMA_TYPES.NUMBER,
-    dehydrate(state) {
-      return getMapLng(state);
+    // kept out of the URL (the site always opens with no event selected,
+    // on the default view): removed from it
+    notInUrl: true,
+    dehydrate() {
+      return null;
     },
     // not restored on reload: the site opens on the default view
     rehydrate() {},
@@ -156,8 +162,11 @@ export const SCHEMA = Object.freeze({
     key: "zoom",
     trigger: UPDATE_MAP_VIEW,
     type: SCHEMA_TYPES.NUMBER,
-    dehydrate(state) {
-      return getMapZoom(state);
+    // kept out of the URL (the site always opens with no event selected,
+    // on the default view): removed from it
+    notInUrl: true,
+    dehydrate() {
+      return null;
     },
     // not restored on reload: the site opens on the default view
     rehydrate() {},

@@ -21,6 +21,8 @@ export class URLState {
     if (!schema) return;
 
     this.delete(key);
+    // null: the key stays out of the URL
+    if (value == null) return;
 
     // HACK! diversion from upstream: we use a custom timeline state format.
     if (schema.type === SCHEMA_TYPES.DATE_ARRAY) {
