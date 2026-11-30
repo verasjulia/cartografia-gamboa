@@ -16,6 +16,8 @@ const LANGUAGES = [
 // panels opened from the bar; `key` is their title in copy.json's `topbar`,
 // and `<key>_content` their text (markdown, by language), if written
 const PANELS = ["about", "sociogram", "howto"];
+// panels that open already expanded (long text, the Sociograma image)
+const OPEN_EXPANDED = ["about", "sociogram"];
 
 /**
  * Team section of a panel (copy.json `about_team`): groups (Realizadores,
@@ -72,11 +74,15 @@ function TopBar({ language, actions, canExpand = true, onExpandedChange }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [expanded]);
 
-  // closing always resets the width: the drawer reopens at a quarter
+  // closing always resets the width: the drawer reopens at a quarter, or
+  // expanded for the OPEN_EXPANDED panels (unless the right drawer is
+  // expanded: only one at a time)
   const openTo = (key) => {
     setOpenPanel(key);
-    if (key) setLastPanel(key);
-    else setExpanded(false);
+    if (key) {
+      setLastPanel(key);
+      setExpanded(OPEN_EXPANDED.includes(key) && canExpand);
+    } else setExpanded(false);
   };
   const togglePanel = (key) => openTo(openPanel === key ? null : key);
 
@@ -94,6 +100,9 @@ function TopBar({ language, actions, canExpand = true, onExpandedChange }) {
   // panel shown in the drawer (kept while it slides closed)
   const shownPanel = openPanel || lastPanel;
   const shownContent = text[`${shownPanel}_content`];
+  // image shown at the top of the panel (`<key>_image`: { src, alt }), e.g.
+  // the Sociograma; the file goes in public/midia/
+  const shownImage = text[`${shownPanel}_image`];
   // after the text, each below a thin line: the team (`<key>_team`, cards)
   // and the list of sources (`<key>_sources`, markdown, smaller)
   const shownTeam = text[`${shownPanel}_team`];
@@ -171,7 +180,19 @@ function TopBar({ language, actions, canExpand = true, onExpandedChange }) {
               dangerouslySetInnerHTML={toHtml(shownContent)}
             />
           ) : (
-            <p>{text.placeholder}</p>
+            !shownImage && <p>{text.placeholder}</p>
+          )}
+          {/* the image comes after the text, which introduces it */}
+          {shownImage && (
+            <figure className="top-bar-panel-image">
+              <a
+                href={shownImage.src}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img src={shownImage.src} alt={shownImage.alt || ""} />
+              </a>
+            </figure>
           )}
           {shownTeam && <Team team={shownTeam} />}
           {shownSources && (

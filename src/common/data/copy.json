@@ -235,7 +235,12 @@
             ]
           }
         ]
-      }
+      },
+      "sociogram_image": {
+        "src": "midia/sociograma.png",
+        "alt": "Sociograma: atores envolvidos nos conflitos da Gamboa de Baixo, como a comunidade, a Prefeitura, o Governo do Estado, o Governo Federal, o Ministério Público, a Defensoria, a ação privada e as organizações de assessoria"
+      },
+      "sociogram_content": "### Sociograma inicial\n\nAtores que atravessam os conflitos urbanos da Gamboa de Baixo, entre apoiadores da comunidade e agentes de pressão sobre o território"
     },
     "layers_box": {
       "title": "Camadas",
@@ -614,7 +619,12 @@
             ]
           }
         ]
-      }
+      },
+      "sociogram_image": {
+        "src": "midia/sociogram-en.png",
+        "alt": "Sociogram: actors involved in the conflicts in Gamboa de Baixo, such as the community, the City Government, the State Government, the Federal Government, the Public Prosecutor's Office, the Public Defender's Office, private actors and advisory organisations"
+      },
+      "sociogram_content": "### Initial sociogram\n\nThe actors involved in the urban conflicts in Gamboa de Baixo, from supporters of the community to agents of pressure on the territory"
     },
     "layers_box": {
       "title": "Layers",

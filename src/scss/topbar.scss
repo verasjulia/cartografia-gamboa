@@ -303,3 +303,28 @@
     font-size: $large;
   }
 }
+
+// Image at the top of a panel (copy.json `<key>_image`, e.g. the Sociograma):
+// the panel's width; a click opens it full size in a new tab
+.top-bar-panel .top-bar-panel-image {
+  margin: 0 0 16px;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    cursor: zoom-in;
+  }
+}
+
+// expanded: larger, centred
+.top-bar-panel.expanded .top-bar-panel-image {
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+// more room between a panel's text and the image below it (Sociograma)
+.top-bar-panel .top-bar-panel-text + .top-bar-panel-image {
+  margin-top: 28px;
+}
