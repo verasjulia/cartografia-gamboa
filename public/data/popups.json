@@ -109,7 +109,7 @@
   },
   "e13-metroelevador": {
     "titulo": "",
-    "descricao": "Elevador previsto na obra do metrô Campo Grande, ligando o Largo dos Aflitos à Avenida Contorno e aos Arcos da Gamboa, passando pela Comunidade do Solar do Unhão."
+    "descricao": "Elevador previsto na obra do metrô Campo Grande, ligando o Largo dos Aflitos à Avenida Contorno e aos Arcos da Gamboa"
   },
   "e13-metropassarela": {
     "titulo": "",
@@ -134,5 +134,93 @@
   "e13-atracadouro": {
     "titulo": "",
     "descricao": "Atracadouro de barcos do Museu de Arte Moderna da Bahia (MAM-BA)"
+  },
+  "e13-req-contorno": {
+    "titulo": "",
+    "descricao": "Obra de requalificação da Avenida Contorno"
+  },
+  "e15-pontos-atencao-1": {
+    "titulo": "Ponto de Atenção",
+    "descricao": "A atual área da balaustrada e a pracinha próxima à Avenida Contorno são habitadas por pessoas em situação de rua. O projeto da requalificação da avenida prevê a demolição da balaustrada e reforma da pracinha, mas não indica o que acontecerá com essas pessoas."
+  },
+  "e15-req-contorno": {
+    "titulo": "",
+    "descricao": "Obra de requalificação da Avenida Contorno"
+  },
+  "e15-usos-contorno": {
+    "titulo": "",
+    "descricao": "Área atingida por usos não permitidos pela legislação atrelada à requalificação da Avenida Contorno"
+  },
+  "e16-pontos-uberbarco": {
+    "titulo": "",
+    "descricao": "Serviço de \"uber barco\" oferecido pela comunidade da Gamboa de Baixo"
+  },
+  "e16-pontos-airbnb-regiao": {
+    "titulo": "",
+    "descricao": "Anúncios de alugueis por temporada encontrados pela região"
+  },
+  "e16-pontos-airbnb-unhao": {
+    "titulo": "",
+    "descricao": "Anúncios de alugueis por temporada encontrados na comunidade do Solar do Unhão"
+  },
+  "guaricema": {
+    "titulo": "Guaricema",
+    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar"
+  },
+  "vermelho": {
+    "titulo": "Vermelho",
+    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar"
+  },
+  "cavala": {
+    "titulo": "Cavala",
+    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar"
+  },
+  "peixe-aquario": {
+    "titulo": "Peixes de Aquário",
+    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar"
+  },
+  "pinauna": {
+    "titulo": "Pinaúna",
+    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar"
+  },
+  "polvo": {
+    "titulo": "Polvo",
+    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar"
+  },
+  "buzio": {
+    "titulo": "Búzio",
+    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar"
+  },
+  "estrela": {
+    "titulo": "Estrela",
+    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar"
+  },
+  "peixe-grande-2": {
+    "titulo": "Peixes grandes",
+    "descricao": "Encontrados na região do Rio Vermelho, Pituba, Itapuã e Porto de Sauípe"
+  },
+  "peixe-grande": {
+    "titulo": "Peixes grandes",
+    "descricao": "Encontrados na região do Rio Vermelho, Pituba, Itapuã e Porto de Sauípe"
+  },
+  "peixe-pequeno": {
+    "titulo": "",
+    "descricao": "Peixes pequenos"
+  },
+  "peixe-pequeno-2": {
+    "titulo": "",
+    "descricao": "Peixes pequenos"
+  },
+  "marinha": {
+    "titulo": "",
+    "descricao": "Blitz de conferência de documentação realizada pela marinha na altura do Parque Marinho da Barra, no caminho da pesca para o Litoral Norte"
+  },
+  "tracado-ponte": {
+    "titulo": "",
+    "descricao": "Projeção do projeto da ponte Salvador-Itaparica"
+  },
+  "projecao-ponte": {
+    "titulo": "",
+    "descricao": "Área de pesca provavelmente, futuramente comprometida pela infraestrutura de saída da ponte do continente"
   }
 }

@@ -57,6 +57,9 @@ const initial = {
     // optional event layers (events.json `camadas_opcionais`) turned off in
     // the layers box
     hiddenLayers: [],
+    // view chosen in the layers box (events.json `vistas_opcionais`): the map
+    // flies to it
+    flyTo: null,
     source: null,
     associations: {
       coloringSet: [],

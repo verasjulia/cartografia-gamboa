@@ -33,6 +33,8 @@ import {
   UPDATE_SEARCH_QUERY,
   UPDATE_MAP_VIEW,
   TOGGLE_HIDDEN_LAYER,
+  SET_LAYERS_HIDDEN,
+  FLY_TO_VIEW,
 } from "../actions";
 
 function updateHighlighted(appState, action) {
@@ -333,6 +335,16 @@ function toggleHiddenLayer(appState, action) {
   };
 }
 
+function setLayersHidden(appState, action) {
+  const others = (appState.hiddenLayers || []).filter(
+    (id) => !action.layerIds.includes(id)
+  );
+  return {
+    ...appState,
+    hiddenLayers: action.hidden ? [...others, ...action.layerIds] : others,
+  };
+}
+
 function app(appState = initial.app, action) {
   switch (action.type) {
     case UPDATE_HIGHLIGHTED:
@@ -395,6 +407,10 @@ function app(appState = initial.app, action) {
       return updateMapView(appState, action);
     case TOGGLE_HIDDEN_LAYER:
       return toggleHiddenLayer(appState, action);
+    case SET_LAYERS_HIDDEN:
+      return setLayersHidden(appState, action);
+    case FLY_TO_VIEW:
+      return { ...appState, flyTo: action.view };
     default:
       return appState;
   }

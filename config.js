@@ -23,8 +23,9 @@ const config = {
         anchor: [-12.986, -38.523],
         // closest zoom allowed (the events' vista must not go beyond it)
         maxZoom: 20,
-        // furthest zoom out allowed
-        minZoom: 9,
+        // furthest zoom out allowed (Visão do Litoral Norte, in Áreas de Pesca,
+        // is at 8.99)
+        minZoom: 8.5,
         startZoom: 16.2,
         // Screen covered by the bars, in px: the map centres its views (on load,
         // Centralizar, the events' vista) on the free area between them.
@@ -41,11 +42,12 @@ const config = {
           "mar-gamboa",
           "logradouros-gamboa",
         ],
-        // Area the map can show: what zoom 9 centred on lat -12.915,
-        // lng -38.524 shows on a 1920x1080 screen. [[lat, lng] SW, [lat, lng] NE]
+        // Area the map can show: room for the Visão do Litoral Norte (zoom 8.99,
+        // centred on lat -12.612, lng -38.184) on a 1920x1080 screen.
+        // [[lat, lng] SW, [lat, lng] NE]
         maxBounds: [
-          [-13.6375, -39.8432],
-          [-12.1925, -37.2048],
+          [-13.8, -40.0],
+          [-11.6, -36.6],
         ],
       },
       timeline: {

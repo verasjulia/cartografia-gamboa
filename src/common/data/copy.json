@@ -238,7 +238,8 @@
       }
     },
     "layers_box": {
-      "title": "Camadas"
+      "title": "Camadas",
+      "views": "Vistas"
     }
   },
   "es-MX": {
@@ -370,7 +371,8 @@
       "warning": "(!) HECHOS CUESTIONADOS"
     },
     "layers_box": {
-      "title": "Capas"
+      "title": "Capas",
+      "views": "Vistas"
     }
   },
   "en-US": {
@@ -615,7 +617,8 @@
       }
     },
     "layers_box": {
-      "title": "Layers"
+      "title": "Layers",
+      "views": "Views"
     }
   }
 }

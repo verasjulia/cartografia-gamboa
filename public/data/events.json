@@ -1,44 +1,12 @@
 [
   {
-    "id": "Peixes",
+    "id": "Pesca",
     "fixo": true,
     "titulo": "",
     "vista": {
-      "lat": -12.654,
-      "lng": -38.275,
-      "zoom": 9
-    },
-    "description": "",
-    "date": "1/1/2026",
-    "time": "",
-    "location": "",
-    "latitude": "",
-    "longitude": "",
-    "associations": [],
-    "sources": [],
-    "camadas": [
-      "guaricema",
-      "cavala",
-      "vermelho",
-      "pinauna",
-      "estrela",
-      "buzio",
-      "polvo",
-      "peixe-grande",
-      "peixe-grande-2",
-      "peixe-pequeno",
-      "peixe-pequeno-2",
-      "peixe-aquario"
-    ]
-  },
-  {
-    "id": "Áreas",
-    "fixo": true,
-    "titulo": "",
-    "vista": {
-      "lat": -12.654,
-      "lng": -38.275,
-      "zoom": 9
+      "lat": -12.974,
+      "lng": -38.538,
+      "zoom": 11.95
     },
     "description": "",
     "date": "1/1/2026",
@@ -54,7 +22,78 @@
       "caminhos-pesca",
       "projecao-ponte",
       "eixo-marinha",
-      "marinha"
+      "marinha",
+      "guaricema",
+      "cavala",
+      "vermelho",
+      "pinauna",
+      "estrela",
+      "buzio",
+      "polvo",
+      "peixe-grande",
+      "peixe-grande-2",
+      "peixe-pequeno",
+      "peixe-pequeno-2",
+      "peixe-aquario",
+      "zeis5",
+      "parque-marinho-da-barra",
+      "tracado-ponte",
+      "paripe"
+    ],
+    "vistas_opcionais": [
+      {
+        "nome": "Visão Gamboa",
+        "nome_en": "Gamboa view",
+        "lat": -12.974,
+        "lng": -38.538,
+        "zoom": 11.95
+      },
+      {
+        "nome": "Visão da Baía de Todos os Santos",
+        "nome_en": "All Saints Bay view",
+        "lat": -12.877,
+        "lng": -38.533,
+        "zoom": 10.6
+      },
+      {
+        "nome": "Visão do Litoral Norte",
+        "nome_en": "North Coast view",
+        "lat": -12.612,
+        "lng": -38.184,
+        "zoom": 8.99
+      }
+    ],
+    "camadas_opcionais": [
+      {
+        "ids": [
+          "areas-de-pesca",
+          "antigas-areas-de-pesca",
+          "caminhos-pesca",
+          "projecao-ponte",
+          "eixo-marinha",
+          "marinha"
+        ],
+        "nome": "Áreas de pesca",
+        "nome_en": "Fishing areas"
+      },
+      {
+        "ids": [
+          "guaricema",
+          "cavala",
+          "vermelho",
+          "pinauna",
+          "estrela",
+          "buzio",
+          "polvo",
+          "peixe-grande",
+          "peixe-grande-2",
+          "peixe-pequeno",
+          "peixe-pequeno-2",
+          "peixe-aquario"
+        ],
+        "nome": "Pescados",
+        "nome_en": "Catch"
+      }
     ]
   },
   {
@@ -1010,6 +1049,9 @@
       "e12-highcontorno",
       "e12-turistico",
       "e12-predios-entorno",
+      "e12-pontos-predios",
+      "e12-pontos-turismo",
+      "e12-pontos-empreendimentos",
       "edificacoes-gamboa",
       "vegetacao",
       "forte-gamboa",
@@ -1098,6 +1140,10 @@
       "e13-tulmetro",
       "e13-tulmam",
       "e13-atracadouro",
+      "e13-pontos-obras",
+      "e13-ponto-atracadouro",
+      "e13-ponto-mcg",
+      "e13-req-contorno",
       "edificacoes-gamboa",
       "vegetacao",
       "forte-gamboa",
@@ -1116,6 +1162,11 @@
         "id": "e13-tulmetro",
         "nome": "Raio da TUL - Metrô Campo Grande",
         "nome_en": "TUL radius - Campo Grande metro"
+      },
+      {
+        "id": "e13-zeis",
+        "nome": "Zeis 5 Gamboa/Unhão",
+        "nome_en": "ZEIS 5 Gamboa/Unhão"
       }
     ]
   },
@@ -1247,6 +1298,24 @@
         "tipo": "texto",
         "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
       }
+    ],
+    "vista": {
+      "lat": -12.986,
+      "lng": -38.523,
+      "zoom": 16.22
+    },
+    "camadas": [
+      "e15-pontos-atencao-1",
+      "e15-req-contorno",
+      "e15-obra-contorno",
+      "e15-usos-contorno",
+      "edificacoes-gamboa",
+      "vegetacao",
+      "forte-gamboa",
+      "logradouros-gamboa",
+      "mar-gamboa",
+      "linha-gamboa",
+      "unhao"
     ]
   },
   {
@@ -1310,6 +1379,25 @@
         "tipo": "texto",
         "conteudo": "<u>Links to documents, maps, photos and videos</u>\n\n"
       }
+    ],
+    "vista": {
+      "lat": -12.985,
+      "lng": -38.521,
+      "zoom": 15.7
+    },
+    "camadas": [
+      "e16-uberbarco",
+      "e16-pontos-uberbarco",
+      "e16-pontos-praias",
+      "e16-pontos-airbnb-regiao",
+      "e16-pontos-airbnb-unhao",
+      "edificacoes-gamboa",
+      "vegetacao",
+      "forte-gamboa",
+      "logradouros-gamboa",
+      "mar-gamboa",
+      "linha-gamboa",
+      "unhao"
     ]
   }
 ]

@@ -179,7 +179,10 @@ const YearBoxes = ({
   // A year (or the fixed group): square on the line, label below, and its
   // boxes above while open
   const renderGroup = (key, x, groupEvents, labelLines, getLabel) => {
-    const isOpen = openGroups.includes(key);
+    // fixed group with a single event (Áreas de Pesca): its square selects
+    // the event directly, with no boxes
+    const single = key === FIXED_KEY && groupEvents.length === 1;
+    const isOpen = !single && openGroups.includes(key);
     const boxes = isOpen
       ? layoutBoxes(groupEvents, x - boxWidth / 2, boxWidth)
       : [];
@@ -200,7 +203,11 @@ const YearBoxes = ({
         {boxes.map((box) => renderBox(box, getLabel(box.event)))}
         <g
           className={`year-marker${hasSelected ? " has-selected" : ""}`}
-          onClick={() => groupEvents.length > 0 && toggleGroup(key)}
+          onClick={() =>
+            single
+              ? onToggle(groupEvents[0])
+              : groupEvents.length > 0 && toggleGroup(key)
+          }
         >
           <title>{labelLines.join(" ")}</title>
           {/* larger invisible area, easier to click */}

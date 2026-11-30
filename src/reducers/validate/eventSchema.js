@@ -53,8 +53,10 @@ function createEventSchema(custom) {
       // Mapbox style layer ids shown while the event is selected
       camadas: Joi.array().items(Joi.string()),
       // layers of `camadas` that can be turned off in the layers box:
-      // { id, nome, nome_en }
+      // { id, nome, nome_en }, or { ids: [...], nome, nome_en } for a group
       camadas_opcionais: Joi.array().items(Joi.object()),
+      // views to choose from in the layers box: { nome, nome_en, lat, lng, zoom }
+      vistas_opcionais: Joi.array().items(Joi.object()),
       // map view applied when the event is selected
       vista: Joi.object({
         lat: Joi.number().required(),

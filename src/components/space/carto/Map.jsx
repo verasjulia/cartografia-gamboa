@@ -178,6 +178,16 @@ class Map extends Component {
   }
 
   componentDidUpdate(prevProps) {
+    // a view chosen in the layers box (LayersBox.jsx)
+    const { flyTo } = this.props.app;
+    if (this.map && flyTo && flyTo !== prevProps.app.flyTo) {
+      this.map.flyTo({
+        center: [flyTo.lng, flyTo.lat],
+        zoom: flyTo.zoom,
+        essential: true,
+      });
+    }
+
     if (prevProps.ui.tile !== this.props.ui.tile && this.map) {
       this.isStyleLoaded = false;
       this.map.setStyle(this.props.ui.tile);
@@ -295,6 +305,11 @@ class Map extends Component {
         transformRequest: freshStyleInDev,
         // drawn in .map-credits instead, on the timeline's band
         attributionControl: false,
+        // 2D map: no tilting (pitch) or rotating, by mouse, touch or keyboard
+        maxPitch: 0,
+        dragRotate: false,
+        pitchWithRotate: false,
+        touchPitch: false,
       });
     } catch (err) {
       // e.g. browser without WebGL: keep the rest of the app usable
@@ -327,6 +342,10 @@ class Map extends Component {
     // views are centred on the area left free by the top bar and the
     // timeline's band (config.js map.padding)
     if (mapConfig.padding) map.setPadding(mapConfig.padding);
+
+    // 2D map: two-finger rotation and keyboard rotation off as well
+    map.touchZoomRotate.disableRotation();
+    map.keyboard.disableRotation();
 
     this.map = map;
   }
@@ -389,6 +408,8 @@ function mapStateToProps(state) {
       selected: selectors.selectSelected(state),
       // optional layers turned off in the layers box (LayersBox.jsx)
       hiddenLayers: state.app.hiddenLayers,
+      // view chosen in the layers box
+      flyTo: state.app.flyTo,
       map: state.app.map,
       language: state.app.language,
       loading: state.app.loading,

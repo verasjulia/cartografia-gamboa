@@ -432,6 +432,26 @@ export function toggleHiddenLayer(layerId) {
   };
 }
 
+// Layers box: turns a group of optional event layers off (hidden: true) or
+// back on
+export const SET_LAYERS_HIDDEN = "SET_LAYERS_HIDDEN";
+export function setLayersHidden(layerIds, hidden) {
+  return {
+    type: SET_LAYERS_HIDDEN,
+    layerIds,
+    hidden,
+  };
+}
+
+// Layers box: the map flies to one of the event's views
+export const FLY_TO_VIEW = "FLY_TO_VIEW";
+export function flyToView(lat, lng, zoom) {
+  return {
+    type: FLY_TO_VIEW,
+    view: { lat, lng, zoom, at: Date.now() },
+  };
+}
+
 export const UPDATE_MAP_VIEW = "UPDATE_MAP_VIEW";
 export function updateMapView(lat, lng, zoom) {
   return {
