@@ -46,7 +46,7 @@ function featureValue(feature, key) {
   return undefined;
 }
 
-export function findPopupText(rules, layerId, feature) {
+export function findPopupText(rules, layerId, feature, language) {
   const rule = rules.find(
     (r) =>
       r.layer === layerId &&
@@ -54,20 +54,29 @@ export function findPopupText(rules, layerId, feature) {
         ([key, value]) => String(featureValue(feature, key)) === value
       )
   );
-  return rule ? popupMarkdown(rule.text) || null : null;
+  return rule ? popupMarkdown(rule.text, language) || null : null;
 }
 
 /**
  * Markdown of a popup. The value is either a text, or an object with a
  * `titulo` (shown in bold) and a `descricao` (normal text, below it); both
- * are optional. Returns "" when there is nothing to show.
+ * are optional. With the interface in English, `titulo_en` and
+ * `descricao_en` are used when written. Returns "" when there is nothing to
+ * show.
  */
-export function popupMarkdown(value) {
+export function popupMarkdown(value, language) {
   if (value === null || value === undefined) return "";
   if (typeof value !== "object") return String(value).trim();
   const parts = [];
-  const titulo = String(value.titulo || "").trim();
-  const descricao = String(value.descricao || "").trim();
+  const english =
+    String(language || "").startsWith("en") &&
+    (value.titulo_en || value.descricao_en);
+  const titulo = String(
+    (english ? value.titulo_en : value.titulo) || ""
+  ).trim();
+  const descricao = String(
+    (english ? value.descricao_en : value.descricao) || ""
+  ).trim();
   if (titulo) parts.push(`**${titulo}**`);
   if (descricao) parts.push(descricao);
   return parts.join("\n\n");

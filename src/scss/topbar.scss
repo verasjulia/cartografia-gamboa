@@ -328,3 +328,39 @@
 .top-bar-panel .top-bar-panel-text + .top-bar-panel-image {
   margin-top: 28px;
 }
+
+// Subtitles (####) and lists in a panel's text ("Como usar a plataforma");
+// the sources keep their own styles
+.top-bar-panel
+  .top-bar-panel-content
+  .top-bar-panel-text:not(.top-bar-panel-sources) {
+  h4 {
+    margin: 22px 0 8px;
+    font-size: $large;
+    font-weight: 700;
+  }
+
+  ul {
+    margin: 0 0 10px;
+    padding-left: 18px;
+  }
+
+  li {
+    margin: 0 0 6px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}
+
+.top-bar-panel.expanded
+  .top-bar-panel-content
+  .top-bar-panel-text:not(.top-bar-panel-sources) {
+  h4 {
+    font-size: $xlarge;
+  }
+
+  li {
+    font-size: $large;
+    line-height: 1.6;
+  }
+}

@@ -122,6 +122,7 @@ Textos que aparecem num quadradinho ao clicar numa feição do mapa ficam em [pu
 ```
 
 * O valor pode ser um texto ou um objeto com `titulo` (em negrito) e `descricao` (abaixo, sem negrito). Os dois são opcionais: com a `descricao` vazia, o balão mostra só o título.
+* Versão em inglês: `titulo_en` e `descricao_en`, mostrados com a interface em EN. Sem eles, o balão aparece em português nos dois idiomas. Ao mudar um texto em português, lembre de atualizar o `_en`.
 * Camadas que não aparecem no arquivo não têm balão.
 
 * A chave é o nome da camada no Mapbox, seguido de condições opcionais `[atributo=valor]`.

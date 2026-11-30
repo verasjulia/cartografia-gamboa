@@ -1,226 +1,356 @@
 {
   "parque-marinho-da-barra": {
-    "titulo": "",
-    "descricao": "Poligonal do Parque Marinho da Barra"
+    "titulo": "Parque Marinho da Barra",
+    "descricao": "A atividade de mergulho é favorecida na área. Pescadores da Gamboa relatam dificuldades para acessar a área para pescar.",
+    "titulo_en": "Barra Marine Park",
+    "descricao_en": "Diving is favoured in the area. Gamboa fishers report difficulties in accessing the area to fish."
   },
   "zeis-gamboaunhao": {
     "titulo": "",
-    "descricao": "Zeis 5 - Gamboa/Unhão"
+    "descricao": "Zeis 5 - Gamboa/Unhão",
+    "titulo_en": "",
+    "descricao_en": "ZEIS 5 (Special Zone of Social Interest) - Gamboa/Unhão"
   },
   "apcp-2016": {
     "titulo": "",
-    "descricao": "Áreas de Proteção e Conservação Paisagística implementadas no PDDU de 2016"
+    "descricao": "Áreas de Proteção e Conservação Paisagística implementadas no PDDU de 2016",
+    "titulo_en": "",
+    "descricao_en": "Landscape Protection and Conservation Areas (APCP) established in the 2016 PDDU"
   },
   "apcp-antigas": {
     "titulo": "",
-    "descricao": "Áreas de Proteção e Conservação Paisagística implementadas previamente"
+    "descricao": "Áreas de Proteção e Conservação Paisagística implementadas previamente",
+    "titulo_en": "",
+    "descricao_en": "Landscape Protection and Conservation Areas (APCP) established previously"
   },
   "areas-de-borda": {
     "titulo": "",
-    "descricao": "Trechos de Área de Borda"
+    "descricao": "Trechos de Área de Borda",
+    "titulo_en": "",
+    "descricao_en": "Stretches of the Waterfront Area"
   },
   "associacao-moradores": {
     "titulo": "",
-    "descricao": "Associação Amigos de Gegê dos Moradores da Gamboa de Baixo\n\nPrincipal ponto de organização comunitária da Gamboa de Baixo. Espaço articulador da resistência do território e formativo, com cursos e oficinas."
+    "descricao": "Associação Amigos de Gegê dos Moradores da Gamboa de Baixo\n\nPrincipal ponto de organização comunitária da Gamboa de Baixo. Espaço articulador da resistência do território e formativo, com cursos e oficinas.",
+    "titulo_en": "",
+    "descricao_en": "Associação Amigos de Gegê dos Moradores da Gamboa de Baixo (Friends of Gegê Residents' Association of Gamboa de Baixo)\n\nThe main hub of community organisation in Gamboa de Baixo. A space that brings together the territory's resistance and offers training, with courses and workshops."
   },
   "ponto-focal-2": {
     "titulo": "",
-    "descricao": "Um dos principais pontos de protestos da comunidade da Gamboa de Baixo"
+    "descricao": "Um dos principais pontos de protestos da comunidade da Gamboa de Baixo",
+    "titulo_en": "",
+    "descricao_en": "One of the main protest sites of the Gamboa de Baixo community"
   },
   "e8-uso-misto": {
     "titulo": "",
-    "descricao": "Residências localizadas na área interna do Forte"
+    "descricao": "Residências localizadas na área interna do Forte",
+    "titulo_en": "",
+    "descricao_en": "Homes located inside the Fort"
   },
   "forte-gamboa-tac": {
     "titulo": "",
-    "descricao": "Forte São Paulo da Gamboa"
+    "descricao": "Forte São Paulo da Gamboa",
+    "titulo_en": "",
+    "descricao_en": "São Paulo da Gamboa Fort"
   },
   "e8-canteiro-modelo": {
     "titulo": "",
-    "descricao": "Atuação do Canteiro Modelo de Conservação"
+    "descricao": "Atuação do Canteiro Modelo de Conservação",
+    "titulo_en": "",
+    "descricao_en": "Work of the Conservation Model Worksite (Canteiro Modelo de Conservação)"
   },
   "linha-gamboa": {
     "titulo": "",
-    "descricao": "Comunidade pesqueira da Gamboa de Baixo"
+    "descricao": "Comunidade pesqueira da Gamboa de Baixo",
+    "titulo_en": "",
+    "descricao_en": "Gamboa de Baixo fishing community"
   },
   "mar-gamboa": {
     "titulo": "",
-    "descricao": "Comunidade pesqueira da Gamboa de Baixo"
+    "descricao": "Comunidade pesqueira da Gamboa de Baixo",
+    "titulo_en": "",
+    "descricao_en": "Gamboa de Baixo fishing community"
   },
   "bens-tombados": {
     "titulo": "",
-    "descricao": "Bens tombados pelo IPHAN"
+    "descricao": "Bens tombados pelo IPHAN",
+    "titulo_en": "",
+    "descricao_en": "Heritage sites listed by IPHAN"
   },
   "area-uniao-preamar": {
     "titulo": "Faixa de preamar - Área da União",
-    "descricao": "Faixa de terrenos de marinha, de domínio da União, fundamental para a preservação e conservação dos ecossistemas costeiros."
+    "descricao": "Faixa de terrenos de marinha, de domínio da União, fundamental para a preservação e conservação dos ecossistemas costeiros.",
+    "titulo_en": "High-tide strip - Federal land",
+    "descricao_en": "Strip of marine land (terrenos de marinha), owned by the Federal Government, essential for preserving and conserving coastal ecosystems."
   },
   "e9-predios": {
     "titulo": "Edifícios do Corredor da Vitória",
-    "descricao": "Edifícios residenciais de alto padrão com píeres e estruturas de lazer privadas."
+    "descricao": "Edifícios residenciais de alto padrão com píeres e estruturas de lazer privadas.",
+    "titulo_en": "Corredor da Vitória buildings",
+    "descricao_en": "High-end residential buildings with private piers and leisure facilities."
   },
   "e9-manchas": {
     "titulo": "",
-    "descricao": "Manchas representativas das áreas do espelho d'água da Baía de Todos os Santos ocupadas pelos píeres, atracadouros e áreas de lazer dos edifícios do Corredor da Vitória."
+    "descricao": "Manchas representativas das áreas do espelho d'água da Baía de Todos os Santos ocupadas pelos píeres, atracadouros e áreas de lazer dos edifícios do Corredor da Vitória.",
+    "titulo_en": "",
+    "descricao_en": "Areas of the waters of All Saints Bay occupied by the piers, moorings and leisure areas of the Corredor da Vitória buildings."
   },
   "e10-icone-praia": {
     "titulo": "",
-    "descricao": "Área de praia da comunidade da Gamboa de Baixo"
+    "descricao": "Área de praia da comunidade da Gamboa de Baixo",
+    "titulo_en": "",
+    "descricao_en": "Beach area of the Gamboa de Baixo community"
   },
   "e10-casadopescador": {
     "titulo": "",
-    "descricao": "Casa de pescador da comunidade pesqueira da Gamboa de Baixo, demolida no processo de ampliação do píer do Condomínio Morada dos Cardeais"
+    "descricao": "Casa de pescador da comunidade pesqueira da Gamboa de Baixo, demolida no processo de ampliação do píer do Condomínio Morada dos Cardeais",
+    "titulo_en": "",
+    "descricao_en": "House of a fisher from the Gamboa de Baixo fishing community, demolished as the pier of the Morada dos Cardeais condominium was extended"
   },
   "e10-pier": {
     "titulo": "",
-    "descricao": "Píer e estrutura de lazer do Condomínio Morada dos Cardeais"
+    "descricao": "Píer e estrutura de lazer do Condomínio Morada dos Cardeais",
+    "titulo_en": "",
+    "descricao_en": "Pier and leisure facilities of the Morada dos Cardeais condominium"
   },
   "e10-zeis": {
     "titulo": "",
-    "descricao": "Zeis 5 - Gamboa/Unhão"
+    "descricao": "Zeis 5 - Gamboa/Unhão",
+    "titulo_en": "",
+    "descricao_en": "ZEIS 5 (Special Zone of Social Interest) - Gamboa/Unhão"
   },
   "e10-edificio": {
     "titulo": "",
-    "descricao": "Condomínio Morada dos Cardeais"
+    "descricao": "Condomínio Morada dos Cardeais",
+    "titulo_en": "",
+    "descricao_en": "Morada dos Cardeais condominium"
   },
   "e12-highcontorno": {
     "titulo": "Empreendimento High Contorno",
-    "descricao": "Empreendimento imobiliário em construção, de alto padrão, voltado para o aluguel de airbnbs."
+    "descricao": "Empreendimento imobiliário em construção, de alto padrão, voltado para o aluguel de airbnbs.",
+    "titulo_en": "High Contorno development",
+    "descricao_en": "High-end real estate development under construction, aimed at short-term rentals (Airbnb)."
   },
   "e12-turistico": {
     "titulo": "",
-    "descricao": "Edificações turísticas e hoteleiras situadas no entorno da Gamboa de Baixo"
+    "descricao": "Edificações turísticas e hoteleiras situadas no entorno da Gamboa de Baixo",
+    "titulo_en": "",
+    "descricao_en": "Tourist and hotel buildings around Gamboa de Baixo"
   },
   "e12-predios-entorno": {
     "titulo": "",
-    "descricao": "Condomínios de alto padrão situados no entorno da Gamboa de Baixo"
+    "descricao": "Condomínios de alto padrão situados no entorno da Gamboa de Baixo",
+    "titulo_en": "",
+    "descricao_en": "High-end condominiums around Gamboa de Baixo"
   },
   "unhao": {
     "titulo": "",
-    "descricao": "Comunidade do Solar do Unhão"
+    "descricao": "Comunidade do Solar do Unhão",
+    "titulo_en": "",
+    "descricao_en": "Solar do Unhão community"
   },
   "e13-zeis": {
     "titulo": "",
-    "descricao": "Zeis 5 - Gamboa/Unhão"
+    "descricao": "Zeis 5 - Gamboa/Unhão",
+    "titulo_en": "",
+    "descricao_en": "ZEIS 5 (Special Zone of Social Interest) - Gamboa/Unhão"
   },
   "e13-metrocg": {
     "titulo": "",
-    "descricao": "Futura instalação do metrô Campo Grande"
+    "descricao": "Futura instalação do metrô Campo Grande",
+    "titulo_en": "",
+    "descricao_en": "Future Campo Grande metro station"
   },
   "e13-metroelevador": {
     "titulo": "",
-    "descricao": "Elevador previsto na obra do metrô Campo Grande, ligando o Largo dos Aflitos à Avenida Contorno e aos Arcos da Gamboa"
+    "descricao": "Elevador previsto na obra do metrô Campo Grande, ligando o Largo dos Aflitos à Avenida Contorno e aos Arcos da Gamboa",
+    "titulo_en": "",
+    "descricao_en": "Lift planned in the Campo Grande metro works, linking Largo dos Aflitos to Contorno Avenue and the Arcos da Gamboa"
   },
   "e13-metropassarela": {
     "titulo": "",
-    "descricao": "Passarela prevista na obra de implementação do metrô Campo Grande"
+    "descricao": "Passarela prevista na obra de implementação do metrô Campo Grande",
+    "titulo_en": "",
+    "descricao_en": "Footbridge planned in the Campo Grande metro works"
   },
   "e13-aclamacao": {
     "titulo": "",
-    "descricao": "Obra de reforma da Praça da Aclamação"
+    "descricao": "Obra de reforma da Praça da Aclamação",
+    "titulo_en": "",
+    "descricao_en": "Renovation works on Praça da Aclamação"
   },
   "e13-av7": {
     "titulo": "",
-    "descricao": "Obra de reforma de trecho da Avenida Sete de Setembro"
+    "descricao": "Obra de reforma de trecho da Avenida Sete de Setembro",
+    "titulo_en": "",
+    "descricao_en": "Renovation works on a stretch of Avenida Sete de Setembro"
   },
   "e13-tulmetro": {
     "titulo": "",
-    "descricao": "Área de alcance da TUL (Transformação Urbana Localizada) a partir da instalação da estação de metrô Campo Grande"
+    "descricao": "Área de alcance da TUL (Transformação Urbana Localizada) a partir da instalação da estação de metrô Campo Grande",
+    "titulo_en": "",
+    "descricao_en": "Area covered by TUL (Localised Urban Transformation) from the new Campo Grande metro station"
   },
   "e13-tulmam": {
     "titulo": "",
-    "descricao": "Área de alcance da TUL (Transformação Urbana Localizada) a partir da instalação do atracadouro de barcos do Museu de Arte Moderna da Bahia (MAM-BA)"
+    "descricao": "Área de alcance da TUL (Transformação Urbana Localizada) a partir da instalação do atracadouro de barcos do Museu de Arte Moderna da Bahia (MAM-BA)",
+    "titulo_en": "",
+    "descricao_en": "Area covered by TUL (Localised Urban Transformation) from the boat pier of the Museum of Modern Art of Bahia (MAM-BA)"
   },
   "e13-atracadouro": {
     "titulo": "",
-    "descricao": "Atracadouro de barcos do Museu de Arte Moderna da Bahia (MAM-BA)"
+    "descricao": "Atracadouro de barcos do Museu de Arte Moderna da Bahia (MAM-BA)",
+    "titulo_en": "",
+    "descricao_en": "Boat pier of the Museum of Modern Art of Bahia (MAM-BA)"
   },
   "e13-req-contorno": {
     "titulo": "",
-    "descricao": "Obra de requalificação da Avenida Contorno"
+    "descricao": "Obra de requalificação da Avenida Contorno",
+    "titulo_en": "",
+    "descricao_en": "Redevelopment works on Contorno Avenue"
   },
   "e15-pontos-atencao-1": {
     "titulo": "Ponto de Atenção",
-    "descricao": "A atual área da balaustrada e a pracinha próxima à Avenida Contorno são habitadas por pessoas em situação de rua. O projeto da requalificação da avenida prevê a demolição da balaustrada e reforma da pracinha, mas não indica o que acontecerá com essas pessoas."
+    "descricao": "A atual área da balaustrada e a pracinha próxima à Avenida Contorno são habitadas por pessoas em situação de rua. O projeto da requalificação da avenida prevê a demolição da balaustrada e reforma da pracinha, mas não indica o que acontecerá com essas pessoas.",
+    "titulo_en": "Point of concern",
+    "descricao_en": "The current area of the balustrade and the small square near Contorno Avenue are home to people experiencing homelessness. The avenue's redevelopment project plans to demolish the balustrade and renovate the square, but does not say what will happen to these people."
   },
   "e15-req-contorno": {
     "titulo": "",
-    "descricao": "Obra de requalificação da Avenida Contorno"
+    "descricao": "Obra de requalificação da Avenida Contorno",
+    "titulo_en": "",
+    "descricao_en": "Redevelopment works on Contorno Avenue"
   },
   "e15-usos-contorno": {
     "titulo": "",
-    "descricao": "Área atingida por usos não permitidos pela legislação atrelada à requalificação da Avenida Contorno"
+    "descricao": "Área atingida por usos não permitidos pela legislação atrelada à requalificação da Avenida Contorno",
+    "titulo_en": "",
+    "descricao_en": "Area affected by uses banned under the legislation linked to the redevelopment of Contorno Avenue"
   },
   "e16-pontos-uberbarco": {
     "titulo": "",
-    "descricao": "Serviço de \"uber barco\" oferecido pela comunidade da Gamboa de Baixo"
+    "descricao": "Serviço de \"uber barco\" oferecido pela comunidade da Gamboa de Baixo",
+    "titulo_en": "",
+    "descricao_en": "\"Uber boat\" service offered by the Gamboa de Baixo community"
   },
   "e16-pontos-airbnb-regiao": {
     "titulo": "",
-    "descricao": "Anúncios de alugueis por temporada encontrados pela região"
+    "descricao": "Anúncios de alugueis por temporada encontrados pela região",
+    "titulo_en": "",
+    "descricao_en": "Short-term rental listings found in the area"
   },
   "e16-pontos-airbnb-unhao": {
     "titulo": "",
-    "descricao": "Anúncios de alugueis por temporada encontrados na comunidade do Solar do Unhão"
+    "descricao": "Anúncios de alugueis por temporada encontrados na comunidade do Solar do Unhão",
+    "titulo_en": "",
+    "descricao_en": "Short-term rental listings found in the Solar do Unhão community"
   },
   "guaricema": {
     "titulo": "Guaricema",
-    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar"
+    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar",
+    "titulo_en": "Guaricema",
+    "descricao_en": "Found in diving areas, rocky areas or on the open sea"
   },
   "vermelho": {
     "titulo": "Vermelho",
-    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar"
+    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar",
+    "titulo_en": "Vermelho (snapper)",
+    "descricao_en": "Found in diving areas, rocky areas or on the open sea"
   },
   "cavala": {
     "titulo": "Cavala",
-    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar"
+    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar",
+    "titulo_en": "Cavala (king mackerel)",
+    "descricao_en": "Found in diving areas, rocky areas or on the open sea"
   },
   "peixe-aquario": {
     "titulo": "Peixes de Aquário",
-    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar"
+    "descricao": "Encontrado em áreas de mergulho, de pedras ou em alto mar",
+    "titulo_en": "Aquarium fish",
+    "descricao_en": "Found in diving areas, rocky areas or on the open sea"
   },
   "pinauna": {
     "titulo": "Pinaúna",
-    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar"
+    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar",
+    "titulo_en": "Pinaúna (sea urchin)",
+    "descricao_en": "Once common in the fishing areas, now hard to find"
   },
   "polvo": {
     "titulo": "Polvo",
-    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar"
+    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar",
+    "titulo_en": "Polvo (octopus)",
+    "descricao_en": "Once common in the fishing areas, now hard to find"
   },
   "buzio": {
     "titulo": "Búzio",
-    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar"
+    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar",
+    "titulo_en": "Búzio (sea snail)",
+    "descricao_en": "Once common in the fishing areas, now hard to find"
   },
   "estrela": {
     "titulo": "Estrela",
-    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar"
+    "descricao": "Antes comum nas áreas de pesca, hoje difícil de encontrar",
+    "titulo_en": "Estrela (starfish)",
+    "descricao_en": "Once common in the fishing areas, now hard to find"
   },
   "peixe-grande-2": {
     "titulo": "Peixes grandes",
-    "descricao": "Encontrados na região do Rio Vermelho, Pituba, Itapuã e Porto de Sauípe"
+    "descricao": "Encontrados na região do Rio Vermelho, Pituba, Itapuã e Porto de Sauípe",
+    "titulo_en": "Large fish",
+    "descricao_en": "Found around Rio Vermelho, Pituba, Itapuã and Porto de Sauípe"
   },
   "peixe-grande": {
     "titulo": "Peixes grandes",
-    "descricao": "Encontrados na região do Rio Vermelho, Pituba, Itapuã e Porto de Sauípe"
+    "descricao": "Encontrados na região do Rio Vermelho, Pituba, Itapuã e Porto de Sauípe",
+    "titulo_en": "Large fish",
+    "descricao_en": "Found around Rio Vermelho, Pituba, Itapuã and Porto de Sauípe"
   },
   "peixe-pequeno": {
     "titulo": "",
-    "descricao": "Peixes pequenos"
+    "descricao": "Peixes pequenos",
+    "titulo_en": "",
+    "descricao_en": "Small fish"
   },
   "peixe-pequeno-2": {
     "titulo": "",
-    "descricao": "Peixes pequenos"
+    "descricao": "Peixes pequenos",
+    "titulo_en": "",
+    "descricao_en": "Small fish"
   },
   "marinha": {
     "titulo": "",
-    "descricao": "Blitz de conferência de documentação realizada pela marinha na altura do Parque Marinho da Barra, no caminho da pesca para o Litoral Norte"
+    "descricao": "Blitz de conferência de documentação realizada pela marinha na altura do Parque Marinho da Barra, no caminho da pesca para o Litoral Norte",
+    "titulo_en": "",
+    "descricao_en": "Document check by the Navy near the Barra Marine Park, on the fishing route to the North Coast"
   },
   "tracado-ponte": {
     "titulo": "",
-    "descricao": "Projeção do projeto da ponte Salvador-Itaparica"
+    "descricao": "Projeção do projeto da ponte Salvador-Itaparica",
+    "titulo_en": "",
+    "descricao_en": "Planned route of the Salvador-Itaparica bridge"
   },
   "projecao-ponte": {
     "titulo": "",
-    "descricao": "Área de pesca provavelmente, futuramente comprometida pela infraestrutura de saída da ponte do continente"
+    "descricao": "Área de pesca que pode ser afetada pela infraestrutura de acesso da Ponte Salvador–Itaparica.",
+    "titulo_en": "",
+    "descricao_en": "Fishing area that may be affected by the access infrastructure of the Salvador–Itaparica Bridge."
+  },
+  "antigas-areas-de-pesca": {
+    "titulo": "Antigas áreas de pesca",
+    "descricao": "Áreas tradicionais de pesca da Gamboa de Baixo, perdidas com a expansão de píeres e estruturas de lazer privadas (condomínios de alto padrão, Yacht Clube, Bahia Marina). A perda de acesso veio junto com a diminuição de espécies na região.",
+    "titulo_en": "Former fishing areas",
+    "descricao_en": "Traditional fishing areas of Gamboa de Baixo, lost to the expansion of private piers and leisure facilities (high-end condominiums, Yacht Clube, Bahia Marina). The loss of access came with a decline in species in the region."
+  },
+  "paripe": {
+    "titulo": "Praia de São Tomé de Paripe",
+    "descricao": "Interditada desde março de 2026 por contaminação com cobre e nitrato. Os órgãos ambientais apontam a Gerdau e a Intermarítima como responsáveis. Pescadores, marisqueiras e comerciantes seguem impedidos de trabalhar no local.",
+    "titulo_en": "São Tomé de Paripe Beach",
+    "descricao_en": "Closed since March 2026 due to copper and nitrate contamination. Environmental agencies point to Gerdau and Intermarítima as responsible. Fishers, shellfish gatherers and traders remain unable to work there."
+  },
+  "areas-de-pesca": {
+    "titulo": "Áreas de pesca atuais",
+    "descricao": "Áreas frequentadas atualmente pelos pescadores da Gamboa.",
+    "titulo_en": "Current fishing areas",
+    "descricao_en": "Areas currently frequented by Gamboa fishers."
   }
 }

@@ -115,7 +115,12 @@ class Map extends Component {
 
   findFeatureText(features) {
     for (const feature of features) {
-      const text = findPopupText(this.popupRules, feature.layer.id, feature);
+      const text = findPopupText(
+        this.popupRules,
+        feature.layer.id,
+        feature,
+        this.props.app.language
+      );
       if (text) return text;
     }
     return null;
